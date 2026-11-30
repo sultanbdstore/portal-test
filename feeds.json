@@ -1,0 +1,22 @@
+[
+  {"name": "BBC News বাংলা",   "url": "https://feeds.bbci.co.uk/bengali/rss.xml",          "lang": "bn", "cat": "auto"},
+  {"name": "প্রথম আলো",         "url": "https://www.prothomalo.com/feed",                   "lang": "bn", "cat": "auto"},
+  {"name": "জাগো নিউজ ২৪",      "url": "https://www.jagonews24.com/rss/rss.xml",            "lang": "bn", "cat": "auto"},
+  {"name": "বাংলা ট্রিবিউন",     "url": "https://www.banglatribune.com/feed/",               "lang": "bn", "cat": "auto"},
+  {"name": "রাইজিংবিডি",         "url": "https://www.risingbd.com/rss/rss.xml",              "lang": "bn", "cat": "auto"},
+  {"name": "আজকের পত্রিকা",     "url": "https://www.ajkerpatrika.com/feed/",                "lang": "bn", "cat": "auto"},
+  {"name": "বিডি২৪লাইভ",        "url": "https://www.bd24live.com/bangla/feed/",             "lang": "bn", "cat": "auto"},
+  {"name": "দৈনিক বাংলাদেশ",     "url": "https://www.daily-bangladesh.com/rss/rss.xml",      "lang": "bn", "cat": "auto"},
+
+  {"name": "The Daily Star",   "url": "https://www.thedailystar.net/frontpage/rss.xml",    "lang": "en", "cat": "national"},
+  {"name": "Dhaka Tribune",    "url": "https://www.dhakatribune.com/feed",                 "lang": "en", "cat": "auto"},
+  {"name": "The Dhaka Post",   "url": "https://thedhakapost.com/rss.xml",                  "lang": "en", "cat": "auto"},
+  {"name": "The Asian Age",    "url": "https://dailyasianage.com/rss/feed.xml",            "lang": "en", "cat": "auto"},
+  {"name": "BBC News",         "url": "https://feeds.bbci.co.uk/news/world/rss.xml",       "lang": "en", "cat": "world"},
+  {"name": "BBC Sport",        "url": "https://feeds.bbci.co.uk/sport/rss.xml",            "lang": "en", "cat": "sports"},
+  {"name": "BBC Business",     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",    "lang": "en", "cat": "business"},
+  {"name": "BBC Technology",   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",  "lang": "en", "cat": "tech"},
+  {"name": "BBC Health",       "url": "https://feeds.bbci.co.uk/news/health/rss.xml",      "lang": "en", "cat": "health"},
+  {"name": "BBC Science",      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "lang": "en", "cat": "science"},
+  {"name": "BBC Entertainment","url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",  "lang": "en", "cat": "entertainment"}
+]
