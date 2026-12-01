@@ -1445,7 +1445,7 @@ window.mountTools = function (el) {
     var chips = '<div class="chips" id="ncats" style="justify-content:flex-start"><a class="chip' + (cat === 'all' ? ' on' : '') + '" href="#/news">All</a>' + Object.keys(NCAT).filter(function (k) { return cnt[k]; }).map(function (k) { return '<a class="chip' + (cat === k ? ' on' : '') + '" href="#/news/' + k + '">' + NCAT[k][1] + ' ' + NCAT[k][0] + ' <small>' + (I18N.lang === 'bn' ? BNn(cnt[k]) : cnt[k]) + '</small></a>'; }).join('') + '</div>';
     var body;
     if (NEWS_STATE === 'err') body = '<div class="box"><h3>Could not load the news right now.</h3></div>';
-    else if (!all.length) body = '<div class="box"><h3>News is being set up</h3><p>The automatic news feed has not run yet. It will fill in after the first update (see README).</p></div>';
+    else if (!all.length) body = newsHelp();
     else if (!list.length) body = '<p class="empty">No news in this section yet.</p>';
     else body = '<div class="grid3" id="nlist">' + list.slice(0, NEWS_PAGE).map(function (n) { return ncard(n, { sum: 1 }); }).join('') + '</div>' + (list.length > NEWS_PAGE ? '<p style="text-align:center;margin-top:20px"><button class="btn alt" id="nmore">Load more</button></p>' : '');
     var rights = newsRights();
@@ -1480,6 +1480,13 @@ window.mountTools = function (el) {
     return '<div class="nw' + rd2 + '"><a class="story nstory topc" href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener noreferrer" data-l="' + esc(n.link) + '"><div class="tnum">' + num + '</div><div><h3>' + esc(n.title) + newBadge(n) + '</h3>' + (n.summary ? '<p>' + esc(n.summary) + '</p>' : '') +
       '<div class="meta"><b class="srcb">' + srcLabel(n) + '</b> · ' + ago(n.published) + (n._n > 1 ? ' · <span class="multi">' + (bnm ? BNn(n._n) + 'টি পত্রিকায়' : n._n + ' outlets') + '</span>' : '') + '</div></div></a>' + nacts(n) + '</div>';
   }
+  function newsHelp() {
+    var b = I18N.lang === 'bn';
+    return '<div class="box"><h3>' + (b ? 'খবর এখনো আসেনি' : 'News has not arrived yet') + '</h3><p>' + (b ? 'খবর আসে GitHub-এর স্বয়ংক্রিয় আপডেট থেকে, যা একবার চালু করতে হয়:' : 'News comes from GitHub’s automatic update, which must be started once:') + '</p><ol style="line-height:1.9;padding-left:20px"><li>' +
+      (b ? 'রিপোজিটরি → <b>Settings → Actions → General → Workflow permissions</b> → <b>Read and write permissions</b> → Save' : 'Repo → <b>Settings → Actions → General → Workflow permissions</b> → <b>Read and write permissions</b> → Save') + '</li><li>' +
+      (b ? '<b>Actions</b> ট্যাব → <b>Update news</b> → <b>Run workflow</b>' : '<b>Actions</b> tab → <b>Update news</b> → <b>Run workflow</b>') + '</li><li>' +
+      (b ? 'এক মিনিট পর এই পাতা রিফ্রেশ করুন। চলা শেষ হলে লগে প্রতিটি পত্রিকার পাশে OK/FAIL দেখা যাবে।' : 'Wait a minute, then refresh. The run log shows OK/FAIL for each paper.') + '</li></ol></div>';
+  }
   function topNews() {
     var l = newsList(), bnm = I18N.lang === 'bn', cut = Date.now() - 36 * 3600000;
     var fresh = l.filter(function (i) { return new Date(i.published) > cut; }); if (fresh.length < 10) fresh = l;
@@ -1490,7 +1497,7 @@ window.mountTools = function (el) {
     var t = topNews(), bnm = t.bnm, up = NEWS && NEWS.updated ? (bnm ? 'সর্বশেষ আপডেট: ' : 'Last updated: ') + ago(NEWS.updated) : '';
     var head = '<div class="sec-title" style="margin-top:0"><h2 style="font-size:34px">' + (bnm ? '🔥 আজকের শীর্ষ খবর' : '🔥 Today’s top news') + '</h2><span><span class="meta">' + up + '</span> <button class="chip" id="nref">🔄 ' + (bnm ? 'রিফ্রেশ' : 'Refresh') + '</button></span></div>' +
       '<p class="meta" style="margin-bottom:14px">' + (bnm ? 'বাংলাদেশ ও বিশ্বের প্রধান খবর, একাধিক পত্রিকায় আসা খবর আগে। প্রতিটিতে ট্যাপ করলে মূল পত্রিকার পাতা খুলবে। প্রতি ঘণ্টায় নিজে থেকে হালনাগাদ হয়।' : 'Main news from Bangladesh and the world; stories covered by several papers come first. Tap any story to open the original paper. Updates itself every hour.') + '</p>';
-    if (!t.bd.length && !t.wd.length) return head + '<div class="box"><h3>' + (bnm ? 'খবর এখনো আসেনি' : 'News is being set up') + '</h3><p>' + (bnm ? 'প্রথমবার স্বয়ংক্রিয় আপডেট চললে এখানে খবর আসবে (README দেখুন)।' : 'It fills in after the first automatic update (see README).') + '</p></div>' + newsRights();
+    if (!t.bd.length && !t.wd.length) return head + newsHelp() + newsRights();
     var col = function (title, arr, k) { return '<section class="topcol" data-k="' + k + '"><h2 class="tsec">' + title + '</h2>' + (arr.length ? arr.map(topCard).join('') : '<p class="empty">' + (bnm ? 'এখনো কোনো খবর নেই।' : 'Nothing yet.') + '</p>') + '</section>'; };
     var used = {}; newsList().forEach(function (n) { used[n.source] = 1; });
     var papers = ((NEWS && NEWS.sources) || []).filter(function (s) { return used[s.name] && safeUrl(s.site); }).map(function (s) { return '<a class="chip" href="' + esc(safeUrl(s.site)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + ' ↗</a>'; }).join('');
