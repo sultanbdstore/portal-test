@@ -1,8 +1,8 @@
 name: Update news
 on:
   schedule:
-    - cron: "10 * * * *"
-  workflow_dispatch:
+    - cron: "5,35 * * * *"      # every 30 minutes (minute 5 and 35, UTC)
+  workflow_dispatch:           # lets you press "Run workflow" by hand
 permissions:
   contents: write
 concurrency:
