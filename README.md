@@ -17,6 +17,18 @@ Bangla by default. One click on **English** (top bar) switches the whole site, i
 - A "Read the papers online" box links to every newspaper's own site. A banner on the home page links here too.
 - It uses the same hourly data as the News page, so there is nothing extra to set up.
 
+## ☀️ Daily dashboard (top of the home page)
+Greeting, today's date, **weather**, **prayer times with countdown to the next prayer**, **taka exchange rates** (USD, SAR, AED, MYR, GBP, EUR, INR) and your daily-visit streak. Choose your city (8 divisions) — it is remembered.
+Free public services supply the data (open-meteo, aladhan, open.er-api). If one is unreachable the card says "not available" and nothing else breaks. Prayer times use the Karachi method; they can differ by a minute or two from your local mosque or the Islamic Foundation timetable. Exchange rates are market mid-rates, not bank rates.
+
+## Reading tools
+- **নতুন** badge on stories published since your last visit, and a count on the home banner.
+- Stories you opened get a ✓ and fade, so you can see what you have not read.
+- 🔖 **Save** a news story to read later (Saved page) · 📤 **Share** / 💬 **WhatsApp** on every story.
+- 📋 **Share today's digest** on the Top news page sends the top 5 Bangladesh + 5 world stories with links to WhatsApp or any app.
+- Search now looks inside the latest news too. Top news page has বাংলাদেশ / বিশ্ব tabs.
+- Saved items, read marks and city are stored only on the reader's own device.
+
 ## Set up (one time, ~5 minutes)
 1. Upload ALL of these files to your GitHub repo **keeping the folders**.
    - If your computer won't upload the hidden `.github` folder: on GitHub click **Add file → Create new file**, type the name `.github/workflows/update-news.yml` (typing `/` makes folders) and paste the contents of that file.
