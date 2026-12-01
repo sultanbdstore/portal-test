@@ -16,6 +16,8 @@ FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text(encoding="utf-8")
 OUT = ROOT / "data" / "news.json"
 UA = "Mozilla/5.0 (compatible; DailyDhakaNewsBot/1.0)"
 MAX_PER_FEED, MAX_TOTAL, MAX_AGE_DAYS = 30, 400, 10
+SUMMARY_CHARS = 160        # short excerpt only — readers click through to the publisher for the full story
+STORE_IMAGES = False       # publisher photos are NOT copied or linked (copyright). Set True only if you have permission.
 
 # keyword hints used when a feed does not say which section an item belongs to
 CAT_WORDS = [
@@ -74,7 +76,7 @@ def classify(feed_cat, categories, title, summary):
             return cat
     return "national"
 
-def parse_feed(data, feed):
+def parse_feed(data, feed, gnews=False):
     data = data.lstrip(b"\xef\xbb\xbf").lstrip()
     root = ET.fromstring(data)
     entries = [e for e in root.iter() if local(e.tag) in ("item", "entry")]
@@ -109,10 +111,16 @@ def parse_feed(data, feed):
             if m:
                 f["img"] = m.group(1)
         d = parse_date(f.get("date")) or datetime.now(timezone.utc)
-        summary = clean(f.get("desc", ""), 220)
+        summary = clean(f.get("desc", ""), SUMMARY_CHARS)
+        title = f["title"]
+        if gnews:   # Google News headlines look like "Title - Publisher"; its description is only a link list
+            summary = ""
+            title = re.sub(r"\s+[-–—]\s+[^-–—]{2,40}$", "", title).strip() or title
+            f["img"] = ""
+        f["title"] = title
         if summary.lower().startswith(f["title"].lower()[:40]):
             summary = ""
-        img = f.get("img") or ""
+        img = (f.get("img") or "") if STORE_IMAGES else ""
         if img.startswith("//"):
             img = "https:" + img
         if not img.startswith("http"):
@@ -133,14 +141,23 @@ def fetch(url):
 def main():
     items, ok, failed = [], [], []
     for feed in FEEDS:
-        try:
-            got = parse_feed(fetch(feed["url"]), feed)
+        got, used = [], None
+        for url in (feed.get("urls") or [feed["url"]]):       # try each address until one gives items
+            try:
+                got = parse_feed(fetch(url), feed, gnews="news.google.com" in url)
+                if got:
+                    used = url
+                    break
+                print(f'  .. {feed["name"]}: no items at {url}')
+            except Exception as ex:
+                print(f'  .. {feed["name"]}: {type(ex).__name__} at {url}: {ex}')
+        if got:
             items += got
-            (ok if got else failed).append(f'{feed["name"]} ({len(got)})' if got else f'{feed["name"]} (0 items)')
-            print(f'OK   {feed["name"]}: {len(got)} items')
-        except Exception as ex:
+            ok.append(f'{feed["name"]} ({len(got)})')
+            print(f'OK   {feed["name"]}: {len(got)} items via {used}')
+        else:
             failed.append(feed["name"])
-            print(f'FAIL {feed["name"]}: {type(ex).__name__}: {ex}')
+            print(f'FAIL {feed["name"]}: no working address')
     if not items:
         print("No items fetched from any feed — keeping the existing news.json.")
         return 0
@@ -160,7 +177,9 @@ def main():
     if old.get("items") == uniq:
         print("News unchanged — nothing to write.")
         return 0
-    OUT.write_text(json.dumps({"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "sources_ok": ok, "sources_failed": failed, "items": uniq}, ensure_ascii=False, indent=1), encoding="utf-8")
+    used_names = {i["source"] for i in uniq}
+    sources = [{"name": f["name"], "site": f.get("site", ""), "lang": f["lang"]} for f in FEEDS if f["name"] in used_names]
+    OUT.write_text(json.dumps({"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "sources": sources, "sources_ok": ok, "sources_failed": failed, "items": uniq}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Wrote {len(uniq)} items. OK: {len(ok)} feeds, failed: {len(failed)}.")
     return 0
 

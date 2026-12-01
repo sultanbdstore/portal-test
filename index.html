@@ -6,7 +6,7 @@
 <title>The Daily Dhaka — News, Stories, Games & Tools</title>
 <meta name="description" content="A free online magazine: stories to read, classic games to play and handy tools — all in one place.">
 <meta name="theme-color" content="#faf7f0">
-<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNjM2NmYxIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjJkM2VlIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMjIgMjBsLTEwIDEyIDEwIDEyTTQyIDIwbDEwIDEyLTEwIDEyTTM2IDE2bC04IDMyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&family=Playfair+Display:wght@600;700;800;900&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -90,6 +90,7 @@ canvas{max-width:100%;height:auto;background:#10151f;border-radius:10px;touch-ac
 .nstory .meta{margin-top:4px}.chip{text-decoration:none;display:inline-block}.chip small{opacity:.7}
 html[data-lang=bn] body,html[data-lang=bn] .nav a,html[data-lang=bn] .btn,html[data-lang=bn] .chip{letter-spacing:0}
 html[data-lang=bn] .nav a{text-transform:none;font-size:15px}html[data-lang=bn] .brand-sub{letter-spacing:.12em}
+.srcb{color:var(--acc2);font-weight:700}
 /* misc */
 .search{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:100;display:grid;align-items:start;justify-items:center;padding:60px 14px}.search[hidden]{display:none}
 .search-box{background:var(--paper);width:min(680px,100%);border-radius:12px;padding:16px;max-height:80vh;overflow:auto}.search-top{display:flex;gap:10px}
@@ -103,6 +104,16 @@ html[data-lang=bn] .nav a{text-transform:none;font-size:15px}html[data-lang=bn] 
 @media(max-width:600px){.tools4{grid-template-columns:repeat(2,1fr)}.gotd small{margin-left:0}.grid3{grid-template-columns:1fr}.arcade{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr}.nav-in{justify-content:flex-start}.side .story{grid-template-columns:90px 1fr}.body{font-size:var(--fs,18px)}.mast{padding-top:14px}}
 @media print{.util,.nav,.ticker,.foot,.acts,#toast,.prog{display:none!important}body{background:#fff;color:#000}}
 @media(prefers-reduced-motion:reduce){.tick-track{animation:none}*{transition:none!important}}
+
+.topgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.tsec{font-family:'Playfair Display',serif;font-size:24px;margin:0 0 6px;padding-bottom:8px;border-bottom:3px solid var(--acc)}
+.topc{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line,#ddd)}
+.topc h3{font-size:17px;line-height:1.35;margin:0 0 4px}.topc p{margin:0 0 4px;font-size:14px;opacity:.8}
+.tnum{flex:0 0 32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px}
+.multi{color:var(--acc);font-weight:700}
+.topban{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;background:var(--acc);color:#fff;padding:14px 18px;border-radius:12px;margin-bottom:18px;text-decoration:none}
+.topban b{font-size:18px}.topban span{opacity:.9;font-size:14px}
+@media(max-width:760px){.topgrid{grid-template-columns:1fr}}
 
 </style>
 </head>
@@ -158,6 +169,7 @@ window.PORTAL = {
   facebook: "https://facebook.com/yourpage",
   whatsapp: "",                         // optional: 8801XXXXXXXXX
   cats: { tech:"Technology", science:"Science", business:"Business", sports:"Sports", health:"Health", food:"Food", life:"Lifestyle", travel:"Travel", opinion:"Opinion" },
+  newsImages: false,   // keep false: publisher photos are not shown (copyright). Cards use a coloured icon instead.
   weather: { city:"Dhaka", lat:23.81, lon:90.41 }   // live weather in the top bar (needs internet)
 };
 
@@ -420,7 +432,7 @@ window.QUOTES_BN = [["এগিয়ে যাওয়ার গোপন ক�
     'Search stories, topics, tags…': 'গল্প, বিষয় বা ট্যাগ খুঁজুন…', 'Your email': 'আপনার ইমেইল', 'Search': 'অনুসন্ধান', 'Theme': 'থিম', 'Close': 'বন্ধ', 'Sections ': 'বিভাগ',
     'Live weather': 'আবহাওয়া',
     // --- home ---
-    '📚 Magazine & features': '📚 ম্যাগাজিন ও ফিচার', '📰 News': '📰 খবর', 'Last updated': 'সর্বশেষ আপডেট', 'Refresh': 'রিফ্রেশ',
+    '📚 Magazine & features': '📚 ম্যাগাজিন ও ফিচার', '📰 News': '📰 খবর', '🔥 Top news': '🔥 শীর্ষ খবর', '🔥 Today’s top news': '🔥 আজকের শীর্ষ খবর', 'Bangladesh & World · tap to read →': 'বাংলাদেশ ও বিশ্ব · পড়তে ট্যাপ করুন →', 'Last updated': 'সর্বশেষ আপডেট', 'Refresh': 'রিফ্রেশ',
     '🎮 Games': '🎮 গেমস', '🧰 Tools': '🧰 টুলস', '🎯 Game of the day': '🎯 আজকের গেম', 'Sources:': 'সূত্র:', 'Language': 'ভাষা', 'Email': 'ইমেইল', 'Menu': 'মেনু',
     'mile': 'মাইল', 'inch': 'ইঞ্চি', 'ton': 'টন', 'Rahim Karim Sumi': 'রহিম\nকরিম\nসুমি', 'Try': 'চেষ্টা করুন',
     'All games →': 'সব গেম →', 'More →': 'আরও →', 'All tools →': 'সব টুলস →', 'Game of the day': 'আজকের গেম', 'tap to play': 'খেলতে ট্যাপ করুন', 'Most read': 'সবচেয়ে বেশি পঠিত',
@@ -1129,7 +1141,7 @@ window.mountTools = function (el) {
   setBrand();
   function setDateline() { var bnm = I18N.lang === 'bn', a = NOW.toLocaleDateString(bnm ? 'bn-BD' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }), b = NOW.toLocaleDateString(bnm ? 'en-GB' : 'bn-BD', { day: 'numeric', month: 'long', year: 'numeric' }); $('#dateline').textContent = a + ' · ' + b; }
   setDateline();
-  var navHtml = '<a href="#/" data-r="">Home</a><a href="#/news" data-r="news">📰 News</a>' + Object.keys(P.cats).map(function (k) { return '<a href="#/c/' + k + '" data-r="c/' + k + '">' + P.cats[k] + '</a>'; }).join('') + '<a href="#/games" data-r="games">🎮 Games</a><a href="#/tools" data-r="tools">🧰 Tools</a>';
+  var navHtml = '<a href="#/" data-r="">Home</a><a href="#/top" data-r="top">🔥 Top news</a><a href="#/news" data-r="news">📰 News</a>' + Object.keys(P.cats).map(function (k) { return '<a href="#/c/' + k + '" data-r="c/' + k + '">' + P.cats[k] + '</a>'; }).join('') + '<a href="#/games" data-r="games">🎮 Games</a><a href="#/tools" data-r="tools">🧰 Tools</a>';
   $('#nav').innerHTML = navHtml;
   $('#footCats').innerHTML = Object.keys(P.cats).map(function (k) { return '<a href="#/c/' + k + '">' + P.cats[k] + '</a>'; }).join('');
   function buildTicker() {
@@ -1169,7 +1181,7 @@ window.mountTools = function (el) {
   // pages
   function home() {
     var lead = A.filter(function (a) { return a.lead; })[0] || A[0], rest = A.filter(function (a) { return a !== lead; });
-    var h = newsBlock() || '<div class="front"><a class="story lead" href="#/a/' + lead.id + '"><div class="thumb" style="--h:' + lead.hue + '">' + lead.emoji + '</div><span class="cat" style="margin-top:12px;display:block">' + P.cats[lead.cat] + '</span><h2>' + esc(lead.title) + '</h2><p>' + esc(lead.dek) + '</p><div class="meta" style="margin-top:8px">' + esc(lead.author) + ' · ' + fmt(lead.date) + ' · ' + rd(lead.read, 1) + '</div></a>' +
+    var h = (newsBlock() ? '<a class="topban" href="#/top"><b>🔥 Today’s top news</b><span>Bangladesh & World · tap to read →</span></a>' : '') + newsBlock() || '<div class="front"><a class="story lead" href="#/a/' + lead.id + '"><div class="thumb" style="--h:' + lead.hue + '">' + lead.emoji + '</div><span class="cat" style="margin-top:12px;display:block">' + P.cats[lead.cat] + '</span><h2>' + esc(lead.title) + '</h2><p>' + esc(lead.dek) + '</p><div class="meta" style="margin-top:8px">' + esc(lead.author) + ' · ' + fmt(lead.date) + ' · ' + rd(lead.read, 1) + '</div></a>' +
       '<div class="side">' + rest.slice(0, 4).map(function (a) { return story(a); }).join('') + '</div></div>';
     h += '<div class="sec-title"><h2>🎮 Games arcade</h2><a href="#/games">All ' + Object.keys(window.GAMES).length + ' games →</a></div>' + gotd() + arcade(12);
     h += teasers();
@@ -1267,20 +1279,21 @@ window.mountTools = function (el) {
     if (m < 10080) { var dd = Math.round(m / 1440); return bnm ? n(dd) + ' দিন আগে' : dd + ' d ago'; }
     return fmt(d);
   }
+  function srcLabel(n) { return (I18N.lang === 'bn' ? 'সূত্র: ' : 'Source: ') + esc(n.source) + ' ↗'; }
   function nthumb(n) {
-    var c = NCAT[n.cat] || NCAT.national, img = safeUrl(n.image);
+    var c = NCAT[n.cat] || NCAT.national, img = P.newsImages ? safeUrl(n.image) : '';
     return '<div class="thumb" style="--h:' + c[2] + '">' + c[1] + (img ? '<img loading="lazy" referrerpolicy="no-referrer" alt="" src="' + esc(img) + '" onerror="this.remove()">' : '') + '</div>';
   }
   function ncard(n, o) {
     o = o || {}; var c = NCAT[n.cat] || NCAT.national;
-    return '<a class="story nstory" href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener noreferrer">' + nthumb(n) + '<div><span class="cat">' + c[0] + '</span><h3>' + esc(n.title) + '</h3>' + (o.sum && n.summary ? '<p>' + esc(n.summary) + '</p>' : '') + '<div class="meta">' + esc(n.source) + ' · ' + ago(n.published) + '</div></div></a>';
+    return '<a class="story nstory" href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener noreferrer">' + nthumb(n) + '<div><span class="cat">' + c[0] + '</span><h3>' + esc(n.title) + '</h3>' + (o.sum && n.summary ? '<p>' + esc(n.summary) + '</p>' : '') + '<div class="meta"><b class="srcb">' + srcLabel(n) + '</b> · ' + ago(n.published) + '</div></div></a>';
   }
   function newsBlock() {
     var l = newsList(); if (!l.length) return '';
     var lead = l.filter(function (n) { return n.image; })[0] || l[0], rest = l.filter(function (n) { return n !== lead; });
     var c = NCAT[lead.cat] || NCAT.national;
     var h = '<div class="sec-title" style="margin-top:0"><h2>📰 Latest news</h2><a href="#/news">All news →</a></div>' +
-      '<div class="front"><a class="story lead nstory" href="' + esc(safeUrl(lead.link)) + '" target="_blank" rel="noopener noreferrer">' + nthumb(lead) + '<span class="cat" style="margin-top:12px;display:block">' + c[0] + '</span><h2>' + esc(lead.title) + '</h2>' + (lead.summary ? '<p>' + esc(lead.summary) + '</p>' : '') + '<div class="meta" style="margin-top:8px">' + esc(lead.source) + ' · ' + ago(lead.published) + '</div></a>' +
+      '<div class="front"><a class="story lead nstory" href="' + esc(safeUrl(lead.link)) + '" target="_blank" rel="noopener noreferrer">' + nthumb(lead) + '<span class="cat" style="margin-top:12px;display:block">' + c[0] + '</span><h2>' + esc(lead.title) + '</h2>' + (lead.summary ? '<p>' + esc(lead.summary) + '</p>' : '') + '<div class="meta" style="margin-top:8px"><b class="srcb">' + srcLabel(lead) + '</b> · ' + ago(lead.published) + '</div></a>' +
       '<div class="side">' + rest.slice(0, 4).map(function (n) { return ncard(n); }).join('') + '</div></div>';
     h += '<div class="grid3" style="margin-top:22px">' + rest.slice(4, 10).map(function (n) { return ncard(n, { sum: 1 }); }).join('') + '</div>';
     return h;
@@ -1295,9 +1308,54 @@ window.mountTools = function (el) {
     else if (!all.length) body = '<div class="box"><h3>News is being set up</h3><p>The automatic news feed has not run yet. It will fill in after the first update (see README).</p></div>';
     else if (!list.length) body = '<p class="empty">No news in this section yet.</p>';
     else body = '<div class="grid3" id="nlist">' + list.slice(0, NEWS_PAGE).map(function (n) { return ncard(n, { sum: 1 }); }).join('') + '</div>' + (list.length > NEWS_PAGE ? '<p style="text-align:center;margin-top:20px"><button class="btn alt" id="nmore">Load more</button></p>' : '');
-    var src = NEWS && NEWS.items ? Object.keys(NEWS.items.reduce(function (o, n) { if (n.lang === I18N.lang || !newsList().length) o[n.source] = 1; return o; }, {})) : [];
-    return '<div class="sec-title" style="margin-top:0"><h2 style="font-size:34px">📰 Latest news</h2><span>' + up + ' <button class="chip" id="nref">🔄 Refresh</button></span></div>' + chips + body +
-      '<p class="meta" style="margin-top:22px">News headlines are collected automatically from the publishers below. Tap a story to read it on the publisher’s own website.</p>' + (src.length ? '<p class="meta"><b>Sources:</b> ' + src.map(esc).join(' · ') + '</p>' : '');
+    var rights = newsRights();
+    return '<div class="sec-title" style="margin-top:0"><h2 style="font-size:34px">📰 Latest news</h2><span>' + up + ' <button class="chip" id="nref">🔄 Refresh</button></span></div>' + chips + body + rights;
+  }
+  function newsRights() {
+    var bnm = I18N.lang === 'bn', used = {}; newsList().forEach(function (n) { used[n.source] = 1; });
+    var srcs = ((NEWS && NEWS.sources) || []).filter(function (s) { return used[s.name]; });
+    if (!srcs.length) srcs = Object.keys(used).map(function (n) { return { name: n, site: '' }; });
+    var srcHtml = srcs.map(function (s) { var u = safeUrl(s.site); return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>' : esc(s.name); }).join(' · ');
+    return '<div class="box" style="margin-top:26px"><h3>' + (bnm ? 'সূত্র ও স্বত্ব' : 'Sources & rights') + '</h3>' +
+      '<p class="meta" style="font-size:13.5px">' + (bnm ? 'এখানে শুধু শিরোনাম, সংক্ষিপ্ত অংশ ও মূল প্রতিবেদনের লিংক দেখানো হয়। সব প্রতিবেদন, ছবি ও স্বত্ব সংশ্লিষ্ট প্রকাশকের। পুরো খবর পড়তে খবরে ট্যাপ করে প্রকাশকের নিজস্ব ওয়েবসাইটে যান। আমরা কোনো প্রকাশকের সঙ্গে যুক্ত নই বা তাদের পক্ষ থেকে কিছু প্রকাশ করছি না। কোনো লিংক সরাতে চাইলে ইমেইল করুন: ' : 'Only headlines, a short excerpt and a link to the original report are shown. All reports, photos and rights belong to the respective publisher. Tap a story to read it on the publisher’s own website. This site is not affiliated with any publisher. To request removal of a link, email: ') + '<a href="mailto:' + esc(P.email) + '">' + esc(P.email) + '</a></p>' +
+      (srcHtml ? '<p style="margin-top:8px"><b>' + (bnm ? 'সূত্রসমূহ:' : 'Sources:') + '</b> ' + srcHtml + '</p>' : '') + '</div>';
+  }
+
+  // ---- Top news digest (BD + World) ----
+  function toks(t) { return (t || '').toLowerCase().replace(/[^ঀ-৿a-z0-9\s]/g, ' ').split(/\s+/).filter(function (w) { return w.length > 2; }); }
+  function topPick(items, n) {
+    var T = items.map(function (i) { return toks(i.title); }), sc = items.map(function (it, a) {
+      var seen = {}; seen[it.source] = 1;
+      items.forEach(function (o, b) { if (a === b || seen[o.source]) return; var x = T[a], y = T[b], c = 0; x.forEach(function (w) { if (y.indexOf(w) >= 0) c++; }); if (c >= 3 && c / Math.min(x.length, y.length) >= .4) seen[o.source] = 1; });
+      return Object.keys(seen).length;
+    });
+    var idx = items.map(function (_, i) { return i; }).sort(function (a, b) { return (sc[b] - sc[a]) || (new Date(items[b].published) - new Date(items[a].published)); });
+    var out = [], used = {};
+    var pk = [];
+    idx.forEach(function (i) { if (out.length >= n) return; var dup = pk.some(function (j) { var c = 0; T[i].forEach(function (w) { if (T[j].indexOf(w) >= 0) c++; }); return c >= 3 && c / Math.min(T[i].length, T[j].length) >= .4; }); if (dup) return; pk.push(i); out.push(Object.assign({}, items[i], { _n: sc[i] })); });
+    return out.sort(function (a, b) { return new Date(b.published) - new Date(a.published); });
+  }
+  function topCard(n, i) {
+    var bnm = I18N.lang === 'bn', num = bnm ? BNn(i + 1) : i + 1;
+    return '<a class="story nstory topc" href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener noreferrer"><div class="tnum">' + num + '</div><div><h3>' + esc(n.title) + '</h3>' + (n.summary ? '<p>' + esc(n.summary) + '</p>' : '') +
+      '<div class="meta"><b class="srcb">' + srcLabel(n) + '</b> · ' + ago(n.published) + (n._n > 1 ? ' · <span class="multi">' + (bnm ? BNn(n._n) + 'টি পত্রিকায়' : n._n + ' outlets') + '</span>' : '') + '</div></div></a>';
+  }
+  function topNews() {
+    var l = newsList(), bnm = I18N.lang === 'bn', cut = Date.now() - 36 * 3600000;
+    var fresh = l.filter(function (i) { return new Date(i.published) > cut; }); if (fresh.length < 10) fresh = l;
+    var bd = topPick(fresh.filter(function (i) { return i.cat !== 'world'; }), 10), wd = topPick(fresh.filter(function (i) { return i.cat === 'world'; }), 10);
+    return { bd: bd, wd: wd, bnm: bnm };
+  }
+  function topPage() {
+    var t = topNews(), bnm = t.bnm, up = NEWS && NEWS.updated ? (bnm ? 'সর্বশেষ আপডেট: ' : 'Last updated: ') + ago(NEWS.updated) : '';
+    var head = '<div class="sec-title" style="margin-top:0"><h2 style="font-size:34px">' + (bnm ? '🔥 আজকের শীর্ষ খবর' : '🔥 Today’s top news') + '</h2><span><span class="meta">' + up + '</span> <button class="chip" id="nref">🔄 ' + (bnm ? 'রিফ্রেশ' : 'Refresh') + '</button></span></div>' +
+      '<p class="meta" style="margin-bottom:14px">' + (bnm ? 'বাংলাদেশ ও বিশ্বের প্রধান খবর, একাধিক পত্রিকায় আসা খবর আগে। প্রতিটিতে ট্যাপ করলে মূল পত্রিকার পাতা খুলবে। প্রতি ঘণ্টায় নিজে থেকে হালনাগাদ হয়।' : 'Main news from Bangladesh and the world; stories covered by several papers come first. Tap any story to open the original paper. Updates itself every hour.') + '</p>';
+    if (!t.bd.length && !t.wd.length) return head + '<div class="box"><h3>' + (bnm ? 'খবর এখনো আসেনি' : 'News is being set up') + '</h3><p>' + (bnm ? 'প্রথমবার স্বয়ংক্রিয় আপডেট চললে এখানে খবর আসবে (README দেখুন)।' : 'It fills in after the first automatic update (see README).') + '</p></div>' + newsRights();
+    var col = function (title, arr) { return '<section class="topcol"><h2 class="tsec">' + title + '</h2>' + (arr.length ? arr.map(topCard).join('') : '<p class="empty">' + (bnm ? 'এখনো কোনো খবর নেই।' : 'Nothing yet.') + '</p>') + '</section>'; };
+    var used = {}; newsList().forEach(function (n) { used[n.source] = 1; });
+    var papers = ((NEWS && NEWS.sources) || []).filter(function (s) { return used[s.name] && safeUrl(s.site); }).map(function (s) { return '<a class="chip" href="' + esc(safeUrl(s.site)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + ' ↗</a>'; }).join('');
+    return head + '<div class="topgrid">' + col(bnm ? '🇧🇩 বাংলাদেশ' : '🇧🇩 Bangladesh', t.bd) + col(bnm ? '🌍 বিশ্ব' : '🌍 World', t.wd) + '</div>' +
+      (papers ? '<div class="box" style="margin-top:22px"><h3>' + (bnm ? '📰 অনলাইন পত্রিকা পড়ুন' : '📰 Read the papers online') + '</h3><div class="chips" style="justify-content:flex-start;margin-top:8px">' + papers + '</div></div>' : '') + newsRights();
   }
   function newsSetup(cat) {
     var rf = $('#nref'); if (rf) rf.onclick = function () { rf.textContent = '…'; loadNews(true).then(function () { buildTicker(); route(true); toast(I18N.lang === 'bn' ? 'খবর আপডেট হয়েছে' : 'News refreshed'); }); };
@@ -1312,11 +1370,12 @@ window.mountTools = function (el) {
     document.title = brand() + ' — ' + (I18N.lang === 'bn' ? (P.taglineBn || P.tagline) : P.tagline);
     var html;
     if (r === 'c') html = section(arg); else if (r === 'a') html = article(arg); else if (r === 'games') html = gamesPage(); else if (r === 'g') html = gamePage(arg);
-    else if (r === 'tools') html = toolsPage(); else if (r === 'saved') html = savedPage(); else if (r === 's') html = searchPage(arg); else if (r === 'news') html = newsPage(arg); else if (r === 'me') html = mePage(); else if (r === 'about') html = aboutPage(); else if (r === '') html = home(); else html = notFound();
+    else if (r === 'tools') html = toolsPage(); else if (r === 'saved') html = savedPage(); else if (r === 's') html = searchPage(arg); else if (r === 'news') html = newsPage(arg); else if (r === 'top') html = topPage(); else if (r === 'me') html = mePage(); else if (r === 'about') html = aboutPage(); else if (r === '') html = home(); else html = notFound();
     view.innerHTML = html;
     document.querySelectorAll('.nav a').forEach(function (a) { a.classList.toggle('on', a.dataset.r === (r === 'c' ? 'c/' + arg : r === 'g' ? 'games' : r)); });
     if (r === 'g' && window.GAMES[arg]) { cleanup = window.GAMES[arg].mount($('#game')); track('game', arg); }
     if (r === 'news') { NEWS_PAGE = 24; newsSetup(arg || 'all'); }
+    if (r === 'top') newsSetup('all');
     if (r === 'games') $('#gf').onclick = function (e) { var b = e.target.closest('[data-t]'); if (!b) return; this.querySelectorAll('.chip').forEach(function (c) { c.classList.toggle('on', c === b); }); document.querySelectorAll('.arcade .gcard').forEach(function (c) { c.style.display = (b.dataset.t === 'all' || c.dataset.type === b.dataset.t) ? '' : 'none'; }); };
     if (r === 'me' && $('#wipe')) $('#wipe').onclick = function () { if (confirm('Delete your saved stories, scores, level and badges on this device?')) { try { localStorage.clear(); } catch (e) {} location.reload(); } };
     if (r === 'tools') window.mountTools($('#tools'));
@@ -1362,11 +1421,10 @@ window.mountTools = function (el) {
       .then(function (r) { return r.json(); }).then(function (d) { var c = d.current; if (c) $('#wx').textContent = (codes[c.weather_code] || '🌡') + ' ' + W.city + ' ' + Math.round(c.temperature_2m) + '°C'; }).catch(function () {});
   })();
   // ---- installable + works offline ----
-  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 
   $('#langBtn').onclick = function () { I18N.set(I18N.lang === 'bn' ? 'en' : 'bn'); };
   I18N.on(function () { setBrand(); setDateline(); buildTicker(); route(); });
-  function liveRoute() { var r0 = location.hash.replace(/^#\/?/, '').split('/')[0]; return r0 === '' || r0 === 'news'; }
+  function liveRoute() { var r0 = location.hash.replace(/^#\/?/, '').split('/')[0]; return r0 === '' || r0 === 'news' || r0 === 'top'; }
   function refreshNews() { loadNews().then(function () { buildTicker(); if (liveRoute()) route(true); }); }
   setInterval(refreshNews, 10 * 60 * 1000);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) refreshNews(); });

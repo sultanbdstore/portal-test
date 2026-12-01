@@ -1,22 +1,168 @@
 [
-  {"name": "BBC News বাংলা",   "url": "https://feeds.bbci.co.uk/bengali/rss.xml",          "lang": "bn", "cat": "auto"},
-  {"name": "প্রথম আলো",         "url": "https://www.prothomalo.com/feed",                   "lang": "bn", "cat": "auto"},
-  {"name": "জাগো নিউজ ২৪",      "url": "https://www.jagonews24.com/rss/rss.xml",            "lang": "bn", "cat": "auto"},
-  {"name": "বাংলা ট্রিবিউন",     "url": "https://www.banglatribune.com/feed/",               "lang": "bn", "cat": "auto"},
-  {"name": "রাইজিংবিডি",         "url": "https://www.risingbd.com/rss/rss.xml",              "lang": "bn", "cat": "auto"},
-  {"name": "আজকের পত্রিকা",     "url": "https://www.ajkerpatrika.com/feed/",                "lang": "bn", "cat": "auto"},
-  {"name": "বিডি২৪লাইভ",        "url": "https://www.bd24live.com/bangla/feed/",             "lang": "bn", "cat": "auto"},
-  {"name": "দৈনিক বাংলাদেশ",     "url": "https://www.daily-bangladesh.com/rss/rss.xml",      "lang": "bn", "cat": "auto"},
-
-  {"name": "The Daily Star",   "url": "https://www.thedailystar.net/frontpage/rss.xml",    "lang": "en", "cat": "national"},
-  {"name": "Dhaka Tribune",    "url": "https://www.dhakatribune.com/feed",                 "lang": "en", "cat": "auto"},
-  {"name": "The Dhaka Post",   "url": "https://thedhakapost.com/rss.xml",                  "lang": "en", "cat": "auto"},
-  {"name": "The Asian Age",    "url": "https://dailyasianage.com/rss/feed.xml",            "lang": "en", "cat": "auto"},
-  {"name": "BBC News",         "url": "https://feeds.bbci.co.uk/news/world/rss.xml",       "lang": "en", "cat": "world"},
-  {"name": "BBC Sport",        "url": "https://feeds.bbci.co.uk/sport/rss.xml",            "lang": "en", "cat": "sports"},
-  {"name": "BBC Business",     "url": "https://feeds.bbci.co.uk/news/business/rss.xml",    "lang": "en", "cat": "business"},
-  {"name": "BBC Technology",   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",  "lang": "en", "cat": "tech"},
-  {"name": "BBC Health",       "url": "https://feeds.bbci.co.uk/news/health/rss.xml",      "lang": "en", "cat": "health"},
-  {"name": "BBC Science",      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "lang": "en", "cat": "science"},
-  {"name": "BBC Entertainment","url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",  "lang": "en", "cat": "entertainment"}
+  {
+    "name": "BBC News বাংলা",
+    "url": "https://feeds.bbci.co.uk/bengali/rss.xml",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.bbc.com/bengali"
+  },
+  {
+    "name": "প্রথম আলো",
+    "url": "https://www.prothomalo.com/feed",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.prothomalo.com"
+  },
+  {
+    "name": "কালের কণ্ঠ",
+    "site": "https://www.kalerkantho.com",
+    "urls": [
+      "https://www.kalerkantho.com/rss.xml",
+      "https://www.kalerkantho.com/feed",
+      "https://news.google.com/rss/search?q=site:kalerkantho.com+when:2d&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "lang": "bn",
+    "cat": "auto"
+  },
+  {
+    "name": "সমকাল",
+    "site": "https://samakal.com",
+    "urls": [
+      "https://samakal.com/rss.xml",
+      "https://samakal.com/feed",
+      "https://news.google.com/rss/search?q=site:samakal.com+when:2d&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "lang": "bn",
+    "cat": "auto"
+  },
+  {
+    "name": "যুগান্তর",
+    "site": "https://www.jugantor.com",
+    "urls": [
+      "https://www.jugantor.com/feed/rss.xml",
+      "https://www.jugantor.com/rss.xml",
+      "https://news.google.com/rss/search?q=site:jugantor.com+when:2d&hl=bn&gl=BD&ceid=BD:bn"
+    ],
+    "lang": "bn",
+    "cat": "auto"
+  },
+  {
+    "name": "জাগো নিউজ ২৪",
+    "url": "https://www.jagonews24.com/rss/rss.xml",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.jagonews24.com"
+  },
+  {
+    "name": "বাংলা ট্রিবিউন",
+    "url": "https://www.banglatribune.com/feed/",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.banglatribune.com"
+  },
+  {
+    "name": "রাইজিংবিডি",
+    "url": "https://www.risingbd.com/rss/rss.xml",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.risingbd.com"
+  },
+  {
+    "name": "আজকের পত্রিকা",
+    "url": "https://www.ajkerpatrika.com/feed/",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.ajkerpatrika.com"
+  },
+  {
+    "name": "বিডি২৪লাইভ",
+    "url": "https://www.bd24live.com/bangla/feed/",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.bd24live.com"
+  },
+  {
+    "name": "দৈনিক বাংলাদেশ",
+    "url": "https://www.daily-bangladesh.com/rss/rss.xml",
+    "lang": "bn",
+    "cat": "auto",
+    "site": "https://www.daily-bangladesh.com"
+  },
+  {
+    "name": "The Daily Star",
+    "url": "https://www.thedailystar.net/frontpage/rss.xml",
+    "lang": "en",
+    "cat": "national",
+    "site": "https://www.thedailystar.net"
+  },
+  {
+    "name": "Dhaka Tribune",
+    "url": "https://www.dhakatribune.com/feed",
+    "lang": "en",
+    "cat": "auto",
+    "site": "https://www.dhakatribune.com"
+  },
+  {
+    "name": "The Dhaka Post",
+    "url": "https://thedhakapost.com/rss.xml",
+    "lang": "en",
+    "cat": "auto",
+    "site": "https://thedhakapost.com"
+  },
+  {
+    "name": "The Asian Age",
+    "url": "https://dailyasianage.com/rss/feed.xml",
+    "lang": "en",
+    "cat": "auto",
+    "site": "https://dailyasianage.com"
+  },
+  {
+    "name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "lang": "en",
+    "cat": "world",
+    "site": "https://www.bbc.com/news"
+  },
+  {
+    "name": "BBC Sport",
+    "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+    "lang": "en",
+    "cat": "sports",
+    "site": "https://www.bbc.com/sport"
+  },
+  {
+    "name": "BBC Business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "lang": "en",
+    "cat": "business",
+    "site": "https://www.bbc.com/news/business"
+  },
+  {
+    "name": "BBC Technology",
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "lang": "en",
+    "cat": "tech",
+    "site": "https://www.bbc.com/news/technology"
+  },
+  {
+    "name": "BBC Health",
+    "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+    "lang": "en",
+    "cat": "health",
+    "site": "https://www.bbc.com/news/health"
+  },
+  {
+    "name": "BBC Science",
+    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "lang": "en",
+    "cat": "science",
+    "site": "https://www.bbc.com/news/science_and_environment"
+  },
+  {
+    "name": "BBC Entertainment",
+    "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+    "lang": "en",
+    "cat": "entertainment",
+    "site": "https://www.bbc.com/news/entertainment_and_arts"
+  }
 ]
