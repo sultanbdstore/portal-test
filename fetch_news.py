@@ -142,7 +142,12 @@ def main():
     items, ok, failed = [], [], []
     for feed in FEEDS:
         got, used = [], None
-        for url in (feed.get("urls") or [feed["url"]]):       # try each address until one gives items
+        urls = list(feed.get("urls") or [feed["url"]])
+        host = feed.get("site", "").replace("https://", "").replace("http://", "").strip("/")
+        if host and not any("news.google.com" in u for u in urls):      # last resort: Google News for that site
+            hl, ceid = ("bn", "BD:bn") if feed.get("lang") == "bn" else ("en", "BD:en")
+            urls.append(f"https://news.google.com/rss/search?q=site:{host}+when:2d&hl={hl}&gl=BD&ceid={ceid}")
+        for url in urls:       # try each address until one gives items
             try:
                 got = parse_feed(fetch(url), feed, gnews="news.google.com" in url)
                 if got:
