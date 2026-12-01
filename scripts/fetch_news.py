@@ -12,7 +12,12 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FEEDS = json.loads((ROOT / "scripts" / "feeds.json").read_text(encoding="utf-8"))
+_cands = [ROOT / "scripts" / "feeds.json", Path(__file__).resolve().parent / "feeds.json", ROOT / "feeds.json"]
+_feeds = next((c for c in _cands if c.exists()), None)
+if _feeds is None:
+    sys.exit("feeds.json not found. Put it in the 'scripts' folder next to fetch_news.py.")
+FEEDS = json.loads(_feeds.read_text(encoding="utf-8"))
+(ROOT / "data").mkdir(exist_ok=True)
 OUT = ROOT / "data" / "news.json"
 UA = "Mozilla/5.0 (compatible; DailyDhakaNewsBot/1.0)"
 MAX_PER_FEED, MAX_TOTAL, MAX_AGE_DAYS = 30, 400, 10
