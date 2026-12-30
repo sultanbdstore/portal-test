@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:25:50+00:00",
+ "updated": "2026-12-30T01:33:39+00:00",
  "sources": [
   {
    "name": "BBC News বাংলা",
@@ -104,7 +104,7 @@
  ],
  "sources_ok": [
   "BBC News বাংলা (13)",
-  "প্রথম আলো (30)",
+  "প্রথম আলো (8)",
   "কালের কণ্ঠ (30)",
   "সমকাল (30)",
   "যুগান্তর (30)",
@@ -116,6 +116,7 @@
   "দৈনিক বাংলাদেশ (30)",
   "The Daily Star (10)",
   "Dhaka Tribune (30)",
+  "The Dhaka Post (30)",
   "The Asian Age (30)",
   "BBC News (28)",
   "BBC Sport (30)",
@@ -127,9 +128,7 @@
   "স্থানীয়: পাবনা ও ঈশ্বরদী (30)",
   "স্থানীয়: গাজীপুর (30)"
  ],
- "sources_failed": [
-  "The Dhaka Post"
- ],
+ "sources_failed": [],
  "items": [
   {
    "id": "c8c5cad245",
@@ -140,7 +139,7 @@
    "area": "",
    "lang": "bn",
    "cat": "world",
-   "published": "2026-12-29T20:25:39+00:00",
+   "published": "2026-12-30T01:33:27+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/270c/live/a17ae330-03a1-11f2-9391-51c9875fea60.jpg"
   },
   {
@@ -152,44 +151,20 @@
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T20:25:39+00:00",
+   "published": "2026-12-30T01:33:27+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6745/live/9598bba0-0284-11f2-8dd8-dfa8a1db2bdb.jpg"
   },
   {
-   "id": "2e069dc7b2",
-   "title": "পোশাকশ্রমিকের ন্যূনতম মজুরি বাড়ল ৪ হাজার ৫০০ টাকা, প্রজ্ঞাপন জারি",
-   "summary": "নতুন মজুরিকাঠামোয় পোশাকশ্রমিকদের মাসিক সর্বনিম্ন মজুরি হয়েছে ১৭ হাজার টাকা। আগে ন্যূনতম মজুরি ছিল ১২ হাজার ৫০০ টাকা।",
-   "link": "https://www.prothomalo.com/business/aje68a7uzh",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T20:12:02+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/6hvfb379/1.avif?w=280"
-  },
-  {
-   "id": "1b335940a7",
-   "title": "বাতিল পাসপোর্টেই ভারতের ইমিগ্রেশন পার হন শেখ হাসিনা: দ্য হিন্দু",
+   "id": "84a40ee238",
+   "title": "ঈশ্বরদীতে রাতে তিন ফসলি জমির মাটি কাটার মহোৎসব, নীরব প্রশাসন!",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5wVBVV95cUxPbTlLVFdJeUp5eV9vaHQ3QUFVRzg5TkU4STV3Z0xDVHRITGpYcDNyaERpR1VZaUE0dExNWEZHNG9LZUQ2bnB1aGlxTi1lYjZWb3JoRHppLVRjMmRUNjBrOG5SQkJVUmJxTlVldF9ONUJmeUt2QmZIRG9pRmR2cFEzNXRzN2N2VnRlZUNKc3V3c2FkNllvMF9MU3dTMUc4TWNwNVNhd3BDbmgtUEVSX1NLQThGSkJfaTI5SVJ0QWZ5bFl1dHgtSkFxZkNWZWxFWVp2YzZJcmRBMHNsQ0ZyMjdySTVTTWVsWnVCM3lCM2RRQ1JPcTJqS2tEemozYlFfNDFaSHNyZy1EMHl0TXBicWduNmlONExfWk9VcXlHcEVTNGxOd1dTVVlkbkQ5M21HY01TaG9BWGFyRnhaeHMxbmp3U2xUdkRNN0I0dmNBQU4zckhCaGlxSWZXQUVyMFRrdWZ1S01EcHNrSlBSdXdxbVA1ajhCamFMZmtBeGFsel9zNnVQM1Zza0lSLUoteU1Ibnh0M0otTFBFMlcwV0FRX2lkOHdiUTB6d0Y4LXJfNkZ2dDRqT3BBZEp0eVlLczhJTC1femxwU1J6U3h5enBQSmpRWVc5YVpBSDlhcWxtX3hiRlF2M0Jkclo3Y3ZabTNxRWFPTUlDaDdzcUJGSU1QX3FRbTBMSWJ0dkpQcGV3WjFRdHF0czhZZ1pQZVNIS2NBM180M1VzQlZWallRam44T2V3TzZMSlRXb1B5WW8zSkU4UFF1cTZPQnFESjVVZXNrUm82WWRhWGRWdjB2UzhkeXJDOVRhcl9DaTZycGg3R2huR2V1QUUxdDd6WmNiWjRUYzUwajR4aFRqTjZEOFJVOWpyRTM3dlJXLWlaaFEzbjlWNlpwcmRER0hBYW9UX2g1XzUtZU45WDV0ZklPTjUybzhwM01Zb21BQk5EclhnWnJ1SjRzMHh1YWd0eThvTXpuNWJWTjFIeWpUWQ?oc=5",
-   "source": "সমকাল",
-   "area": "",
+   "link": "https://news.google.com/rss/articles/CBMitgVBVV95cUxNMmVEZXlpUVZHZThhQlBHMDl0bmJIS1dqU3hfWlpvU2s4LWlrOHBRbVVLR0tSNHIzWVFzUDhrS2VHM3hETmtiUkRMWVRSekdsWkRaS1FsX2hOUGN6bktTeGUxcDdWbXRTT0tNV2dJM1Y0Y2tNLTNUbS1lN29vbWxzNVZQU1BqVzNJMUFaYXQxLUtha3VBS2E1VGNzQlY0LTZ3SnMxZnJYRm5UNDdhdXhiZWZOaHNiQmdnU2RCX3hFaVVRZzZHZzVKaEotSy10eHB3UEFlcjE1NjRSQU1PV2lhNEUyMmF0WldqNDJTVG1kVVUzd3BEUGZfU3JtUnlyVjZ2bUhkelNHbzZEWFRvSHl4ZS1BeF9IV0JvZElGTzNfMDI4ZVY2OE8zbE5wMlRndXVtUGFXMGtvM2xhN1hCTzR4UC1BUFJMV3lhcm0wUlJLVkY4V1pMbjNJbEs5VjVaX1VnUHBwY1d1VWJETFdIMnJETFNlMVJ6MFBMazg0X0VnaXVhd2NSb29aRHYzelhNdXBFZVB0RllibmVmZGFielRvRzQ0UWdOMFI2Q3JrNnVsaGRpdGtVSzBLVERmNGJvblJ5ZllsY0IyVW1nazBPZmFhQS1udjRIQUM3Y1VWcWczcngtcHdfdnpON1ZiMFNhNWVWbHpZbmx4SzRuVUMwYVBxdVBueFd1c1RBUWRRM2hnNWlQaERKcWhQMWI0c1hrdWduUlhpcXVESU5zb1BYbnoxYkxwRzJCQTRiY0o3Z0hRVkpBNVdHcHlTeHlndC0yNGo3bllfdjJLVU5JZ2pFX2o0YmJBV0hsdy1kcVpCNUoxVWZCNURySFVrd0lpTUI3dGs0RHlSYWRKenVVOHN5N2tOdDN3ZHB6YTltc29KYmJWd2FOTENWbUxhVENBNl9aTlhGd1hfOUZR?oc=5",
+   "source": "www.tritiyamatra.com",
+   "area": "pabna",
    "lang": "bn",
-   "cat": "world",
-   "published": "2026-12-29T20:07:49+00:00",
+   "cat": "national",
+   "published": "2026-12-30T01:29:17+00:00",
    "image": ""
-  },
-  {
-   "id": "2c4e783658",
-   "title": "Man City's Donnarumma dropped for Everton game",
-   "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T20:00:14+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58ac/live/b39c3630-03c0-11f2-8023-254009876ebe.jpg"
   },
   {
    "id": "998c455c60",
@@ -200,19 +175,463 @@
    "area": "",
    "lang": "en",
    "cat": "world",
-   "published": "2026-12-29T19:53:33+00:00",
+   "published": "2026-12-30T01:21:28+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "id": "c12a44afe5",
-   "title": "শেখ হাসিনার প্রত্যর্পণের বদলে স্বেচ্ছায় ফেরার পথেই জোর ভারতের",
-   "summary": "গণ-অভ্যুত্থানে ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে প্রত্যর্পণের পরিবর্তে স্বেচ্ছায় বাংলাদেশে ফেরার পথ অনুসরণের ওপর জোর দিয়েছে ভারত। প্রতিবেশী দেশটি…",
-   "link": "https://www.jagonews24.com/national/news/1195391",
+   "id": "8c9e3d3710",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "area": "",
+   "lang": "en",
+   "cat": "world",
+   "published": "2026-12-30T01:21:01+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg"
+  },
+  {
+   "id": "d8dc553634",
+   "title": "Myanmar’s Unwillingness to Comply With ICJ Verdict Jolts Global Conscience",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3FNOVFuRHVvS3huZEp2VXVXenhqc1REWVk3dzBRWVh0UGt2NmtwNWVVMTFuVnFoYm1Ta1pIXzVLejliY3dCM0RJNHVsQm16aXBlZFNPSHhBaEFUcnBkcnpKakJBTWs2OFQyTGtJWm8tOFBad0xRNUN6c0hSb1p2T29VWEFrUWdzU0hlaFUyMzF4cmdhUmY0aGozU0d0bU9XZlRiX2FaLUh2Yktpb2ZIcw?oc=5",
+   "source": "The Asian Age",
+   "area": "",
+   "lang": "en",
+   "cat": "science",
+   "published": "2026-12-30T01:14:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "55dcb3d73e",
+   "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ",
+   "summary": "তিনবারের প্রধানমন্ত্রী ও বাংলাদেশ জাতীয়তাবাদী দলের (বিএনপি) চেয়ারপারসন খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ...",
+   "link": "https://www.jagonews24.com/national/news/1195398",
    "source": "জাগো নিউজ ২৪",
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T19:48:44+00:00",
+   "published": "2026-12-30T01:09:13+00:00",
+   "image": ""
+  },
+  {
+   "id": "7f7cfea94f",
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "area": "",
+   "lang": "en",
+   "cat": "world",
+   "published": "2026-12-30T01:03:49+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg"
+  },
+  {
+   "id": "5d6dd51997",
+   "title": "বীর প্রতীক ডা. সিতারা বেগম মারা গেছেন",
+   "summary": "মহান মুক্তিযুদ্ধের অন্যতম বীর সেনানী, ‘বীরপ্রতীক’ খেতাবপ্রাপ্ত চিকিৎসক ও সাবেক সেনা কর্মকর্তা ডা. সিতারা মারা গেছেন...",
+   "link": "https://www.jagonews24.com/national/news/1195397",
+   "source": "জাগো নিউজ ২৪",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T01:01:34+00:00",
+   "image": ""
+  },
+  {
+   "id": "76c3a5deb3",
+   "title": "এক আপসহীন নেতৃত্ব",
+   "summary": "৩০ ডিসেম্বর বাংলাদেশের সাবেক প্রধানমন্ত্রী ও বাংলাদেশ জাতীয়তাবাদী দলের চেয়ারপারসন খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী। বাংলাদেশের প্রথম নারী প্রধানমন্ত্রী…",
+   "link": "https://www.ajkerpatrika.com/op-ed/column/ajp8c7fq59s15",
+   "source": "আজকের পত্রিকা",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T01:00:27+00:00",
+   "image": "https://images.ajkerpatrika.com/original_images/Atfgvfxhnb-d70c04.jpg"
+  },
+  {
+   "id": "e1f6783b64",
+   "title": "‘শুনেছি’ পদে লোক নিয়োগ দেওয়া হবে",
+   "summary": "অনলাইনে খবরের কোনো অভাব নেই। ঘটনা ঘটুক আর না-ই ঘটুক, খবর ঠিকই পাওয়া যায়। ইদানীং খবরের চেয়ে গুজবের চাহিদাই বোধ হয় বেশি। সেই চাহিদা মেটাতে একটি প্রতিষ্ঠান বেশ…",
+   "link": "https://www.prothomalo.com/fun/729njj161o",
+   "source": "প্রথম আলো",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T01:00:00+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/7qdyp2qt/niyog-web.jpg.jpeg?w=280"
+  },
+  {
+   "id": "7e80d5b99b",
+   "title": "ছোট রূপচাঁদা আর বড় রূপচাঁদা কি একই প্রজাতির মাছ?",
+   "summary": "ছোট রূপচাঁদা আর বড় রূপচাঁদা একই প্রজাতির হতে পারে। মাছের আকার বাড়ার সঙ্গে সঙ্গে শরীরও বড় হয়। ছোট অবস্থায় যে মাছ হাতের তালুতে এঁটে যায়, বড় হলে সেটিই বেশ বড় আকার…",
+   "link": "https://www.kishoralo.com/feature/01e1q35p6d",
+   "source": "প্রথম আলো",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T01:00:00+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/up4upfhh/pomfret.png?w=280"
+  },
+  {
+   "id": "9369a2f92a",
+   "title": "১৬ বছর বয়সে ঘর ছেড়ে মুম্বাই, হোটেলের চাকরিও পাননি নাসিরুদ্দিন শাহ",
+   "summary": "মাত্র ১৬ বছর বয়সে নায়ক হওয়ার স্বপ্ন নিয়ে বাড়ি ছেড়েছিলেন তিনি। গন্তব্য ছিল মুম্বাই, তাঁর ধারণা ছিল, বলিউডে নায়ক হতে গেলে শুধু শহরটিতে পৌঁছাতে পারলেই হবে।",
+   "link": "https://www.prothomalo.com/entertainment/bollywood/e5mjcgx6dn",
+   "source": "প্রথম আলো",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T01:00:00+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-10-24/qu8g7od9/ANI-20261024130142.jpg?w=280"
+  },
+  {
+   "id": "8225d94dc8",
+   "title": "এক বছরে গবেষণাপত্রে ভুয়া সূত্র ছিল ১ লাখ ২৮ হাজারের বেশি",
+   "summary": "এআই কখনো কখনো এমন সব গবেষণাপত্রের নাম, লেখক ও প্রকাশনার তথ্য বানিয়ে দেয়, যেগুলো বাস্তবে নেই",
+   "link": "https://www.bigganchinta.com/technology/7i8hs418go",
+   "source": "প্রথম আলো",
+   "area": "",
+   "lang": "bn",
+   "cat": "tech",
+   "published": "2026-12-30T01:00:00+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/8x7fikv5/20261519llmhallucinationsincfinaln.jpg?w=280"
+  },
+  {
+   "id": "3fbdfa5529",
+   "title": "আজ টিভিতে যা দেখবেন (৩০ ডিসেম্বর ২০২৬)",
+   "summary": "মেলবোর্ন টেস্টের শেষ দিন আজ। রাতে আছে ইংলিশ প্রিমিয়ার লিগের ম্যাচ। আছে ড্রি থ্রি টি–টুয়েন্টির একটি ম্যাচ।",
+   "link": "https://www.prothomalo.com/sports/a8osk8dbzp",
+   "source": "প্রথম আলো",
+   "area": "",
+   "lang": "bn",
+   "cat": "sports",
+   "published": "2026-12-30T01:00:00+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/o5lyxcmm/WhatsApp-Image-2025-09-07-at-18.46.345cffd0da.jpg?w=280"
+  },
+  {
+   "id": "a47fb3227c",
+   "title": "ছবিতে বেগম খালেদা জিয়া",
+   "summary": "বাংলাদেশের রাজনীতির দীর্ঘ ও ঘটনাবহুল এক অধ্যায়ের নাম বেগম খালেদা জিয়া। সাধারণ এক গৃহবধূ থেকে দেশের অন্যতম প্রভাবশালী রাজনৈতিক নেত্রী হয়ে ওঠার পথটি ছিল নানা…",
+   "link": "https://www.prothomalo.com/photo/bangladesh/ilzganwzmv",
+   "source": "প্রথম আলো",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T01:00:00+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/s3ytxedc/১.jpg"
+  },
+  {
+   "id": "aefd263a97",
+   "title": "জাতীয় ঐক্য অটুট রাখতে দায়িত্বশীল আচরণ বজায় রাখার আহ্বান",
+   "summary": "জাতীয় ঐক্য ও সংহতি অটুট রাখতে রাজনৈতিক মতপার্থক্য থাকলেও পারস্পরিক শ্রদ্ধাবোধ ও দায়িত্বশীল আচরণ বজায় রাখার আহ্বান জানিয়েছেন অ্যাটর্নি জেনারেল ব্যারিস্টার মো.…",
+   "link": "https://www.jagonews24.com/law-courts/news/1195396",
+   "source": "জাগো নিউজ ২৪",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T00:49:19+00:00",
+   "image": ""
+  },
+  {
+   "id": "c04b1d09e9",
+   "title": "ঠাকুরগাঁওয়ে এনসিপির মশাল মিছিল, আওয়ামী লীগ কার্যালয় সরাতে আলটিমেটাম",
+   "summary": "ঠাকুরগাঁওয়ে জাতীয় নাগরিক পার্টির (এনসিপি) মশাল মিছিল ও বিক্ষোভ কর্মসূচি হয়েছে। মিছিল শেষে জেলা জাতীয় পার্টির (জাপা) কার্যালয়ে ভাঙচুর ও সাইনবোর্ডে অগ্নিসংযোগের…",
+   "link": "https://www.jagonews24.com/country/news/1195395",
+   "source": "জাগো নিউজ ২৪",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T00:48:24+00:00",
+   "image": ""
+  },
+  {
+   "id": "82f939a035",
+   "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "area": "",
+   "lang": "en",
+   "cat": "world",
+   "published": "2026-12-30T00:47:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg"
+  },
+  {
+   "id": "de6b16480e",
+   "title": "নোংরা পরিবেশে তৈরি হচ্ছিল কেক-বিস্কুট, বেকারিকে লাখ টাকা জরিমানা",
+   "summary": "নানা অনিয়মের পাশাপাশি অত্যন্ত নোংরা ও অপরিষ্কার অবস্থায় খাবার তৈরির অপরাধে একটি বেকারিকে লাখ টাকা জরিমানা করা হয়েছে...",
+   "link": "https://www.jagonews24.com/national/news/1195394",
+   "source": "জাগো নিউজ ২৪",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T00:41:22+00:00",
+   "image": ""
+  },
+  {
+   "id": "799b9eb575",
+   "title": "ঘন কুয়াশায় দৌলতদিয়া-পাটুরিয়া রুটে ফেরি চলাচল বন্ধ",
+   "summary": "ঘন কুয়াশার কারণে বন্ধ র‌য়েছে দে‌শের দক্ষিণ প‌শ্চিমঞ্চ‌লের গুরত্বপূর্ণ প্রবেশদার হি‌সে‌বে প‌রি‌চিত দৌলত‌দিয়া-পাটু‌রিয়া নৌরু‌টে ফে‌রি চলাচল...",
+   "link": "https://www.jagonews24.com/country/news/1195393",
+   "source": "জাগো নিউজ ২৪",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T00:32:55+00:00",
+   "image": ""
+  },
+  {
+   "id": "a989876bce",
+   "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ, কবর জিয়ারত করলেন তাঁর চিকিৎসকেরা",
+   "summary": "সাবেক প্রধানমন্ত্রী ও বিএনপির চেয়ারপারসন খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ ৩০ ডিসেম্বর। গত বছর এই দিনে তিনি মৃত্যুবরণ করেন।",
+   "link": "https://www.ajkerpatrika.com/national/ajprlwrxvdhul",
+   "source": "আজকের পত্রিকা",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T00:04:20+00:00",
+   "image": "https://images.ajkerpatrika.com/original_images/Untitled-2-ca222c.jpg"
+  },
+  {
+   "id": "0a28db7a83",
+   "title": "ছোট উদ্যোক্তাদের সংগঠিতভাবে বিনিয়োগে সম্পৃক্ত করলে কর্মসংস্থান বাড়বে",
+   "summary": "",
+   "link": "https://www.jagonews24.com/national/news/1195392",
+   "source": "জাগো নিউজ ২৪",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-30T00:02:02+00:00",
+   "image": ""
+  },
+  {
+   "id": "d71a6153b9",
+   "title": "'Be careful what you wish for' - Moyes warns fans",
+   "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T23:54:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ef/live/c39503e0-03df-11f2-bc25-99effdf91edc.jpg"
+  },
+  {
+   "id": "697e4b2e6c",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "area": "",
+   "lang": "en",
+   "cat": "world",
+   "published": "2026-12-29T23:46:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "id": "9bab3a0ce4",
+   "title": "Cross ends Greaves' dream run as Littler marches on",
+   "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a…",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T23:45:50+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ee1/live/120ab0e0-03d3-11f2-9789-d34d7df2383c.jpg"
+  },
+  {
+   "id": "87db558dca",
+   "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+   "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil…",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T23:23:18+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg"
+  },
+  {
+   "id": "45695881fe",
+   "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+   "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T23:12:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg"
+  },
+  {
+   "id": "b1eafe44cd",
+   "title": "Everton left to rue missed chances in goalless draw against Man City",
+   "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the…",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T22:58:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "id": "e821dd5b6d",
+   "title": "ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন উদ্বোধন করলেন গাসিক প্রশাসক",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15bU1tUG9jZlJHSlRaQ3R5d2Z6WlU4Y3NfR0JWaWlELVFLQjBuYWMzS1RnTHktVXhvcUpnMkNLM3V0WWpnTkRUZ0ozbTRtWlhyQV9VMzd5WkI?oc=5",
+   "source": "Jugantor",
+   "area": "gazipur",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T22:57:03+00:00",
+   "image": ""
+  },
+  {
+   "id": "8c4f12c1e2",
+   "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+   "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T22:32:54+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png"
+  },
+  {
+   "id": "caee6859a1",
+   "title": "Arsenal must use 'special talent' Dowman - Arteta",
+   "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T22:31:51+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg"
+  },
+  {
+   "id": "f28d0ea00f",
+   "title": "Five star Leeds thrash Hull to move into top four",
+   "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T22:29:08+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4759/live/e4a9fe50-03d5-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "id": "f92a765942",
+   "title": "Marmoush scores but Tottenham held at home by Brighton",
+   "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are…",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T22:29:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "id": "f89e033432",
+   "title": "'She's world class' - Greaves' historic run is just the start",
+   "summary": "If you hadn't heard of Beau Greaves, recent weeks will have been quite an education. BBC Sport looks at her career so far.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T22:21:16+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg"
+  },
+  {
+   "id": "2f28a4e65a",
+   "title": "সম্পর্ক ছিন্নের পর কিউবার প্রেসিডেন্ট বললেন, যুক্তরাষ্ট্র তাঁর দেশকে ‘নিশ্চিহ্ন’ করতে চায়",
+   "summary": "কিউবার প্রেসিডেন্ট বলেছেন, ‘আগ্রাসনের পর কিউবা যুক্তরাষ্ট্রের সঙ্গে সংলাপ চেয়েছে—এ কথা মিথ্যা। চাপ বা ভয়ভীতির মুখে কিউবা কখনো সংলাপে বসে না।’",
+   "link": "https://www.prothomalo.com/world/azwwsu528m",
+   "source": "প্রথম আলো",
+   "area": "",
+   "lang": "bn",
+   "cat": "world",
+   "published": "2026-12-29T21:52:44+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/e9txxxck/DIAZ.avif?w=280"
+  },
+  {
+   "id": "f8b2e83952",
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+   "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "area": "",
+   "lang": "en",
+   "cat": "world",
+   "published": "2026-12-29T21:34:32+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg"
+  },
+  {
+   "id": "d6c71116ea",
+   "title": "মধ্যরাতে গোপালগঞ্জে মসজিদে মাইকিং, দেশি অস্ত্রশস্ত্র নিয়ে মহাসড়কে অবস্থান",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPOUdmVlFEQWRfamhWWW9LOHlELVFubTR4SlA3THZRajBMZjNBUGNGMkNkelBrUTVOR2ZzVXphejExZW5NYVFsbTJaZVU2aFMxTVE4VEw2bE4tQmhkQkEtTks2dVQ5REtnM3VaNGhIWlpTamM1aS1MaTF6MEQ0YzVxOFZwQ2lDSUFJTm9qWmo4OWt4MmowSG1OYmMyc3lVYlEzOEN6bmdsVXE5ME1rNjU2VkdiWXl6NnhaaHlQLVdNWTktRGdveUtDdExUazg4bEdXdC1xbHVFYjNZQi01ck8xY0VSNjk5aS1CSHN4dnVlQi1uVjhqWm5TRG5yZWJNaUhuOWxJYmstZHNFVUptRGx0dm9qZnJnYU9SOWdtTHRERi1pUHJzbmJmYkRFb0FQMGJDXzgtdE1GU2N2X1VzZEZqcDJaWlJIMHcyOWx6WnY0YVY2Y3V0TVdJdXdVUEE4TUpzOTl0Y01IeEZXa3N5bHVLeWo1ZzNRYkxOaFpfS2hDeFpLcnZaQkZDdWpzNEswbTJabGRNNE5MdWtjbzJaazBocFZHYU9kMTllN293YlZMaFUzUlIwdHN5NHJPRGxxVEZGUVluWmJrLWVtWUlnd1BRWFJmUUpfaS1scHRtNjRaUGdLOHB0V2k1YU5yS2tkekhSY2w1UHdkTFMxQm54aUHSAYMEQVVfeXFMUE1ZdUdFQVlIbHgzZGN6WkNTN2pDR2RCT3laMHE0WmhkZEtwSnA1NkMtdzhtODhpcVg4cVVaWkNIQW9GcUZqalRGa2ZNMGhqZ1oxcjJSdDY0aGd4V25CRm85alRZS2ZVck5UTlhtQ3RsdllyVkhIYl83cU55VVpTQ1lZdzlVVnNpZjhLdnRyZFBTenh3b0E3U2Y4RjQxM1kwd09TNWtGazc2NFQzT3A4ckdOekpldGlrVEpFUzRJV3lZU0NuTjY3dlJVb1diMUU4ZzlpWWxHVng3bW5hb2Fsc1UtcjVyY0xIeC1nU1MyUERhczJINjlMQmRzWnptX1h3aUhtQkcyZ2tHSGVGSE90ZHlxc3BXS0NRLVBBbWJEQmN6V1Ria0daRk9ONTlTTVMzYjJoNXdCc1dEYUo4aVZmb0RaR2RqN3JCN0w1SVhsUEpKcHpHalBnOUxDSHpoUm1scE9nMlhGMVlvLS0zVC1MM0hjcEJsYU9rTUNCNW9sclhqSUotOXNMQVBhV1ZsWTU5TEtEYmVpZi1RWVRiWnZUazIzek1iM1ZzeGtuQXVzOGdLY3V4SW9nQ05pQlhCYzNiTXUzZ0VQLXVvYWYtNG1rQVlzRnZNVXVWSzEzaVJzeEFocjFPYkNZRkNJMkxzT3NlMlFuMmN6YmRPZlJCRFg3M05QOEU?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T21:33:52+00:00",
+   "image": ""
+  },
+  {
+   "id": "6f1044264a",
+   "title": "প্রত্যর্পণ চুক্তির বাইরে অন্য কোনো ব্যবস্থায় তাকে গ্রহণ করা হবে না: পররাষ্ট্র প্রতিমন্ত্রী",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwhBVV95cUxNd3hVZzhhYlBWNVZ4QmlKVW03ODFuY1JzeFlsVEFXaGthZ25BZ3dTWkRZYjlhcTB2U0FWQTNHZFN3b3k0MTZ5cGRfd0FNd2JQUFpISV9ZVFR1QjFFZHpaMGU1c1M2LTFhNmI3SzBLT1JOam44UjJBbDhOeTJPckxtcUhfNWlkbGc1cGFtYm1fdE5iaVRqcHk2akN1QzA4TkR2akh1VmZjVkxkWEhUS1ZXN2FwbnJYQVFXQXMyZWpMSDR1eFZDcVFjb3FNTXM0MS1oWloyQmh3TmMzaVVuaU8xQlQ5NUc0ZVBpMFI1bmRCcG1VVHpCREJyaWZrZzM1REhNRXhfaFVLcGNFR2d3WTFRdm5sdTZJeTFCUjlQaDdUUG9Ub3NoNVJxWkdJejRkYzhWZlpLeFN2RTZlWE8wbjl5SVR5elAzV0N2YW41QkJXQXJLUUFrZnBxZktzQVB0anRpVHhUaWVOMXhSQ3d2VS1SeXk1c003dlk2MkNKV1BlUnV6U0pUdk9udUxScldJc0RBSFF1LThEaUdFTV84cERvNzRtdl9mZjRkRElWekFGNkVLRHRUTGZyM2REb0dEMVczYVNoZnBYX0d2NS05VVFIbzFCUzBpLUYxVkF6V0E2SkZPR0p2RkI2eFpUVlpRNUsyTnhidkxMV09lUXJLWm16Ulk0Y3ozUmsyV2dMSDNMa040OEhIZ1RsYTYwb3ZfQ0FVM25HazNuM1BuYlU1WG1HREVvcjFjUDhWd0JoVG0yUEQ0M2hTMzM5dXY0MVdveTlncl9YOGFEYzl6UG1aOGVQZk5NSVQ4Mk92dkl1MHR0elZGR2UyQ2RSaUVmWm9rZGdGSWQ2Q1NpNkZOcUdlcVRsMUxsaWI3VmttSjBQRUJjM0ZtVjVUeUtDZVZXdk8zRG1PZkpDQW01ZW9QYmhnV1BwbUdRZmlsTVJGcFJzdnlZd0NKamJrSEVUcUo2ZU13Qm5QRnZnTERHS203TTQ2bkNSZG1GcGhYOEdhRVVESTUyeTQ4WWtLRlVONXNwM29XQ29WVldrNDNDSGVYTkZMXzhNZmc3MUtuTTM4RXQxVm0zUDFsSFVzRVJmeFZmbFVReDVab1Z2QzFSWjNvRU16S3B1YThuU3FLMkI3VGxrR2t3THNUdEY0TC1JRVZHamxDakFMc25mQWhKZzdTSzBPaUpUaXJSazBZVWtyenRMa29KTzhFYzdpX0JvTVJVekxDanUxcjloNGJwc09RVy1GVm14c3ZaNlFoUzFxNDJyZ2phYkFfOU1scGRVRTVTdVhBeXRkSlJrekVFR2dwSThXYWZQTVRfMDZKSDZIal9PU21RV1ZuU3kydGdmOEtvbzY1MHByZE05MldVUQ?oc=5",
+   "source": "সমকাল",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T21:22:19+00:00",
+   "image": ""
+  },
+  {
+   "id": "3da35d3e75",
+   "title": "গাজীপুরে অর্ধকোটি টাকার সরকারি খাস জমি দখল করে বাড়ি নির্মাণ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGMEY2UXFIRDk2TWpqUG5QM21RQU01c294N2IzN19kU0k1VXNURDRqTG8tLUZZMC1HQmJrcVpGbWZvelpwMURvSklMMUdyTG5Jc1Y2OVFrZ2ZId0tDMEV2YWhKZ2U2cGlNUE5CTUl3?oc=5",
+   "source": "https://www.dailysakalbela.com/",
+   "area": "gazipur",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T21:03:01+00:00",
+   "image": ""
+  },
+  {
+   "id": "40342d6043",
+   "title": "আজকের নামাজের সময়সূচি: ৩০ ডিসেম্বর ২০২৬",
+   "summary": "নামাজ আমাদের জীবনের এক অবিচ্ছেদ্য অংশ। একজন মুমিনের জন্য নামাজ হলো আধ্যাত্মিক প্রশান্তি ও জীবনের বরকত লাভের সর্বোত্তম মাধ্যম। প্রতিদিন সময়মতো নামাজ আদায় করা…",
+   "link": "https://www.ajkerpatrika.com/islam/ajpxcobz5xrhh",
+   "source": "আজকের পত্রিকা",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T21:00:22+00:00",
+   "image": "https://images.ajkerpatrika.com/original_images/Namaz-Namaj-Prayer-time_EvC4Zr7.png"
+  },
+  {
+   "id": "5d5a6fb9ee",
+   "title": "Energy markets face 6 defining tests in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzVCd2x5TUpCU3AwYU9GSmRIZXhNUlk0NFRrdFFSSlRVei1ZSG9ySGc4enZSWm0tTjNjeG9KZk56MUstMlRhWkJ4VmVLNzFDdl9wSG1HZFJES0g0eW8wc1RoenZsMkFEcnVVMkRjV0VZS3dJMFVQdFhraldMa1E0WTVKRjA3ZjY3MEE?oc=5",
+   "source": "The Asian Age",
+   "area": "",
+   "lang": "en",
+   "cat": "business",
+   "published": "2026-12-29T20:55:59+00:00",
    "image": ""
   },
   {
@@ -224,7 +643,103 @@
    "area": "",
    "lang": "en",
    "cat": "national",
-   "published": "2026-12-29T19:48:00+00:00",
+   "published": "2026-12-29T20:54:01+00:00",
+   "image": ""
+  },
+  {
+   "id": "30296d8f6c",
+   "title": "Bangladesh condemns 'staged' Hasina event at border",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTlfdnJWUlZzN0todk04eWRyc3pZeHh6bU5IN3hvUkFjZzBrM2luSlBwcnZCZFV4ckFxTUlYMG9NaGpJSmk3cUNpSVRSLUZTbXY1VUZLanNCSjVSVFJTVmRnek9WUklwSkVSalQ4dlFLbU5jVFRLeFp0bVh5OEl0QVBBOWRMazFxcWNoR0QxeFM?oc=5",
+   "source": "The Asian Age",
+   "area": "",
+   "lang": "en",
+   "cat": "national",
+   "published": "2026-12-29T20:53:59+00:00",
+   "image": ""
+  },
+  {
+   "id": "fe22a8cb35",
+   "title": "Making Taka’s Price Honest: The Case for Daily Bid Transparency",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU01QS0tsaEZjM09EWmkydmpwc3VSUWs2UTk1UG83VC1PYWlPdnI3RTlSZHl2LUhzbWxwc2pKRkFVUmFvS201NTBZNFhYcHk4ang0U2RQRnhUQksycDA3X29uQkhLdllVTWh5OXMyUlozamJhNEpMaVdFMFJlUlJjLXRERlROc3hYMUxWQmU4RTF6NzZxNjVpTVg5cmJwdFM0d1E?oc=5",
+   "source": "The Asian Age",
+   "area": "",
+   "lang": "en",
+   "cat": "business",
+   "published": "2026-12-29T20:53:57+00:00",
+   "image": ""
+  },
+  {
+   "id": "00b755050d",
+   "title": "পেট্রাপোল থেকে ফিরে গেলেন শেখ হাসিনা, পরে নতুন তারিখ জানাবেন",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgVBVV95cUxQZ2Z0OHRiX2NySnp4ZXRxMllmZ0NpZmozdlk4d3ROWEtFN1J6M0tNVlc5d1RSaEpQY1VQWkhqM25sY1VPOGRXbnRNTWlZLVY5RzM1T3hmVlBYYTdKUVpzb1QzOHJiSnR3SWFVYmZDbUE4d3pKRzZjZ0ROdldZNUVxTEFOa2FMRU0wYnhTbm03Y2hITzJoS3NUaFRCZ0xnT05NcjNET09Zb0preGRaQVBUZEVJZy1scHR6N0NYakt4VGZSblZsZ3NWUldNaWNvbXJpbTh1c29QWktLREQ4RzhJM1JjLWF1WGxNNkh4Yjl6d1BLNUJTYnNGWWZCSGxBQ1R0LUw0aVpQV1VYb0pCaThUTXkxMUNLZTlvM1ppZ2thR0lPUXR4ZHdZSFZzd09Zem4wbmp6U0Z5SGNnYnExUHhYbi1MX2FBLWlJekJ3S19UOXhvOTQwcXJ6ejQ2bUNqam9INW1Ibm9xVlhWbUtKVzFrOHdCQnBzR2dLNGJ2YjVTLXU3QVZHVVFtcG9HS0JCWkZySmZuNkF6dHY0SW5uWkhpUHBfQTRYcUlQQUl6V3phREhKcjdsZVNtSVFDcExtellJWU1wdlp4ellNSF93dzQwaXNxRDdtNWZMQTVSbVpVakJKRlR5RFhPOW9kMC1IcGc2YWtqX2tEVHQtVEhFN3g3bEp3aWJJRW0yblhDZDI5WmRUZ2p0SDc4Q2RnV1Qxa2l2RU1TRmRabFMtN1ZQNWd6bzJDeDJnSzhISnVUd0FpV2x2aFdTbEVVOFNXYkJMcVRaVmVMUmZjZjhyaHlkc1ZPVjl1dEJZaDE1VTJwbU01d3RGMGRKUmdmNExuVTBISExWVjNOUW1YcTZ1NS1TUWlLS3RJdHJDajcxT1RfeDA5Zk9lek5qZDJMRms2R0ZRV1V5U3p1Y0NWUnhhYy1QSlE?oc=5",
+   "source": "সমকাল",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T20:41:53+00:00",
+   "image": ""
+  },
+  {
+   "id": "ba7c5ffe64",
+   "title": "Tech Life",
+   "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Technology",
+   "area": "",
+   "lang": "en",
+   "cat": "tech",
+   "published": "2026-12-29T20:30:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg"
+  },
+  {
+   "id": "125fe83e95",
+   "title": "EU expresses deep regret over loss of life in Bangladesh, reiterates condemnation of violence",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWTFfbkptdWl2R3RFNEJORGxaTWdpclh2ZlZkZG5NZXY2ZFZkS2p4YkxuYThGMkp4ZVQyVTZZSkF2b0FfYl9seG50cTBYMXp0ZlA0QVg3UUhKOWdHOFhfT0dLUXZuUlQ1djJLTkt5OGh0ckZ0ZlVhNDB5RU9Fai1ubVRvTHN0YkFxN0pmT0FadFZ2LUNBLUptS2FBNkItbEJKdHptODh3V0I1Q2FLakpEMS1XcnFxaUNGeUxZQS1rU3dOSUdwVTdwWGlR?oc=5",
+   "source": "The Asian Age",
+   "area": "",
+   "lang": "en",
+   "cat": "national",
+   "published": "2026-12-29T20:24:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "1b335940a7",
+   "title": "বাতিল পাসপোর্টেই ভারতের ইমিগ্রেশন পার হন শেখ হাসিনা: দ্য হিন্দু",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wVBVV95cUxPbTlLVFdJeUp5eV9vaHQ3QUFVRzg5TkU4STV3Z0xDVHRITGpYcDNyaERpR1VZaUE0dExNWEZHNG9LZUQ2bnB1aGlxTi1lYjZWb3JoRHppLVRjMmRUNjBrOG5SQkJVUmJxTlVldF9ONUJmeUt2QmZIRG9pRmR2cFEzNXRzN2N2VnRlZUNKc3V3c2FkNllvMF9MU3dTMUc4TWNwNVNhd3BDbmgtUEVSX1NLQThGSkJfaTI5SVJ0QWZ5bFl1dHgtSkFxZkNWZWxFWVp2YzZJcmRBMHNsQ0ZyMjdySTVTTWVsWnVCM3lCM2RRQ1JPcTJqS2tEemozYlFfNDFaSHNyZy1EMHl0TXBicWduNmlONExfWk9VcXlHcEVTNGxOd1dTVVlkbkQ5M21HY01TaG9BWGFyRnhaeHMxbmp3U2xUdkRNN0I0dmNBQU4zckhCaGlxSWZXQUVyMFRrdWZ1S01EcHNrSlBSdXdxbVA1ajhCamFMZmtBeGFsel9zNnVQM1Zza0lSLUoteU1Ibnh0M0otTFBFMlcwV0FRX2lkOHdiUTB6d0Y4LXJfNkZ2dDRqT3BBZEp0eVlLczhJTC1femxwU1J6U3h5enBQSmpRWVc5YVpBSDlhcWxtX3hiRlF2M0Jkclo3Y3ZabTNxRWFPTUlDaDdzcUJGSU1QX3FRbTBMSWJ0dkpQcGV3WjFRdHF0czhZZ1pQZVNIS2NBM180M1VzQlZWallRam44T2V3TzZMSlRXb1B5WW8zSkU4UFF1cTZPQnFESjVVZXNrUm82WWRhWGRWdjB2UzhkeXJDOVRhcl9DaTZycGg3R2huR2V1QUUxdDd6WmNiWjRUYzUwajR4aFRqTjZEOFJVOWpyRTM3dlJXLWlaaFEzbjlWNlpwcmRER0hBYW9UX2g1XzUtZU45WDV0ZklPTjUybzhwM01Zb21BQk5EclhnWnJ1SjRzMHh1YWd0eThvTXpuNWJWTjFIeWpUWQ?oc=5",
+   "source": "সমকাল",
+   "area": "",
+   "lang": "bn",
+   "cat": "world",
+   "published": "2026-12-29T20:07:51+00:00",
+   "image": ""
+  },
+  {
+   "id": "2c4e783658",
+   "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+   "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless…",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "area": "",
+   "lang": "en",
+   "cat": "sports",
+   "published": "2026-12-29T20:00:14+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff0e/live/f48e0a50-03da-11f2-bab7-8798ccafe38e.jpg"
+  },
+  {
+   "id": "c12a44afe5",
+   "title": "শেখ হাসিনার প্রত্যর্পণের বদলে স্বেচ্ছায় ফেরার পথেই জোর ভারতের",
+   "summary": "গণ-অভ্যুত্থানে ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনাকে প্রত্যর্পণের পরিবর্তে স্বেচ্ছায় বাংলাদেশে ফেরার পথ অনুসরণের ওপর জোর দিয়েছে ভারত। প্রতিবেশী দেশটি…",
+   "link": "https://www.jagonews24.com/national/news/1195391",
+   "source": "জাগো নিউজ ২৪",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T19:48:44+00:00",
    "image": ""
   },
   {
@@ -264,30 +779,6 @@
    "image": ""
   },
   {
-   "id": "5d5a6fb9ee",
-   "title": "Energy markets face 6 defining tests in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZzVCd2x5TUpCU3AwYU9GSmRIZXhNUlk0NFRrdFFSSlRVei1ZSG9ySGc4enZSWm0tTjNjeG9KZk56MUstMlRhWkJ4VmVLNzFDdl9wSG1HZFJES0g0eW8wc1RoenZsMkFEcnVVMkRjV0VZS3dJMFVQdFhraldMa1E0WTVKRjA3ZjY3MEE?oc=5",
-   "source": "The Asian Age",
-   "area": "",
-   "lang": "en",
-   "cat": "business",
-   "published": "2026-12-29T19:42:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "30296d8f6c",
-   "title": "Bangladesh condemns 'staged' Hasina event at border",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTlfdnJWUlZzN0todk04eWRyc3pZeHh6bU5IN3hvUkFjZzBrM2luSlBwcnZCZFV4ckFxTUlYMG9NaGpJSmk3cUNpSVRSLUZTbXY1VUZLanNCSjVSVFJTVmRnek9WUklwSkVSalQ4dlFLbU5jVFRLeFp0bVh5OEl0QVBBOWRMazFxcWNoR0QxeFM?oc=5",
-   "source": "The Asian Age",
-   "area": "",
-   "lang": "en",
-   "cat": "national",
-   "published": "2026-12-29T19:41:00+00:00",
-   "image": ""
-  },
-  {
    "id": "de731339bc",
    "title": "Measles: Combined death toll crosses 1,500",
    "summary": "",
@@ -297,6 +788,30 @@
    "lang": "en",
    "cat": "national",
    "published": "2026-12-29T19:40:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "9ec084db34",
+   "title": "প্রথম প্রহরে খালেদা জিয়ার কবর জিয়ারত করলেন তার মেডিক্যাল বোর্ডের সদস্যরা",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxNcmZVYlhIWWdIdkZsWWNScjNpSzZZMzR5RHR5bE0zRFVLdTlyZGoyWU8yMjUtUUFHTkVwSTN0cDJXNzlBd0N0RDRNZDhUTkg3a3Zjdkt2Z0FxaDVaZHdvd1ZfTVFzNkpraTk2TURZMGZKUmw3UUExcHNsSkdkdEsxSzhEclNsRlY5SUdWaG80Qk1OR3NJRHpkY0VyMXJ0U2FucjdhQkZQUVAwZTc3a09KYVpkY0UwY3o1UGhnX29OR2l6Qm9STHk2cjRKSklLVkxnWDBKaFVFMzNOdUEtZXFfdGJOdnU2ckIzRFo2RTlrakcyYVFUOUhNWVlWUmxvNldLa3NFd1RLYllwc09NYmh3aFNqak1SVEdFNUtva0hXQTBhbWt1NWk2Mjc5QWV3QmFtMkczSm1vOWlocFVhX1NjSG5PQUVzanBSRWRzRGxWRVFQWUNoSmwtR3lSeFZ6R1RscS01MHQ5YUVOT2JVUW54WllGYUZyOEtSZjRybEprRXo2ZGowMVU2LWNzcnRSUFdFSHJVSm83Y0I0R0RTUEliZ1FnM3F1WnNWWVdNa3kteTFOeXQtU1Q0RmVCeks5am1raF9ySmFSaUR0VVZfLVlkZGRJR204MVFVdE41NDA3cU1oTTV3VFFucWVuLU1leW00aVZZaGxiMk9sbXpCalcybGpMSFNvTVFvLWFoMHFOWENJdnFIRFNaUkFtR2Q0dUFJVTc2RFFpUl9pQ2FUZk0tdE1PUVBKdEF2M2g1NNIBwgRBVV95cUxOUTlDUGRwTTZTY0RGWWVhakVvMjJ2eDhWaGlteXZBbV9Ca2ZubTVDWndSbEZwRjRHUVlBZXBHUHAwNGZLWDQ4eHlFRFlvdHd4R1R6SGUzQmpqRjNPQ3BTaUFzMTlJZExWRjFSOTcyazVLVzlwQ0hRUkZXcHp4c1pmNUViNHFZRzROSXJhQWdUZi1LTmZWUXlXSDNxb1kySWJ3SFNOQTZMQUhpMlQ3bE9QQWV6OEt6djVfQU52blJZMFRYN0doWlBuRFYwZWFESk5renRYcVpsMl85b0NnQU9LWmhuWDdDakZOWFVZaWN1Y0hlTXBsSVVuaFExRVZoazlNSnY0amhfYm5aN2R2cjFHU2U0OHdwTW9BZlE2M2RjYXM1djdTbGdLejZfSEFiUzY0MnBRb3M3YncwMTY2V0kzby1WQUdEM2VIbG55U1kwYzNZQWtabERpWlBSM19nSldiNmxmX2pHYTN6VFQyb2ZCS1NLRlZHa09FTkdFWndSWGgxbFk0N3IzVzBTeUloR2ptZFhGTy1sWWxGZlB5cUlfZm1QVUNrcmxhWmxLQXFoOHVOQTBaY3FvU2paY0I1LVliel9FRVRVSXBKWFRLSXk1eEZBejZnR0Q5RVRNa3hhWjNZLWlxblZHWDRWOVA4V1JTUXFVQm5WZTM0enhHR3dfVnFkalliQW9hZV9PVWpQTWFjQTVxbTJ1b2U4ZlppdzJxZzdKQ252LVpyUmNub1g0cC1xS05QeEVtRF90NDZDRDczUQ?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T19:31:18+00:00",
+   "image": ""
+  },
+  {
+   "id": "2983cf3c58",
+   "title": "হোটেল",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ScFJzanhEVW96RzVUYmota1c5NjNRSzhMeTdEdlE5aktwZ1pJbzg1MlRuQ3ZXM3RuUFRGdXdhQ0hwWmJhOHltTFVjSQ?oc=5",
+   "source": "রাইজিংবিডি",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T19:29:12+00:00",
    "image": ""
   },
   {
@@ -348,16 +863,16 @@
    "image": ""
   },
   {
-   "id": "8c4f12c1e2",
-   "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-   "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
+   "id": "801931a5af",
+   "title": "সংকেতেও থামলো না ট্রাক, ঢুকে পড়লো বিএনপির মিছিলে: নিহত ১, আহত ১০",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizARBVV95cUxOSDFxMDFDbk1YZkxOb0wxNVl4aXdDdDdtWWkyY0tYQ01TdFpESUE4Z2hlRDNmUktwaE1FZVhod3J1LU16VUVuZTVNZmJlSlMxVjIwNXF4ekk1QUxmaUJPenJtY096TVVldTRKMk9PcFpTYlBzRWlZSWY2NVczeEo3bl9zenVsWU02Wm1kcHIwd3B6cGZ0Y1RBd0FBdDg0Ni1ucHFBdmk5SWx3ZTJQZWVINUd6QkZaVzk0cUVTY2RlMVpOVXNUTTFKeTJiMUlGMXVweFpsbHEtRzlpa0dOcDZFWHJlcHdfTTI4UTN3cjBYeHVPcHBjNFVwamxSNjZTLXpqT2xFZVVSeWI3bFpwMnpRNDBOemJHOVg5aEZNUUF2RHRET095ZDdiRXVrdlF6WjdxazZvYkg4VjY5VXNzbG9DYlBJTW9CNGRHV1c2cUlDYjNpTnVrYy1SMkFWbHJJMHB6ZmVMOGdXUGd5SktUSDNXNGV5eW1UdzNOVlNXNEcxY1hyWmxTamhjcjd4X1JxYmRnVWpBaldKZ1ZHN2dHZjVMSlFVekhFdXNXTHdmUUtxaENJQmVGdnRYRGoyT1EtODl2Z0hSTGRKVzRDakVkOThKOTZnekIybGk0RkMyZzVhcFd5MW9US00xYnR4dkRlVUgyUnBWOTY0WmZzVVNPNnFtZ1V4dGdYaHZpYlI4RllpVThPWmpobHV3eGdBLVU2X0M2WDA2R2ZJbVQwLXoxZmdxbEFBZ0ZnY21QSmRSTHMweXFpbnRFMjdDd1BmSTbSAdIEQVVfeXFMUEwtdTVHeXlWVjZWRE1keWR5OHQzNXgtZF84VThXMkdLT1p3cGpxVTh0VHBxS0lEX2c0d3V5cm9mQjJKM3BaS0JKSkJBMmJZb0xzNXMxQjBxT3FkRDdwNlZfWnhnVnBNY1d4V3UyMFBKUWFIWklycllrYjlnc3l3R2U5TjlYNUVoVVVhVld0bmI4S1BERDZLVWgydUp2ZUZJZ1dxYm0yZ2x4UUp5X2Q4d1JFeWFGM3c2dldqVGNLbUl5ZG9EX0tIYXFiWFB4cmxzd1BkVUUwR01PXzhxbjlhbXpGdXZHSDdiZ2xkSG05N3JSUEI5LWcwTFdDQi1WdEI2VHd4Z0g4OW9YTnZLZVViY1hlVlk3dHdFMFdqTURYcktoTFN6NkVfZ2VhVFVUdzVlYWNvd0Zlb2c1UC1rMmFBd3lZcnBjZFp3X2t0ZjNteFFJbjl0bGdWQkFpNlNYLTMwendjbVo5LTdOUWlFSWUxOGxKbVl0aEpzTWdGS081OHk5ZGEzWVRUcVJlckRTMHZHaHFlajNjMTBaeFBzamV0TVdQVjNWdjRxNzFOaW5Yc24xZGZ6SHVuTlJKdHJQWFhDbzNReExVZUN4Yk42dGhyRlNjb1NTNnpFRWFfc1E5ZjBybGlUd1FkZTV1QnUwTU1IMnFOMF9RXzdHaTJOR0xZY0ZFdjl6bkIybGNjdWhvQ0VPSFpPSDFhMFNkRDltZXdRSF9QREpKYUpoOER1dS1jbjBKUWNPbGhELW1vbEozWjlscmNUamNNdDJXY1RnVDlGcXBB?oc=5",
+   "source": "বাংলা ট্রিবিউন",
    "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T19:21:32+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png"
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T19:17:48+00:00",
+   "image": ""
   },
   {
    "id": "ff4f32f071",
@@ -396,52 +911,16 @@
    "image": ""
   },
   {
-   "id": "6f1044264a",
-   "title": "প্রত্যর্পণ চুক্তির বাইরে অন্য কোনো ব্যবস্থায় তাকে গ্রহণ করা হবে না: পররাষ্ট্র প্রতিমন্ত্রী",
+   "id": "5c5540e652",
+   "title": "কিউবায় হামলা করে আন্তর্জাতিক আইন লঙ্ঘন করেছে যুক্তরাষ্ট্র: জাতিসংঘ মহাসচিব",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwhBVV95cUxNd3hVZzhhYlBWNVZ4QmlKVW03ODFuY1JzeFlsVEFXaGthZ25BZ3dTWkRZYjlhcTB2U0FWQTNHZFN3b3k0MTZ5cGRfd0FNd2JQUFpISV9ZVFR1QjFFZHpaMGU1c1M2LTFhNmI3SzBLT1JOam44UjJBbDhOeTJPckxtcUhfNWlkbGc1cGFtYm1fdE5iaVRqcHk2akN1QzA4TkR2akh1VmZjVkxkWEhUS1ZXN2FwbnJYQVFXQXMyZWpMSDR1eFZDcVFjb3FNTXM0MS1oWloyQmh3TmMzaVVuaU8xQlQ5NUc0ZVBpMFI1bmRCcG1VVHpCREJyaWZrZzM1REhNRXhfaFVLcGNFR2d3WTFRdm5sdTZJeTFCUjlQaDdUUG9Ub3NoNVJxWkdJejRkYzhWZlpLeFN2RTZlWE8wbjl5SVR5elAzV0N2YW41QkJXQXJLUUFrZnBxZktzQVB0anRpVHhUaWVOMXhSQ3d2VS1SeXk1c003dlk2MkNKV1BlUnV6U0pUdk9udUxScldJc0RBSFF1LThEaUdFTV84cERvNzRtdl9mZjRkRElWekFGNkVLRHRUTGZyM2REb0dEMVczYVNoZnBYX0d2NS05VVFIbzFCUzBpLUYxVkF6V0E2SkZPR0p2RkI2eFpUVlpRNUsyTnhidkxMV09lUXJLWm16Ulk0Y3ozUmsyV2dMSDNMa040OEhIZ1RsYTYwb3ZfQ0FVM25HazNuM1BuYlU1WG1HREVvcjFjUDhWd0JoVG0yUEQ0M2hTMzM5dXY0MVdveTlncl9YOGFEYzl6UG1aOGVQZk5NSVQ4Mk92dkl1MHR0elZGR2UyQ2RSaUVmWm9rZGdGSWQ2Q1NpNkZOcUdlcVRsMUxsaWI3VmttSjBQRUJjM0ZtVjVUeUtDZVZXdk8zRG1PZkpDQW01ZW9QYmhnV1BwbUdRZmlsTVJGcFJzdnlZd0NKamJrSEVUcUo2ZU13Qm5QRnZnTERHS203TTQ2bkNSZG1GcGhYOEdhRVVESTUyeTQ4WWtLRlVONXNwM29XQ29WVldrNDNDSGVYTkZMXzhNZmc3MUtuTTM4RXQxVm0zUDFsSFVzRVJmeFZmbFVReDVab1Z2QzFSWjNvRU16S3B1YThuU3FLMkI3VGxrR2t3THNUdEY0TC1JRVZHamxDakFMc25mQWhKZzdTSzBPaUpUaXJSazBZVWtyenRMa29KTzhFYzdpX0JvTVJVekxDanUxcjloNGJwc09RVy1GVm14c3ZaNlFoUzFxNDJyZ2phYkFfOU1scGRVRTVTdVhBeXRkSlJrekVFR2dwSThXYWZQTVRfMDZKSDZIal9PU21RV1ZuU3kydGdmOEtvbzY1MHByZE05MldVUQ?oc=5",
-   "source": "সমকাল",
+   "link": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNRXpVV1hvY3dOQnJaMjYzRjk0Nk5qTlcxeHhsQWNSSndBSFhyREJNSWR1Q2ROY3RtSGJRNWNOUGxyYVF5OC05ZnZDTXFweEN3d2JnY3gtSlBkRU5IUkxTOURIcVJYT1llNzBxWkRmeTF3N0U2aWNZWDVwVkNqQ3pUZ29NTEFzajJPUnRQUnZ1dGVwUmhLVkxmUkk3YVU1REpBbnhhT3YwamZ2WXYzaEh4bnFMT3ZjTk1KTFN6cVVxa0V6WW92ajhXbXo4czNnREw1ajljU2ltYUVkcGprNEhJR29wejBHTXQ1S2VheER0SlRyaUIzU3pNUG9YRWtlQlc3bXFLZkZYdTRveUZmQWRHNjRvWTVVQzVqd2JoODFHLTNMQVJKSlZweFAzWjBBRTlHRXp2aXZqd3RkVXdOQnZINzZNbTJKdEViTWdOS0theHVWT0c4dFppU1hQVzJCMFBDWDU3OGs3OEdsQWxaUGR2enJneFp1Qmo4TlF5MXVubFJLZnM1QWpINDlSTTNuY2FFQTcxWVNHU1k5b3lRWDJscjFBenNsWjRuT0xDSXFYRGx2TXdyT1FMWWk3RzJkRjBBNmhXX0NuTnBZYkgzX3BOcGVFR2ZzNy1CMXlOcXJQY1NJcjd6Tzg3UGU2QzZsWnpNaEU3LUc5QlVuck9hMFNIcllLOGpSck0tZDRScG5rckhSU3NLNk1ZeHdEQng3Nmp5NnU3WGF4SG4tTm5Vd2fSAbMEQVVfeXFMTW9CQTAtTG83UVlXbF9iLVVIdWh5Rlp6a2gxdTJRYzIwOTZXWXpRcHNiejB5WDdiM0lhaV9GLTRUNTRlcWRKYUluTmozeFpycmNkVkhjTzhqVm9SNnZiZU1aVjlZNUQyaGFITVVVbUNNYXkzOW84UFZBeUIxWWt3MzZsWHZqN21YQmtzdWRSVm12aTVDVUFySmRBTjZrVTBKYTZQRHIyYUVZcWdsdTVPbEhrSE5UQkZaUHN1ZE5QeXNDelhZMjJXMTBCVGxxQUlnZXlmdUh1eDBwQTRMRkdZVy0yQ2J2SEpUeWJEcVJxZXdLQ2wxa0ZHNVlJVGZlUjFxN0p4VTkwcE4tdjRoVUJvcERXWDVkSFJLQkpPdXNUcHNncFVfVFpOczN4QWwwd2dMZktHMkJCTE0wZmlIUVViVHpTVGZVeklPRjEyenRESFlFa0s0MFBMdFZtRFZzaUhnQzlYTkdTVHN6bDJORW5SbzNERENlaDFZUmZUQUJXS2prdzJoTmdrbDdsZ2JmejkzUjZPam51b0RCUlhvaWpMRU1DTjNfa2hJRGFGODBONUQtQUMtTkhPellmbHRENVh3ZFZ4MHhmTUFjZF96QUNwWTd4REZkTEVWZlQ2VWhja3hWdVp2ZkFDa1V4VFNLWDVobi16OW1sMEdTNFZhNU1JUlpnYnZoYU84NFU2VjN5U09UbUFCZVdhRmRzclNMc3dqWWl1WVAtVG9tb3ZjWGlQZUI2RGc?oc=5",
+   "source": "বাংলা ট্রিবিউন",
    "area": "",
    "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T18:58:23+00:00",
-   "image": ""
-  },
-  {
-   "id": "f49800560e",
-   "title": "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল",
-   "summary": "মঙ্গলবার রাতে ভারতের পররাষ্ট্র মন্ত্রণালয়ের ওয়েবসাইটে প্রকাশিত এক বিবৃতিকে বিষয়টি নিয়ে ভারত সরকারের বক্তব্য তুলে ধরা হয়েছে।",
-   "link": "https://www.prothomalo.com/bangladesh/lt9ymgb054",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T18:47:46+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-08/06ecx78j/2.avif?w=280"
-  },
-  {
-   "id": "d8dc553634",
-   "title": "Myanmar’s Unwillingness to Comply With ICJ Verdict Jolts Global Conscience",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM3FNOVFuRHVvS3huZEp2VXVXenhqc1REWVk3dzBRWVh0UGt2NmtwNWVVMTFuVnFoYm1Ta1pIXzVLejliY3dCM0RJNHVsQm16aXBlZFNPSHhBaEFUcnBkcnpKakJBTWs2OFQyTGtJWm8tOFBad0xRNUN6c0hSb1p2T29VWEFrUWdzU0hlaFUyMzF4cmdhUmY0aGozU0d0bU9XZlRiX2FaLUh2Yktpb2ZIcw?oc=5",
-   "source": "The Asian Age",
-   "area": "",
-   "lang": "en",
-   "cat": "science",
-   "published": "2026-12-29T18:47:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "697e4b2e6c",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "area": "",
-   "lang": "en",
    "cat": "world",
-   "published": "2026-12-29T18:33:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
+   "published": "2026-12-29T18:58:06+00:00",
+   "image": ""
   },
   {
    "id": "cbeddea73b",
@@ -465,6 +944,18 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T18:32:03+00:00",
+   "image": ""
+  },
+  {
+   "id": "2bdaafc7dd",
+   "title": "বিদেশে চিকিৎসার অনুমতি দেননি প্রধানমন্ত্রী, প্রশাসক রিটন বললেন ‘তাৎপর্যপূর্ণ সিদ্ধান্ত’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxQeFlKSWdDcC1jMlNRX180YS1HTEsyc1ZKUHIzZnBkSjJzMnphWTFXQVdUTVdta2FUQkJ1d3hSMzJYeHZWbzZXdmxScFNycGFkMkhVN1dNZWJJY1ZITkJmN203ajRCb3pLdUloeVloLXYybERWY2tQOHhRQWZvSWZvMHhTNVJFU1NxUE9ONjdldEdnRktrNDVESW1UbFNfakpDTXAtWVNFTUlvYlNXTmhHUEI5cVFDQzdUY1p2NmFfSTVoNXdnaW9RdUVvYk4zRER5bjctVVZ2WWxUaWhnOGpDUjFoQUxlUE8wMmlISlNPdm45eFgxNDNxanBJWENudE1vSGhCU0xJM2pxS2g2YjZCWmFJZVFva0ZhREI5WTZ3aUtLbVFrNjUyVFpFOGtoR2RUd3c3QzZmWjZCQ1JKTG9JUmhrcjVHOEwybHdjbjJaMkJ0a3lXekdsZHBYYTRDOW9iZng2M1F0V2xVZzlYeE5DdkRVbUpxejBVcUJiMXo0ZkUxb3NFdDBMaldvb05xeGw4c1NSeVJFSlBPWjhEajZsRlYtZFRENC1TZVNUaVlBN3BwdHpUeGFVdnUxV08yR3M5dGtkVkZwWGZoNTJiWllxVmJWX0NmNm5TSURYWG84cU1ZR09kNy1wZWM3SXhuc2FCc3N1di1aWkJfTWJJdGtrTjVZUEZRN3pyZko3YWF2ZC1yeEtWRUpGSnRQWDZVTjZFVDQ0Vk1LbzZWREUzazhoNmpR0gG3BEFVX3lxTFBXNk9TWGhTXzl5R3JrSkRONHZDbXhJOTR0amp6d3lvbmNjY0dHQUF1a0lPU3ptZTV6aDRmdXluaEJyR3AxUWFTLTRQV3Z4VlFERVIwYUpxTDNLYjBMMFJfQWxoYWh1cEVreVJ5MERvZUlUcElCY181QkROUklQcThuMWhUNF82OEc5cUxfQWF1SXl5Mnk5bXF0Vl9UdE9kWFlCb2hfUXJ1RzFVbWNuWlJMLVZaMXZfSWdCd1ZkZXV3S000dkpXSFFiUHhiamVTMTlPQjVGZEcwcnNFdkQ1STJlcmVmLTBMVXh6bFZBZmEwQXhtWmxGTWIxU3lheWQ0YUhSRW1fSnVFOWlTN0JLWHhWeXpBNU5OT0NkbHNIbndvZFVlSGlubnljNlRsbWExcGJRWUpHMUNSVDhfMG4xSDViQlh1cWNBMWowSmN4RklvNVZBVEV0YjZPMkY5eDg0akQ5RmxmM0JlbnpaQ0NEVUZoM3lGYzhCV3NNUmNaLXE2enNUYWJBRzFRZ0g1d2lRVmRCUmpsb3VmWWNXS1NmZTJGcVUzWmIxZE5hbDF4QkM3OU5YaUh3MlZDY0kyYlR1TE51T2hDY3VUMkJMTkhGNGlLcVRCdkdoMmNuRDhRQU1zS2RKTXNFOWtBV2VybzB6QmJtdDRQU180Q1FqUTZUMzhIUm9CRktWYjFyYzFFbDJkUnA2RkdnRkJKMFlPaUZaSXBpbDNVRE5NRHp3Szc3bERIc3ZETHRTTQ?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "area": "",
+   "lang": "bn",
+   "cat": "health",
+   "published": "2026-12-29T18:29:23+00:00",
    "image": ""
   },
   {
@@ -516,18 +1007,6 @@
    "image": ""
   },
   {
-   "id": "8e37137b2e",
-   "title": "বীর প্রতীক ক্যাপ্টেন (অব.) সিতারা বেগম আর নেই",
-   "summary": "১৯৭১ সালে মুক্তিযুদ্ধের সময় ‘বাংলাদেশ হাসপাতালে’ অসাধ্য সাধনের মতো সব কাজ করতেন চিকিৎসক ও সেনা কর্মকর্তা সিতারা বেগম। আহত মুক্তিযোদ্ধাদের মনোবল চাঙা রাখতে তিনি…",
-   "link": "https://www.prothomalo.com/bangladesh/district/8zafix9xzd",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "health",
-   "published": "2026-12-29T18:17:45+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/q5mkvad4/kishorgonjsetara-begum.jpg"
-  },
-  {
    "id": "2395a2496c",
    "title": "ট্রাইব্যুনালে বিচারিক প্রক্রিয়ায় আ.লীগকে নিষিদ্ধের দাবি হেফাজতের",
    "summary": "",
@@ -564,6 +1043,18 @@
    "image": ""
   },
   {
+   "id": "dd7ddd4097",
+   "title": "গাজীপুর মহানগর ছাত্রদলের নতুন কমিটিআহ্বায়ক শামীম, সদস্যসচিব মাসুম",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54N2ZHbDBTc1Z1MWRueVFwZW5rOHhTVDlrWFZ0eEs3MDJOeTd3b0Q0cHdZeHRjXy1GRFBselpsa2R0S0xIdTIxSVQwUXg1X2lPNElPeEJnakNRcnZyNzZr?oc=5",
+   "source": "দৈনিক ইনকিলাব",
+   "area": "gazipur",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T18:09:18+00:00",
+   "image": ""
+  },
+  {
    "id": "26d596a8d1",
    "title": "The Stanley Cup winner hoping to take ice hockey to new heights in Scotland",
    "summary": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
@@ -574,18 +1065,6 @@
    "cat": "sports",
    "published": "2026-12-29T18:09:03+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd7/live/42afdfe0-03ab-11f2-a41a-23ad6c33c3a9.jpg"
-  },
-  {
-   "id": "5d42d0cbcb",
-   "title": "আকবর বিশ্বকাপ জেতানো অধিনায়ক, তবু জাতীয় দলের দরজা খুলছে না কেন",
-   "summary": "২০২০ সালে অনূর্ধ্ব–১৯ বিশ্বকাপ জেতার পর তাঁকে নিয়ে যে উচ্ছ্বাস ছিল, পরে কি আর কখনো সেই হাওয়া বয়েছে?",
-   "link": "https://www.prothomalo.com/sports/cricket/6zvn1gm422",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "sports",
-   "published": "2026-12-29T18:08:32+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/bmdk94ww/AKBOR-BATTING-DURING-D3-Match-4.jpg?w=280"
   },
   {
    "id": "580b5d7c68",
@@ -600,21 +1079,9 @@
    "image": ""
   },
   {
-   "id": "22c16b54a0",
-   "title": "কুইজ বিজয়ীরা পেলেন ঢাকা–ইস্তাম্বুল–ঢাকা এয়ার টিকিটসহ নানা পুরস্কার",
-   "summary": "অনলাইন ট্যুরিজম মেলার আয়োজক ও পৃষ্ঠপোষক প্রতিষ্ঠানের কর্মকর্তাদের সঙ্গে কুইজ বিজয়ীরা। ঢাকা, ২৯ ডিসেম্বর ২০২৬ প্রথম আলো ডটকম আয়োজিত অনলাইন ট্যুরিজম মেলার কুইজ…",
-   "link": "https://www.prothomalo.com/bangladesh/17456gu285",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T18:03:48+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/g4vb2hl3/Tourism_Mela_Prize.JPG"
-  },
-  {
    "id": "3420bda1b1",
    "title": "পটুয়াখালী যুবদল সভাপতি রুমির স্থগিতাদেশ প্রত্যাহার, স্বপদে বহাল",
-   "summary": "দলীয় শৃঙ্খলাভঙ্গের অভিযোগে স্থগিত হওয়া পটুয়াখালী জেলা যুবদলের সভাপতি সৈয়দ মোস্তাফিজুর রহমান রুমির দলীয় পদ স্থগিতাদেশ প্রত্যাহার করেছে কেন্দ্রীয় যুবদল। একই…",
+   "summary": "",
    "link": "https://www.jagonews24.com/country/news/1195383",
    "source": "জাগো নিউজ ২৪",
    "area": "",
@@ -624,33 +1091,117 @@
    "image": ""
   },
   {
-   "id": "e596f64ac6",
-   "title": "‘কিছু বলার নাই, দেশে বিচার নাই’—রিমান্ড আদেশ শেষে মাশরাফি",
-   "summary": "বুলেট প্রুফ জ্যাকেট, হেলমেট পরিয়ে আদালতের কাঠগড়ায় মাশরাফি বিন মুর্তজা। আজ মঙ্গলবার বিকেলে ঢাকার সিএমএম আদালত চত্বরে",
-   "link": "https://www.prothomalo.com/bangladesh/6v7yhu821x",
-   "source": "প্রথম আলো",
-   "area": "",
+   "id": "e692d142a0",
+   "title": "গাজীপুর ও নীলফামারীতে তিন মোটরসাইকেল আরোহীর মৃত্যু",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BTE5pUXU4ako4cHppS19GcmE5YmVISEMzaTBhd0hVRXlZMG82OFdUdVV1MUp5cTdqaWpYbE40TE9DM2xSdE1lNWpGbkVGS09MUmtGeXI5cFcwMlk?oc=5",
+   "source": "Daily Naya Diganta",
+   "area": "gazipur",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T17:58:39+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/o5ruj0ct/Mashrafe-Bin-Mortuza.jpeg?w=280"
+   "published": "2026-12-29T18:01:00+00:00",
+   "image": ""
   },
   {
-   "id": "150a7e00f3",
-   "title": "গুলশানে এনসিপির আধিপত্যবাদবিরোধী লাঠিমিছিল",
-   "summary": "রাজধানীর গুলশান ১ নম্বর গোলচত্বর থেকে মঙ্গলবার লাঠিমিছিল শুরু করে এনসিপি",
-   "link": "https://www.prothomalo.com/politics/4lqa43w4yq",
-   "source": "প্রথম আলো",
+   "id": "8a7c180a71",
+   "title": "এক হাজার সুবিধাবঞ্চিত তরুণ পাবে স্ট্যান্ডার্ড চার্টার্ডের প্রশিক্ষণ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdExIYXVVQ094TVFrUGZpRktsQ3BjQjN6UWg4RlBBaF9TRXJYTEhYbzZlbXlsT2xOZnRONkFfVGh5aHFfZXZNRy1raFJfVW1qaGhuSnR6cEU0SnkzcW03NExFTEpFa1h2WjgwanRnRUdBamFERWRDMXpMNlN5NnEtbVpUdU0?oc=5",
+   "source": "কালের কণ্ঠ",
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T17:55:18+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/62dnb739/ncp-1.jpeg?w=280"
+   "published": "2026-12-29T18:00:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "ebca4cc1ee",
+   "title": "শতভাগ ব্যাংক গ্যারান্টির শর্তে আটকে এসএমইর রপ্তানি",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbE5VN0lobWFEZGw0UllralEtSk5GUWZlSnBEMUpVX1E5aEVoY3JNd1pTb0Q1YUJQcGlkSjBfLWFIcC02MTRXbHd5R3RuN3FNVjJZVTZNZE93Y3dzN2R5TWtQMjlTWUJwYjRnZmdEZzJqRXhhQlVjSmhDeERvZ0ZpbTlWR28?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "business",
+   "published": "2026-12-29T18:00:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "e113f63592",
+   "title": "মহেশখালীতে দেড় লাখ মানুষের কর্মসংস্থানের পরিকল্পনা",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM1RLYnY2RVFsOS01Z3liLWhkckNJRWZTejU0VmNiSTF2VDFXUUJ1THpUZmdCRlQya3ZiRjZ5c2h0Mi1NWmtkemVFSW5RRGxqczh1VHludklVS3NQbWtfbHMtWDNtV1JzdlB1blBRSXlFNmI0Vll1N2pHMHh3dmxHNHVEdGg?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T18:00:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "84c078f88f",
+   "title": "মো. সফিউল আজম, ভাইস চেয়ারম্যান, বাফেদা",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa01qNUJIbjVKamJxSUs2QTQxakZuQVFVNDgwZXNwa0lDdjZDTTZRWTM1ZmhZdWxVU2wwRW5rVXR3UDBZOFNCcHNHWGxnbVhsbDlwcFZ4cnNGdC1QREJ4NWpWWnZJTDR5SWtiZFNVb1JjaU9kTkdQY1hqRks2QUk2YWwyOEg?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T18:00:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "b8c82cb48f",
+   "title": "একেন বাবু: কেরালায় কুরুক্ষেত্র",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDVU45cTVuSThOcENlRW1IWkpnUGJNU290bjRUUmVwSkNONEJ4V1N3VWs1ckVpT2lubzF4OFNLZE9PMWYtZVhELTh3MjVJSExMdG9hTUJNcDNaOWhoMTRYbFNDSWRrb243bW5UUUF0d1diZGNlQkhnNzNyUQ?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T18:00:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "dfc3971b0d",
+   "title": "মুদ্রাবাজার",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcEtZUzdFbGM0d2NnU3IzbXcyQlMyQVZkM3o5RmllSVBUY2paaEdseDlCbHVaZ2xaS19sMm5jSTE4R1hnd3lxWE9YWElRV1pFRXBJMXNlRC1lYlZ0ejVEYXR5cnlZdFJSa0N4RFQ4aUVhNVJ4U3lRbjBoU2w2Zi00UG9vZ1U?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T18:00:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "9f85db8eee",
+   "title": "বৈশ্বিক পণ্যবাজার (ডলারে)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZmI4dnhTQVhQTU5Hb2I2cm5OMk5kSE9lNzZESml5bzV5d1dTendQaUR6MUVpQ2lOb25QSzlyMjdxaXdxNXhKQ0hZYTc1TkFNWkJRS01IWXhzX3NYdm5Ha3dOZXhlUGdpMjNpZWhlaFgxUDEyRHBWSUV3SVowaDlQelpPYkY?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "business",
+   "published": "2026-12-29T18:00:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "f4d75926f6",
+   "title": "অতিথিদের বের করে কার্যক্রম নিষিদ্ধ আ.লীগের সাবেক এমপির তিন তারকা হোটেলে তালা",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxNNFpCdGpaQ0h2SDdONzU4WGp2SkV2RGhrNXY4c1VUUWJiMDMzOExicjJFMFI2b1ZrYk5CRjUwMzlSN1JmbG52ZVk5SkFnTmtSdjE3Z055cDlDd1BSSFlKNEVQYXRVYjFkVTlIWlJ2RGV4YnNWVDZ6aUpxcHJTT0Z1eDNyYzQ0eTZYdE5UQWJDMGtaaHRlZFR6aUg5RzZqLWEtOUVBaVZzSkJWc3Bvd2FZeWNHX2NhV3oxLV96NmVDNlo2cFk0VUIycXpuTXZfZHUzaHFWSmc1Unl5cDhnV2tvVlRrSEZUTVBENFFObEttZWpNMjNoSmdiM1NZajk5Z2xTY0lYZFMzNER4eTAtTHpuLXAxMU5GN2phLUtwa3BiRVRkdkl6MDhGendQVi1uUkNEaUxWcU9jZlpMcjVCRXdrQWZIVzRjMWpSRC16VlZHODUteG11OXdIWlhjVHB1S0dHNGJzQzNIUWhocHBCLWpleVVUckJaSmdSelRCMDJjUTBaOTM5MG4zektTb25zNF9Udm1MM1pWLU1Rd0pTcjRUZmNLM0Y4dGRqU2FsQ1F4Q3lCV3FFc0FTMlpXclQ0aGRZbWlFNDlrUlhiM3NDRXd4VUhzWlZQWXFIbC1mSTROUHVMcUJDcTUxc28yUHJsbVZtcWM4dE1CakVHNFFtaXVEVjNXUnV4V3g0SzkyOXZiT1ZGcV9ZcHdGLUFydEhvN2Z4Z0diT2tFWmhkQWxwOGJNQ1J4emVXczBiNlVoeVp4ODdLbHZrYjU3UHNPLUxGVHRnZXNDdW8xa1ZTRDDSAeAEQVVfeXFMTzZsT204bl9TTFltZEdhSGJXbTc4NGJaZWZJMGFILThUcThaQzhrSXJDeW1OOTBqWEUtU1ptTWdUZTJpSDZkY0Nac1V0em9Kb3VMU2lzd3VYcE5qT2V4VVVLWjVjbE9xakY4amxCNWw5Wks4ZmQtSFFGcUk1U1NlNHZKUjZJLW9scS1NYjRxRkVCcTlUelBCTExPY081R3N3b2V6aWwxWnpoNjdFWFFwcE0wY0E3ck05Y2FUcm5KcnljM2Q1LWZKVlNMdkhGUDBvdUdvTW1IUWhmOTJfaHJZTXhKN0huM1hHTmljYjBmdGNZWnNwQzdvM2NzRFkwTEZxYTZvNUhFbU1YdHBVd2tqMG85anpjazQxNVljLXFsV2ZGaFBGbG50UmFrVTZKMEdpS0xlVkJkX2ZWNWJDM1FwaHBZaktlYTY3cDR5UmVOT1VrVk10bkxlcXdxXzRpeUVuUkh0MmR2Z0dBU0pzZTVyNWtXekNoOXJjWTdSRDRBX0JDWER3cWVBX1oyYUdlQS1MSnZGcm1xb0JTWmx3NTA5eVROUjg5VjBxQTJIcTJETVdQNnJUbXRuUHNlbGJVcmFib1VOVnl3WUxRZGxIa1hpeW51YWIxdzJPd0VhNndDbzEyMEFZNnV6eFlHdHZDSzFGbkVlU0ZBbk1iaU5ZbVBSRU9maDVIQTZBek9KeXdweGJQZl8yYW5DY19SRlp5TDB5RV9uOGo1c1ZMOUlRLU1SaW9QUUJxY0c1YU05eFVtVWNaRTIyMzE1V3RRMEQ1QlFJZERBeDBlZTA0d0Z6dWxMN3Y?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T17:58:58+00:00",
+   "image": ""
   },
   {
    "id": "aa80ae0683",
    "title": "মানবাধিকার কমিশনের চেয়ারপারসন ও চার কমিশনার নিয়োগে আবেদন আহ্বান",
-   "summary": "জাতীয় মানবাধিকার কমিশন পুনর্গঠনের উদ্যোগ নিয়েছে সরকার। কমিশনের চেয়ারপারসন ও চারজন কমিশনার নিয়োগ দিতে আগ্রহী ও যোগ্য ব্যক্তিদের কাছ থেকে দরখাস্ত ও মনোনয়ন আহ্বান…",
+   "summary": "",
    "link": "https://www.jagonews24.com/law-courts/news/1195382",
    "source": "জাগো নিউজ ২৪",
    "area": "",
@@ -698,7 +1249,7 @@
   {
    "id": "831c2eec1c",
    "title": "ঢাকার নারী ও শিশু নির্যাতন দমন ট্রাইব্যুনালের এপিপি আসাদুজ্জামান",
-   "summary": "আইন পেশায় পথচলার কয়েক বছরের মধ্যেই রাষ্ট্রপক্ষের আইনজীবী হিসেবে গুরুত্বপূর্ণ দায়িত্ব পেলেন অ্যাডভোকেট মো. আসাদুজ্জামান। তাকে ঢাকার নারী ও শিশু নির্যাতন দমন…",
+   "summary": "",
    "link": "https://www.jagonews24.com/law-courts/news/1195381",
    "source": "জাগো নিউজ ২৪",
    "area": "",
@@ -718,18 +1269,6 @@
    "cat": "health",
    "published": "2026-12-29T17:45:58+00:00",
    "image": "https://images.ajkerpatrika.com/original_images/রাসিক-প্রশাসক-205f6b.jpg"
-  },
-  {
-   "id": "361146044b",
-   "title": "রিমান্ড শেষে কাশিমপুর মহিলা কারাগারে মাহিয়া মাহি",
-   "summary": "জুলাই গণ–অভ্যুত্থানে হত্যাচেষ্টা মামলায় দুই দফায় আট দিনের রিমান্ড শেষে চিত্রনায়িকা মাহিয়া মাহিকে কারাগারে পাঠিয়েছেন আদালত। এ ছাড়া দেশ–বিদেশের বিনোদনের…",
-   "link": "https://www.prothomalo.com/video/entertainment/whwk0mkb82",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "entertainment",
-   "published": "2026-12-29T17:45:00+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/o2lwf9i9/SN.jpeg?w=280"
   },
   {
    "id": "c89a62da05",
@@ -794,13 +1333,25 @@
   {
    "id": "404e7add44",
    "title": "পুলিশকে মাটিতে ফেলে কিল-ঘুষি-লাথির ঘটনায় যা বললেন স্বরাষ্ট্রমন্ত্রী",
-   "summary": "কাকরাইলে এনসিপির সঙ্গে সংঘর্ষে ডিএমপির যুগ্ম কমিশনার শহীদুল্লাহসহ ৪১ পুলিশ আহত হয়েছেন। মব কালচারের বিরুদ্ধে কঠোর ব্যবস্থার হুঁশিয়ারি দিয়েছেন স্বরাষ্ট্রমন্ত্রী।",
+   "summary": "",
    "link": "https://www.jagonews24.com/national/news/1195380",
    "source": "জাগো নিউজ ২৪",
    "area": "",
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T17:41:12+00:00",
+   "image": ""
+  },
+  {
+   "id": "704228a8e9",
+   "title": "বরিশালেই গড়াবে ডি-থ্রি ট্রফির ফাইনাল",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxQYzJ2M0wxY1h5azhiQldiQ3E2WXdLam4ydjBONlk1cDlaMGxoZ3R4YmJvVjQwYzNCbFEwQTExR1M2MkY1OUpYdnZfYm5IbFFZZ3J2cnRTbDAwaktYejlGYThkY1c2UjQ3U2lMTGNQYnptbjIxR2tjTlNZbUh3dUx6b1ZseTBGNGlOUUFTM2xuTmRndDBfcjA0ekFHMEdzQmV5LTU2Zkd1V1l6bU80aFI5N3hjTmdsaFJsc2JqZlRIUEk4STdtVDFIaU8zXy0wRmxFNGFkQzhXYXRUTUtQQ1VwYkxmMUxGRGRNTXRZZ2xEYk96TjNQZ0ZrQnNJTGJhcEJTNWprTXVKTUs4SlFnZGozOE9CTkJ5bnE1QjBiOHJWQUdjNXU4RjdXUXlXaVdwQ2pzaGJtR2hyUnZyMjJ1U0tPekZMUUhpanVwUkhRVTZsNTRYRmtTZDBUSlRBSVNQSWtXbGZkbFdlemtiZWpqTUhrMEUwRVVrcWZqSHlmWWZlQTRtTGQ1SEM5OWhHNUVnRmVyZTlPaWRzaThJczZmSUIzQWJZcGxzenhoeTNEZC1yWFFBcmhyZFk4SzlHa3RBOG5BMGZ0c09maXBJaXFZYzZj?oc=5",
+   "source": "সমকাল",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T17:37:27+00:00",
    "image": ""
   },
   {
@@ -830,7 +1381,7 @@
   {
    "id": "9affca79bc",
    "title": "আর্থিক খাতে কোনো রাজনৈতিক নিয়োগ দেওয়া হবে না: অর্থমন্ত্রী",
-   "summary": "দেশের আর্থিক খাতে কোনো ধরনের রাজনৈতিক নিয়োগ দেওয়া হবে না বলে জানিয়েছেন অর্থমন্ত্রী আমির খসরু মাহমুদ চৌধুরী...",
+   "summary": "",
    "link": "https://www.jagonews24.com/economy/news/1195379",
    "source": "জাগো নিউজ ২৪",
    "area": "",
@@ -838,30 +1389,6 @@
    "cat": "business",
    "published": "2026-12-29T17:34:41+00:00",
    "image": ""
-  },
-  {
-   "id": "17e09fac40",
-   "title": "হাসিনা স্বেচ্ছায় ফিরতে চান, সেটা অনুসরণ করাই স্বাভাবিক: ভারত",
-   "summary": "https://admin-prothomalo-video.chorki.net/v1/bytes/hasina-swecchaz-firte-can-seta-onusrn-krai-swavabik-vart",
-   "link": "https://www.prothomalo.com/video/bangladesh/ugpz4b7n90",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:34:00+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/u7x55919/WEB.jpg?w=280"
-  },
-  {
-   "id": "2b6761e52f",
-   "title": "ঢাকা বিশ্ববিদ্যালয় সাদা দলের নতুন কমিটি গঠন, আবার আহ্বায়ক মোর্শেদ হাসান খান",
-   "summary": "বাঁ থেকে মো. মোর্শেদ হাসান খান, মো. মাহিউদ্দিন ও এ টি এম জাফরুল আযম",
-   "link": "https://www.prothomalo.com/bangladesh/x4hp0o8kfk",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:32:56+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/nk4qxh4m/SADA-Dol.jpg?w=280"
   },
   {
    "id": "9c1fa30a7f",
@@ -872,13 +1399,13 @@
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T17:31:59+00:00",
+   "published": "2026-12-29T17:31:00+00:00",
    "image": ""
   },
   {
    "id": "3ee0c9b45d",
    "title": "ভারতের বাংলাদেশ সফর: আশাবাদী সরকার, নিশ্চয়তা দিতে পারছে না বিসিবি",
-   "summary": "২০২৪ সাল থেকেই বাংলাদেশ ও ভারতের মধ্যে রাজনৈতিক টানাপোড়েন চলছে। ওই বছরই ভারতীয় দলের বাংলাদেশ সফরের কথা থাকলেও তা এক বছর পিছিয়ে দেওয়া হয়। ২০২৫ সালেও সফরটি হয়নি।…",
+   "summary": "",
    "link": "https://www.jagonews24.com/sports/cricket/1195378",
    "source": "জাগো নিউজ ২৪",
    "area": "",
@@ -888,28 +1415,16 @@
    "image": ""
   },
   {
-   "id": "45bfd743f0",
-   "title": "দুলাভাই বাংলাদেশি, আত্মীয়দের কাছেই জনপ্রিয়তার খবর পেলেন পর্দার আবু বকর",
-   "summary": "শেহেরিয়ার মুনাওয়ার সিদ্দিকী",
-   "link": "https://www.prothomalo.com/entertainment/tv/28yr4meq2k",
-   "source": "প্রথম আলো",
+   "id": "e352a1f4d4",
+   "title": "শেখ হাসিনা স্বেচ্ছায় দেশে ফিরতে চেয়েছিলেন, বাংলাদেশের অভিযোগ প্রত্যাখ্যান ভারতের",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNY0JNMUdCaTFCbWEyNFRtR1N2WHJvNFUtVEhNZG8yZ3FmbXIyaTZ6dmJuZ09Cc2k0RFRLVHQ3TnpXSHpSTTNZMnVtbHpKSVZDSHZVWjZ6WlZmd3hSdFV1dk1HVmI0NktXaTZXT2NzbWpDVVdGZk1uTkhOMmZ0UFo3dllmbXpEYm9RZktsQ3dlVDVZbTdTb1lpaHJhWTl5RkhLS1daWUJhY3FaWGxucGJfWEh4c0RUWmVsbENsdkFEQ2h3RVpza2lHWWNUbWlDYjhvNS1pd09na3VEalZGS2V0a2ZyU25EZDNGSldkOEtRaFg2ak5oUk8zbC16bzZYMUg4ZWtRWkVTcFl1OTduN3Z0ZmlHQkRQa1VVNnAzLUhYMEFvQ3dObm5GS045Y3IySzFUa0taOHFiTkJ1NFlSdV9XZDdacWtrX0dQS1pYSnlpTW44V0ZYQ2JVOGRjTm0xYW9NRDBaSWhraWI1OXd2ZFpLZXBONHI3VnZ0dDNHc0RQQWpmRS1yYlplZ2t6TTB0eFRFUHZXOUNXbU9YZHZMczkwaUNiaFVVUTFCRmIwamdWOFpYQ1lhcWV4Qkx2c1ZOM2t5bHhOYmVUOWxNZ3JORGM0Sk02RGliN0FIN0NKTXdUai02dlczZnA1aHhGT2R1V0poTlJaQTFVVy04QkhTTzFFV1pLN3NRYzUtYTF6WVRRZ3V2WmIzOGdUSUZPaWU1MTZ3bHZ1bjlsM2E4Q24xWGfSAbMEQVVfeXFMTm5xNS12NVNROFVvTEM0Z0NyNkY2RFY0UXByanFiRENONDQ5bDZiUFI5UHMzVHZNS1loNG1VRm1VTU1Ick9Qek52c1l5b2hCVlJRb1ZhUmFESTR0MHo2LWoxd2tBTkZGVUgxUU83d256dk1fbFNzcTJoN29ZRXl3M29RaXd6MTQxMUVvYmF6UzFqWWlIQ1NzUEdFWWl1VXlCOXB5aHpSa2hGZFdsVmVleHJLTjMzVThCbjhBNURXT1ZhYllMLU9VdURjUWY3czBFaUp2VFhQbHpwTFRGbHJ2N2FPVXVMelVQamRaSUp1aFpfSnNKSVhENkdta3Z3TFFIeUpVQW5zaGVNR2pXQmxXZW1CY19TdTlhUjNNNWEtRWpYLW9jZ18xZ2QyTFVmQ3lSckl4T19mNmUyTldPMHlCTTl1eGszclhQV3FvTkdhZjNsS1JtUXdvMXVnSlBQTzhTUTd3NGpHS2xUQ0lDRnI2ZFZQanFmSm40ZEZJNTE1RnBXc2h3bTladzBzTEhaTy1GMk43bnN0REhOOVhORElBd3pvM3kxS2E4ME9jMlJtaU13RWljVndELWdLaEt5Nm9sWkJjOGJTRFQybnAydjBIVDZfT2NXYlhQa3RseHJOQlFtQmJ1Uk9JbVZvS1g4VVE4aFZWT1JyZi1YVmZtSTR1SWIzS2ZtaXhqdGlycEMzNkNmaldnS0N0akh0eGlEX24zTWxHQTRqSEc2ZnNfaHM3eU5ITFE?oc=5",
+   "source": "বাংলা ট্রিবিউন",
    "area": "",
    "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:30:00+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/f6o482w7/807684760_18630704194029339_9061969260784261229_n.jpg?w=280"
-  },
-  {
-   "id": "12f209c58d",
-   "title": "যশোর ও নড়াইলে আওয়ামী লীগের হামলায় আহতদের দেখতে ঢাকা মেডিকেলে প্রতিমন্ত্রী অমিত",
-   "summary": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের হামলায় আহত ব্যক্তিদের পাশে বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ প্রতিমন্ত্রী অনিন্দ্য ইসলাম অমিত। আজ মঙ্গলবার ঢাকা…",
-   "link": "https://www.prothomalo.com/bangladesh/capital/z5lg8onmf4",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:21:45+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/z040hzc5/Amit-Bnop-01.jpeg?w=280"
+   "cat": "world",
+   "published": "2026-12-29T17:24:18+00:00",
+   "image": ""
   },
   {
    "id": "50a0aa05c6",
@@ -922,18 +1437,6 @@
    "cat": "sports",
    "published": "2026-12-29T17:20:53+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg"
-  },
-  {
-   "id": "675e5b84aa",
-   "title": "ডিএমপির গণবিজ্ঞপ্তি জারি: থার্টি ফার্স্ট নাইটে যা করা যাবে না",
-   "summary": "ঢাকা মহানগর পুলিশ (ডিএমপি)",
-   "link": "https://www.prothomalo.com/bangladesh/capital/xul7j4lc7l",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:19:02+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-13/fnulj5vq/3.avif?w=280"
   },
   {
    "id": "86416cda76",
@@ -958,30 +1461,6 @@
    "cat": "business",
    "published": "2026-12-29T17:13:12+00:00",
    "image": "https://images.ajkerpatrika.com/original_images/bhrmymn-adlt_mZjcGFC.jpg"
-  },
-  {
-   "id": "38423cd719",
-   "title": "সেনাবাহিনী, পুলিশ, বিজিবির সমন্বয়ে যৌথ অভিযান শুরু",
-   "summary": "",
-   "link": "https://www.prothomalo.com/bangladesh/senaabaahinii-pulish-bijibir-smnbyye-yauth-abhiyaan-shuru",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:10:08+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/zp5xcutt/Salahuddin_Home_01.jpeg?w=280"
-  },
-  {
-   "id": "2e049436b8",
-   "title": "শেখ হাসিনাকে পেট্রাপোলে আনার ব্যাখ্যা দিলেন জয়সোয়াল",
-   "summary": "",
-   "link": "https://www.prothomalo.com/bangladesh/shekh-haasinaake-pettraapole-aanaar-byaakhyaa-dilen-jyysoyyaal",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:08:14+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/p6qw6jwy/Untitled_1.jpg?w=280"
   },
   {
    "id": "4ebdbe8103",
@@ -1032,18 +1511,6 @@
    "image": ""
   },
   {
-   "id": "9bab3a0ce4",
-   "title": "Bunting sends Barney packing as Chisnall wins again",
-   "summary": "Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion…",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T17:03:54+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1e2/live/7db0f100-03a2-11f2-9391-51c9875fea60.jpg"
-  },
-  {
    "id": "69010c5c91",
    "title": "শ্রীমঙ্গলে বিদ্যুতায়িত হয়ে বানরের মৃত্যু",
    "summary": "মৌলভীবাজারের শ্রীমঙ্গলে বিদ্যুতের তারে স্পৃষ্ট হয়ে একটি বাদামি বানরের মৃত্যু হয়েছে। ভুজপুরের রসুলপুর এলাকার পারের টং গ্রাম থেকে মৃত বানরটি উদ্ধার করে শ্রীমঙ্গল…",
@@ -1092,18 +1559,6 @@
    "image": "https://images.ajkerpatrika.com/original_images/বাঘা-f2703d.jpg"
   },
   {
-   "id": "ffd5b34634",
-   "title": "নাটোর বন্ধুসভার পাঠচক্রে কবি নজরুলের ‘বিদ্রোহী’",
-   "summary": "শহীদ মিনারের ধাপে বসে যখন কবিতার পঙ্‌ক্তিগুলো উচ্চারিত হচ্ছিল, তখন চারপাশের নিস্তব্ধ শীতলতা ভেঙে যেন জেগে ওঠে এক প্রবল ঝঞ্ঝা। নজরুলের ‘বিদ্রোহী’ কেবল ছন্দের…",
-   "link": "https://www.bondhushava.com/activities/iwek9bchfg",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T17:00:00+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/s2tyrnmv/Natore_bs_book.jpg"
-  },
-  {
    "id": "c00418ed0d",
    "title": "চিকিৎসক দেখিয়ে বাড়ি ফেরা হলো না কামালের",
    "summary": "কুমিল্লার দেবিদ্বারে ডাক্তার দেখিয়ে বাড়ি ফেরার পথে চলন্ত অটোরিকশা থেকে ছিটকে পড়ে কামাল হোসেন (৪৫) নামে এক ব্যক্তির মৃত্যু হয়েছে। আজ মঙ্গলবার বিকেল ৪টার দিকে…",
@@ -1116,6 +1571,18 @@
    "image": "https://images.ajkerpatrika.com/original_images/accident_GAmEWro.jpg"
   },
   {
+   "id": "c52705e20d",
+   "title": "শিশু আবিরার চিঠিতে স্বপ্নের সেতুর ভিত্তিপ্রস্তর স্থাপন করবেন প্রধানমন্ত্রী",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85eFdmWWxKNUYwMk5VVjVjRFh4Y21aOUNGbDFMbW9NYkJRQTVxWW51aFVFVV8wcWNObndxbjJwY09sNHhvNDJ4SUFlYlh1ZGlwLWcw?oc=5",
+   "source": "যুগান্তর",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T16:56:22+00:00",
+   "image": ""
+  },
+  {
    "id": "e065d46985",
    "title": "‘এক গ্রাম, এক পণ্য’ উদ্যোগের মাধ্যমে ঐতিহ্যবাহী পণ্যের বিকাশ চায় সরকার: প্রধানমন্ত্রী",
    "summary": "প্রধানমন্ত্রী তারেক রহমান বলেছেন, দেশের প্রতিটি অঞ্চলের ঐতিহ্যবাহী ও সম্ভাবনাময় পণ্যের উৎপাদন ও বিকাশে ‘এক গ্রাম, এক পণ্য’ নীতি বাস্তবায়নের মাধ্যমে স্থানীয়…",
@@ -1126,18 +1593,6 @@
    "cat": "national",
    "published": "2026-12-29T16:55:38+00:00",
    "image": "https://images.ajkerpatrika.com/original_images/Untitled-6-39a31a.jpg"
-  },
-  {
-   "id": "77f7b49b08",
-   "title": "বিএনপির মশালমিছিলে ট্রাক ঢুকে নিহত ১, আহত ১০",
-   "summary": "দিনাজপুরের ফুলবাড়ী উপজেলায় বিএনপির মশালমিছিলে আলুবোঝাই ট্রাক ঢুকে এক কর্মী নিহত হয়েছেন।",
-   "link": "https://www.prothomalo.com/bangladesh/district/trk4o6f6n9",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:52:56+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/ujvvxawf/dinajpur.jpg?w=280"
   },
   {
    "id": "22641c80a6",
@@ -1174,30 +1629,6 @@
    "cat": "national",
    "published": "2026-12-29T16:51:45+00:00",
    "image": ""
-  },
-  {
-   "id": "5e4fe682f3",
-   "title": "রাজনৈতিক দলগুলোকে সহিংসতা বন্ধের আহ্বান সুজনের",
-   "summary": "সুশাসনের জন্য নাগরিক (সুজন)",
-   "link": "https://www.prothomalo.com/bangladesh/xvpppkipzo",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:51:30+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2024-01/1ad10d9e-1ca7-49ac-8e9c-e63988ff9c54/Untitled_5.jpg?w=280"
-  },
-  {
-   "id": "62af976fdb",
-   "title": "কিউবায় হামলা করে আন্তর্জাতিক আইন লঙ্ঘন করেছে যুক্তরাষ্ট্র: জাতিসংঘ মহাসচিব",
-   "summary": "কিউবায় যুক্তরাষ্ট্রের সামরিক হামলাকে আন্তর্জাতিক আইনের লঙ্ঘন বলে অভিহিত করেছেন জাতিসংঘের মহাসচিব আন্তোনিও গুতেরেস। একই সঙ্গে সংশ্লিষ্ট সব পক্ষকে আরও সামরিক…",
-   "link": "https://www.ajkerpatrika.com/international/usa-canada/ajp82mckcmzp9",
-   "source": "আজকের পত্রিকা",
-   "area": "",
-   "lang": "bn",
-   "cat": "world",
-   "published": "2026-12-29T16:50:27+00:00",
-   "image": "https://images.ajkerpatrika.com/original_images/US-action-in-Cuba-a-violation-of-international-law,-UN-secretary-general-says-8dbeb5.jpg"
   },
   {
    "id": "ccf3b402d8",
@@ -1272,18 +1703,6 @@
    "image": "https://www.bd24live.com/bangla/public/images/inserted/image_1798560491_KyWNQCNo7kC9tjtANTKa2Sq1SlS6XK2TDgROmYD4.jpg"
   },
   {
-   "id": "e8bc70863b",
-   "title": "এবার চা–শিল্পের জন্য ১৫০০ কোটি টাকার তহবিল আসছে",
-   "summary": "চা-বাগান",
-   "link": "https://www.prothomalo.com/business/industry/3q0igkg3pq",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T16:44:52+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-01-04/n4b9tyk4/1000204868.jpg?w=280"
-  },
-  {
    "id": "b5f99f65d6",
    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
    "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
@@ -1332,42 +1751,6 @@
    "image": ""
   },
   {
-   "id": "9a3e343709",
-   "title": "পাওনা টাকার দ্বন্দ্বে বন্ধুকে ছুরিকাঘাতে হত্যা, মিরপুরের শীর্ষ সন্ত্রাসী বাটখারা সোহেল ভোলায় গ্রেপ্তার",
-   "summary": "রাজধানীর মিরপুরে বন্ধু রফিকুল ইসলাম ইমনকে ছুরিকাঘাতে হত্যার মামলায় আসামি সোহেল শিকদার ওরফে বাটখারা সোহেলকে ভোলায় গ্রেপ্তার করেছে স্পেশাল রেসপন্স ব্যাটালিয়ন…",
-   "link": "https://www.ajkerpatrika.com/bangladesh/bhola/ajp7tvfbs5254",
-   "source": "আজকের পত্রিকা",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T16:41:36+00:00",
-   "image": "https://images.ajkerpatrika.com/original_images/সোহেল-a7ce74.jpg"
-  },
-  {
-   "id": "0567409b77",
-   "title": "থার্টি ফার্স্ট নাইটে ফানুস নিষিদ্ধ, পটকা-আতশবাজি ফোটালে জেল-জরিমানা",
-   "summary": "ফানুস ওড়ানোর কারণে বিদ্যুৎ সঞ্চালন লাইন ও স্থাপনায় আগুন লাগা, অগ্নিকাণ্ড এবং জানমালের ক্ষয়ক্ষতির আশঙ্কা থাকে। এতে পাখি ও অন্যান্য প্রাণীর স্বাভাবিক জীবনযাত্রা…",
-   "link": "https://www.ajkerpatrika.com/national/ajpo4z448d3h0",
-   "source": "আজকের পত্রিকা",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:41:28+00:00",
-   "image": "https://images.ajkerpatrika.com/original_images/newyear-d63bd3.jpeg"
-  },
-  {
-   "id": "e8959f749b",
-   "title": "জামালপুরে সাংবাদিক জাহাঙ্গীরের মোটরসাইকেল চুরি",
-   "summary": "জামালপুরে দায়িত্ব পালনকালে আজকের পত্রিকার জামালপুর প্রতিনিধি জাহাঙ্গীর আলমের মোটরসাইকেল চুরি হয়েছে। আজ মঙ্গলবার বিকেলে সদর উপজেলার নরুন্দি ইউনিয়নের পশ্চিম…",
-   "link": "https://www.ajkerpatrika.com/bangladesh/jamalpur/ajpd7im6ne5cv",
-   "source": "আজকের পত্রিকা",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:39:15+00:00",
-   "image": "https://images.ajkerpatrika.com/original_images/Motorcy-77fed4.jpg"
-  },
-  {
    "id": "7d12cfa91a",
    "title": "‘আওয়ামী লীগকে অনেক সুযোগ দিয়েছিলাম, তারা ভালো হয়নি’",
    "summary": "",
@@ -1392,18 +1775,6 @@
    "image": ""
   },
   {
-   "id": "f5c6453c11",
-   "title": "গোপালগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের অবরোধে নেতা-কর্মীদের উপস্থিতি কমেছে",
-   "summary": "গোপালগঞ্জ শহরের বেশির ভাগ জায়গায় আগের মতো জমায়েত দেখা যায়নি। কোথাও কোথাও দলটির অল্পসংখ্যক নেতা-কর্মীকে চায়ের দোকানে বসে গল্প ও আলোচনা করতে দেখা গেছে।",
-   "link": "https://www.prothomalo.com/bangladesh/district/ycjqzyf2lh",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:34:40+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/rnnoo134/gopalgonjdh070920261229img1699.jpg?w=280"
-  },
-  {
    "id": "4ea976957d",
    "title": "জন্মদিনে মানবিক অঙ্গীকার, মরণোত্তর দেহদান সাতক্ষীরার ব্যানার্জি পরিবার",
    "summary": "জন্মদিনে সাধারণত কেক, শুভেচ্ছা কিংবা উপহারের আদান-প্রদান হয়। কিন্তু সাতক্ষীরার এক পরিবার জন্মদিনকে রাঙিয়ে তুলল সম্পূর্ণ ভিন্ন ও বিরল এক মানবিক দৃষ্টান্তে।…",
@@ -1426,18 +1797,6 @@
    "cat": "business",
    "published": "2026-12-29T16:30:17+00:00",
    "image": ""
-  },
-  {
-   "id": "729baef0fb",
-   "title": "জনপ্রতি বেতন ৮ ডলার, অস্ত্রোপচার মুঠোফোনের আলোয়, কেমন দেশ কিউবা?",
-   "summary": "তেল অবরোধ, নতুন নিষেধাজ্ঞা, ওষুধ ও পানির সংকটে ধুঁকছে কিউবা। কেমন কাটছে সেখানকার মানুষের জীবন, ওয়াশিংটনের সঙ্গে বিরোধ কেন, আর দেশটির আসল ক্ষমতাই-বা কার হাতে?…",
-   "link": "https://www.prothomalo.com/video/international/7ndvoe7gxj",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "world",
-   "published": "2026-12-29T16:30:00+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/8c57hgpf/cuba.jpg?w=280"
   },
   {
    "id": "a321523622",
@@ -1486,18 +1845,6 @@
    "cat": "national",
    "published": "2026-12-29T16:28:40+00:00",
    "image": ""
-  },
-  {
-   "id": "4f115ab700",
-   "title": "ট্রাইব্যুনালে বিচার করে আওয়ামী লীগকে দ্রুত নিষিদ্ধের দাবি হেফাজতের",
-   "summary": "হেফাজতে ইসলাম বাংলাদেশ",
-   "link": "https://www.prothomalo.com/politics/oypljnezgl",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:28:19+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2023-04/97b84136-6d45-487e-a10d-8a74241628e2/a0c4ec66_6f64_43fb_83e3_ec79ab693264.jpg?w=280"
   },
   {
    "id": "84a36df6ef",
@@ -1608,15 +1955,15 @@
    "image": ""
   },
   {
-   "id": "575973e6cc",
-   "title": "বন্দরে উদ্ধারকৃত অজ্ঞাত ব্যক্তির পরিচয় শনাক্ত; নিহত গাজীপুরের রঞ্জু",
+   "id": "30d4002cac",
+   "title": "ঈশ্বরদীতে ভিটামিন ‘এ’ ক্যাপসুল ক্যাম্পেইন উদ্বোধন",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VMlBGVUxUekZhbzRyZjB0U3Vka184d005UmI3WW5GbnN3aFdRZ2R2b0FEQ0NDZFgyNkVQSm1ocmczTVlOQ2NEZE95NDRxTlo0TGY5bmZZQ2stbkx6cHRZYkhxU0pYQQ?oc=5",
-   "source": "Narayanganj Post",
-   "area": "gazipur",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5QXdkUENfUVc1MmFCNi1oSXVCbTI0VjZySldmVjMwNUFBeVdtV21lNHU0T1A1LW1scE1ydVEya1EzY0k3NmE4MEZUbWo1alZlcl9lQUxGSQ?oc=5",
+   "source": "খবরের কাগজ",
+   "area": "pabna",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T16:12:50+00:00",
+   "published": "2026-12-29T16:16:30+00:00",
    "image": ""
   },
   {
@@ -1666,30 +2013,6 @@
    "cat": "national",
    "published": "2026-12-29T16:05:50+00:00",
    "image": ""
-  },
-  {
-   "id": "cb44dfac40",
-   "title": "প্রত্যর্পণ অনেক জটিল, হাসিনা স্বেচ্ছায় ফিরতে চান, সেটা অনুসরণ করাই স্বাভাবিক: ভারত",
-   "summary": "ভারতের পররাষ্ট্র মন্ত্রণালয়ের মুখপাত্র রণধীর জয়সোয়াল",
-   "link": "https://www.prothomalo.com/bangladesh/wzae9l02pz",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:03:46+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-08-07/epewzf54/Untitled-1.jpg?w=280"
-  },
-  {
-   "id": "bfa65655e1",
-   "title": "পুলিশ কর্মকর্তাকে মাটিতে ফেলে কিল, ঘুষি, লাথি, স্বরাষ্ট্রমন্ত্রী বললেন, ‘কঠোর ব্যবস্থা নেব’",
-   "summary": "পুলিশ কর্মকর্তা শহীদুল্লাহকে ধরে নিয়ে যাচ্ছেন কয়েকজন",
-   "link": "https://www.prothomalo.com/bangladesh/crime/lzor3c32et",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T16:02:08+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/13n6tt1c/Screenshot-535.png?w=280"
   },
   {
    "id": "d33044df29",
@@ -1752,42 +2075,6 @@
    "image": ""
   },
   {
-   "id": "b6da0102e9",
-   "title": "দুই দিনে প্রায় ৩২ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক",
-   "summary": "",
-   "link": "https://www.jagonews24.com/economy/news/1195367",
-   "source": "জাগো নিউজ ২৪",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T15:46:50+00:00",
-   "image": ""
-  },
-  {
-   "id": "6f22da2203",
-   "title": "কৃষিগুচ্ছ ভর্তি পরীক্ষায় জালিয়াতি ঠেকাতে ওএমআরে নতুন ব্যবস্থা",
-   "summary": "",
-   "link": "https://www.jagonews24.com/campus/news/1195366",
-   "source": "জাগো নিউজ ২৪",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T15:43:09+00:00",
-   "image": ""
-  },
-  {
-   "id": "f6db13f7e4",
-   "title": "হত্যার হুমকি পেয়েও দায়িত্ব পালনে পিছপা হইনি: প্রেস মিনিস্টার সাইদুর",
-   "summary": "",
-   "link": "https://www.jagonews24.com/social-media/news/1195365",
-   "source": "জাগো নিউজ ২৪",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T15:38:52+00:00",
-   "image": ""
-  },
-  {
    "id": "1af50ab4fe",
    "title": "হাসিনাকে ফিরিয়ে এনে ভয়ংকর পরিকল্পনা বাস্তবায়নের চিন্তা ছিল, এরপর যা হলো...",
    "summary": "",
@@ -1797,66 +2084,6 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T15:37:35+00:00",
-   "image": ""
-  },
-  {
-   "id": "e6099538df",
-   "title": "দিনাজপুরে বিএনপির মিছিলে ঢুকে গেল ট্রাক, নিহত ১",
-   "summary": "",
-   "link": "https://www.jagonews24.com/country/news/1195364",
-   "source": "জাগো নিউজ ২৪",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T15:37:22+00:00",
-   "image": ""
-  },
-  {
-   "id": "b5930a3f8f",
-   "title": "গ্রামীণ ব্যাংকে হামলা নিয়ে সুশীলরা চুপ কেন, ক্ষোভ ঝাড়লেন হাসনাত",
-   "summary": "",
-   "link": "https://www.jagonews24.com/politics/news/1195363",
-   "source": "জাগো নিউজ ২৪",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T15:35:59+00:00",
-   "image": ""
-  },
-  {
-   "id": "055c2befdb",
-   "title": "দালালদের শায়েস্তা করতে গিয়েছিলাম, উল্টো আমাদের শায়েস্তা করা শুরু করে",
-   "summary": "",
-   "link": "https://www.jagonews24.com/politics/news/1195362",
-   "source": "জাগো নিউজ ২৪",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T15:32:14+00:00",
-   "image": ""
-  },
-  {
-   "id": "bbdbba316f",
-   "title": "সাংবাদিক মোনাজাত উদ্দিনের ৩১তম মৃত্যুবার্ষিকী পালিত",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQdWJ6WC1pX19KcHNaZ0FHM256RXpOY1BWQ0hLNXZpTGlUVVB6WWlya2JvZHJhN3cyR2xDVFJudkZWTGQzckVGMGZpb0hzaDl0Q2VfSDktX09sRVdLS2d2MjJ6dWczdDFDZ1hXemQxVFFsRU9ReTlUMUFiRmxXQlRlR1JoVUpha1JnN1hfNld1TU14VWUydGJNUGJoUVIwZ1F3SzQ2T1l2THo2ZS1wbFNPUUZ4bHo5aHAwUXFyanU5VnBwUUI1blFyMmNKOTIyazE0dHBjNXF3dE5sWURvdjc1Mm4tTC10T3RaZEFvdHg0VFNrYlAtTE1zLXBPenRrLWd4bnotYmxPeThncjRmLWVIVC1LUThaU19zaW5ET19xeTN4SHJPVGkwX2FXMW84LTd1SnNwYnVUeFd3ZThYRTNVNlJWRTNIY1g3Z0JST0N5azl3WDA0c0hNeGNBOTBLV1RYYjh3cDU4bVdqaGprSUNEMzc3SlhEcGp5RFMwSmJEdEdkUHhGaWROVS00NG1CNzhBU3hWWnZwV1haMVp2aFdHRzEzbGpiY00xV0tWWkUwZkQ5eTNVNnRJaDZHcnk3US0yYTNqME01Wmh4anpCRFI2NWFvd3Z4Wk1vSFFlWFNPVDViaTdBeXk4bXVYVFByTEhoX2pmY2ZEa0V0eWFsUFMxdy03Z0ZIc1VYVm9QRGpDQ0lHR2JqVVhQbmpPMkEwc1U0SVRUYmNuREZBNjZqSklzVEpnNXhRMVJzU3lyZE82dXdOcEFYWHpjQ2JuUW5Rc0t3VmxqNDF2Vm5jNkRJMHB3a0F5VENQMVhRc2FQR0MxN2hldDVONDQ0VG5HMkUyc3VBeW55N09LWEd6clFM?oc=5",
-   "source": "সমকাল",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T15:30:36+00:00",
-   "image": ""
-  },
-  {
-   "id": "2bfb7fbd8a",
-   "title": "দেশে প্রতিরোধযোগ্য অন্ধত্ব নিয়ে হচ্ছে জাতীয় জরিপ",
-   "summary": "",
-   "link": "https://www.jagonews24.com/health/news/1195360",
-   "source": "জাগো নিউজ ২৪",
-   "area": "",
-   "lang": "bn",
-   "cat": "health",
-   "published": "2026-12-29T15:28:19+00:00",
    "image": ""
   },
   {
@@ -1870,30 +2097,6 @@
    "cat": "national",
    "published": "2026-12-29T15:14:00+00:00",
    "image": ""
-  },
-  {
-   "id": "ea94f84391",
-   "title": "South Africa's Markram fined after bat hits fan",
-   "summary": "South Africa opener Aiden Markram is fined 20 per cent of his match fee after he threw a bat that rebounded and struck an England supporter.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T15:11:28+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8cc/live/6d5379f0-0216-11f2-bd56-651598cca0c5.jpg"
-  },
-  {
-   "id": "9c7050bcb6",
-   "title": "বরিশাল ও নেত্রকোনায় কার্যক্রম নিষিদ্ধ আ.লীগের ১১ নেতার বাসা–ব্যবসাপ্রতিষ্ঠানে ভাঙচুর–আগুন",
-   "summary": "বরিশাল ও নেত্রকোনায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ১১ নেতার বাসাবাড়ি ও ব্যবসাপ্রতিষ্ঠানে হামলা, ভাঙচুর ও অগ্নিসংযোগের ঘটনা ঘটেছে।",
-   "link": "https://www.prothomalo.com/bangladesh/district/ssd4i0brsz",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T15:10:31+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/z1ykp3yk/barishal1.jpg?w=280"
   },
   {
    "id": "87eec237f2",
@@ -1918,18 +2121,6 @@
    "cat": "national",
    "published": "2026-12-29T14:49:55+00:00",
    "image": ""
-  },
-  {
-   "id": "d063c3a5bc",
-   "title": "সেনাবাহিনী, পুলিশ, এসআরবি, বিজিবির সমন্বয়ে সারা দেশে যৌথ অভিযান শুরু",
-   "summary": "সাংবাদিকদের সঙ্গে কথা বলছেন স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ। আজ মঙ্গলবার সন্ধ্যায় রাজধানীর রাজারবাগে",
-   "link": "https://www.prothomalo.com/bangladesh/0tasyndhl0",
-   "source": "প্রথম আলো",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T14:43:08+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/mzwusncv/Salahuddin-Home-01.jpeg?w=280"
   },
   {
    "id": "4cb699295a",
@@ -2016,30 +2207,6 @@
    "image": ""
   },
   {
-   "id": "144d64702b",
-   "title": "রাজশাহীতে বিচারকের গ্রামের বাড়িতে হামলা-ভাঙচুর",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxPTzBTQkx3Yk14Qm9JOHR4ME5FNkFqaFdreXdELVJOZzRweUtQbFR6bElpWXd4WWFZUkItcXYxUFdPeERYVzdDRzNnSHdneWxGVWdKbWhfejVzeURHcjZHVHdaczFMX2s3aE4tMG84aUFEZkZ1dUMxVEJleGl4ZTRxc3V1VXRhNTFLSXRjWmFoSW1qX1V4Z19ZdDBzbVV5LTIwaHI3UGtsSUZTR0QzY09hVm5ST2xsRlRqakhGRkdjZ1d2ZUdpdXdvQ1RIOGZGc0JRZ1BZY19ud2xqaUxROWJKS2Y5VjdnY2xWY041c3R6b2xnSlQzc2p1ZFBqNXVESXk3eGJxZGdwbXFMRVNIdkpVTXZSdkhqdm5iLW40SmNMbFNyYVpYMTNMV1NrWmhHU2ZKSlg4UWpVdVF2MHNzaDA4cV9HWHRkTkZScE9GQkdUVkVTMnNObE5tODBiazM4dFJyY2kyN0ZLZ3YtZ2M3djhhTTBubUZYTE4tWjZRRURvbFNSNHlLSXM5ejV1b3BEOWphYUNyc055NFZTalVpeTJCMGV6bEtrbldtTEd0SVZLMS1nemZESFhlUVV6X0QxVXNLZl9KSmQzN3QwUVlCNUJ6RFhNNVNnbnRNYnEyWmRURzVob19JRGhxdVRBRzdTdXhLY1FHdEVLSWlUQWRGS2N6MzN1bzlva3RhUFJZZXVjMTEycXpOWms0dGsyTmNNb09NaVJjUUgtS3d3NDBjU1NxNC1Ja0dfdGctMVhZLVFvX1cyX08tTkhTQ3Rn?oc=5",
-   "source": "সমকাল",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T14:02:38+00:00",
-   "image": ""
-  },
-  {
-   "id": "5debecb6dc",
-   "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-   "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination…",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T14:00:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e60f/live/a5085e40-0376-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
    "id": "7312cf197d",
    "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
    "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
@@ -2052,22 +2219,34 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg"
   },
   {
-   "id": "2193b42e2d",
-   "title": "ট্রাম্পের মন্তব্যে তাইওয়ানে উদ্বেগ, মার্কিন নীতি বদলের আশঙ্কা",
+   "id": "9f2898f063",
+   "title": "কিউবায় যুক্তরাষ্ট্রের বিমান হামলা, কূটনৈতিক সম্পর্ক ছিন্ন হাভানার | আন্তর্জাতিক | Daily Bangladesh",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wVBVV95cUxOMkNJMGRvc3BRQkprc3pUdWlkWDVxRERVODNpanljbHV5NFZHSHE2NFI5S3JZWVdfdEFyZnlBVHpSRDY0dndocWlfX0VvS28wSkphRlhNcmlNZzFKV29iTUlpWnZlZDd2V1k4ejJ5MkhJbXhWOXVNRXVJbjBfbHowYUdGT05MXy04eFhuOTFTMmZLOF9OclZUYk1ueEJnY0NXM3M1aFduaFdPNnZuYmNKRUNrTi1qVnNMWmZZbnc5dFNkWFVaTmFrVEU4MWFSeXdwLThKbWhheTE4T2QxQVREVE5QQ25LamdUZVF2NmRzM1VPMlQ0LU5uQWV5dm1FNElMRExNcVhTQUZITDhraDJKMDA4a1phQzNwZ1ZmRExXZGJfU0pKWldhd1lKMDI1ZDJjWVl4MWVTSldpUHdwVUNuc3F5eUJxQXB2ek80QThzVUUyY3F2T2ZvVi1FcExHT0kzRW1ZTHJkbjJsZ0oyd2RHS01XTDVmajJJSXkwV0RkUzkzeW5QaDdrSkVoczhrVW1kSFFqcWhGTmZHSXhDLVpQb0o1NVM2RmdocXVBSzN2WWoydEZucFpSb1hLX0VfV3NKTU5YYnkwRVNXenZ0bmROVjJrNmkwVHRTRjNwRlcyb3owdURESkY1b0IwUEJNenJPV21mUUdkaFhHSXgwMTNLdGk4aEE1ZHBXLVdDLWozRXhFQTBBQkN4NXdXOWh4aWRLa3M2ZmNQNXpUbGZTZmpqTkllb3dFbkp4cURfR2pEd0xLZEFPUnFKOHhzdFBOblhGNGtTX3hMNEZtZG96QlNtamtVTzlfRHNLMGtERWoyTEwxZktWbGQwejRXTV9TVmJZWHdNSTdrVUxYQXpqOWh3S2ZLMWNXb0ZENWtjSjNUcFRJLXdMbGdqTTg1OEFrZFVyVXFXdUtvdjNLbXI2SnJSNEhSV2JCN3F6ZXdORE4yR1hjUzhPNlhqUmJzM3A4WEFTQXJz?oc=5",
-   "source": "সমকাল",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XNWJ6TjIwQnN4RDBFQ05VV25Wc3FiSC1aS282SWt5QksxczJwX0dRUjd0dDlVMHhXWUdGWG1rNV9JVF9NbkMzZlN0Wkh0Y051M3dJdTdoRmk2S09zTTY4bG5Mcw?oc=5",
+   "source": "দৈনিক বাংলাদেশ",
    "area": "",
    "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T13:52:55+00:00",
+   "cat": "world",
+   "published": "2026-12-29T13:56:00+00:00",
    "image": ""
   },
   {
-   "id": "57e5107d3f",
-   "title": "ধান সেদ্ধ করার সময় বয়লার বিস্ফোরণ, প্রাণ গেল পথচারীর",
+   "id": "0fecea95d3",
+   "title": "খালেদা জিয়া যেভাবে দেশের অর্থনৈতিক আধুনিকায়নের নীরব স্থপতি",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNWjd0a2pMdmtaTmhERjFReXZPclBnUWU0aF9jUlJyY2Y4dEItTDZZVG80U05YWkVmenp2N0VDQ0xHYTA0T19jczk4R2ZYeFVrOUJnbUFRVG52SkFZMXVkQlotbmxUejRpc1NJV1MzVVhVRHRXZHdGUHhJd3hOSFRJX01VUUJvay00SWlpMGI3SW92MWVFQWRpeE1yclZKbGt2aGc2V3ZFbmJiY085QkR1eXEwRm5URnVMZDNYWEtkTnk1eEFYdWJaNlloM3RKY2l4bUxzOTQ5VVo1amVodmFnTXREOEpVM0V4Q2loTFh5cmhnU3VRajJIb0hYVk9nYjl5LUtnMm1CZXBPZlB5X0tNV3FlTU1ublNpT0Fab1dWNVZzYWpmbUJLb2s2a08zaWtyMkxuaHFFcEVIN3Q2bnJaNFVCOThzVzNBbUZPSTI4bGtmeXNTOFJwZkFUbEIxQS00d1VsOHpaRi1FdjNxQ3ROcnVMcmI3eVdsU1NPbzUtNFQ3cFpBZ0FSYlIyYlFabXI4N09wTUlNNnp6VmpzdlloZk5QSDRGYTJ0ZVFIa1VPR25qUWREMkJGTVY4bVpPeE5mclhpS0MtbVpFaTJuc3BqRVRUX1F2X0dqb3dHSE1JNkZGczdvN3BHOGlVODF2MkpRa2ZIQkNRcE5zd1k5dThlckkyNEE0WjZRS0JJY2tOdkpzT1RZdEYwbkZhR3dHNDhpV1hjU1RpT2VTOGNLamNvalJlV29CTTdsbGNsa2JlSlU1ZWZ6RVIyLUpRMm1aenk0dkRQMlpDYUNqQm9WX2pKLVdTcnpLMEFxaXJ3MA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kbDlqOE9VcS1JS19vMHNHa0tiYjEzVWtpd1U4V3F5WW4xVnFXTzUybG5xaUtpeHlMQ0JxY3c5bXExYnR1SDZaMkR6SVRWcnpxQ3hz?oc=5",
+   "source": "যুগান্তর",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T13:53:14+00:00",
+   "image": ""
+  },
+  {
+   "id": "ba7cba99ff",
+   "title": "ট্রাম্পের মন্তব্যে তাইওয়ানে উদ্বেগ, মার্কিন নীতি বদলের আশঙ্কা",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxQWWJ3RGg0RUtNQXRjakgwdnl2b25tbkpfNDhyZHI4WU9DNWRuNXJfVGRaNXNhV2E5ckItSE9wZzNwbDkwYzVKNk9hak9kN014Qk1XckwtMlQwVFRtRTdQbi1mU0ZhcktEOFdtMExlRTZ4c01mNDE5bGU0YzJ0cXNyZXNyUnA4b1lLanE5WVctZnZuZGVrRTBfb1dBUjc1MjNXeTcwRWVxTUpRcFI1VU9ta3BzYTZ1eS04LXByZjB0Zzg0V3VORFZ3REVNVnk2TkpQNzFZZlkxR2NpWFNidWhDd0Y1RVlCTkVIeXNyTHhGdzZGNF81V2U0LUFObGR2a2R2SUpUZGRxaXNwSG1RcEtMSl9XMjlLS1ZXNDBodkdNUEJ4UUc4MVZibzhadTZIT3UwanlrTzZrYzAxYzdfUUJWMHc0dDVneElDQW1JOVd2aXd0T3RaX25qaG9fNHNmb1FRUklscnZtbVJwZjVhWm9URWViVUpKRUYxa0tRVnBYWktwQmVpbDN5VzkyNG9Nb1BKV3VBWVhVdUJKSkU0bVNiTUs5U1lqbk1VVkdpWkZkT1JMZGk4VWxGcGEzdkc0VGU3WWJEcVNuLTVIN0RMbGNNRGVmaUFaV3o2bkV2SkZDeGZUQTUwTUkwaFdSRnZPZEU0Yzk0elJjYjUwa0lZY1k0Z3pkLURiS1RaeElIdXp4eXhFS0xzRlRSVTNiOEpSSVRpY29tejEzZ1Q0YlYxV0tGOTlDbmJTODJoU3NQZk1mWC0xcDFUOE5BbkJkMjBjV1RQeEhoaTd6MjhaR09kOEUtRlRhRmQ5NFZzd3FBYjNzUjhOUGNQcUVRR3ZmaWF4NWUycGJIclBKWXJIM1BENVdHb3ViNTZGdFVJSk5jOUVqemRVRjYwdUtBQXVCZ0NuNzVxZzROell5aHk5QlFaVndwemlaWXRNaHJ6X0V3cDhlMFRJQ19CQ3Nn?oc=5",
    "source": "সমকাল",
    "area": "",
    "lang": "bn",
@@ -2100,16 +2279,16 @@
    "image": ""
   },
   {
-   "id": "9cd98ca82e",
-   "title": "করসেট ব্লাউজ আর জমকালো ড্রেপ, সুহানার দুই লুকেই নজরকাড়া ফ্যাশন চমক",
-   "summary": "শাহরুখ কন্যা সুহানা খান এখন অভিনয় ও ফ্যাশন, দুই ক্ষেত্রেই আলোচনায়। বড় পর্দায় তাঁর নতুন ছবি ‘কিং’ ঘিরে দর্শকের আগ্রহের পাশাপাশি ফ্যাশনপ্রেমীদের নজরও তাঁর নতুন…",
-   "link": "https://www.haal.fashion/celeb/style/ty7slb3zeq",
-   "source": "প্রথম আলো",
+   "id": "1a7df001fe",
+   "title": "শিরোপা ডেভেলপমেন্ট সোসাইটির সঙ্গে প্রাইম ব্যাংকের পেরোল ব্যাংকিং চুক্তি স্বাক্ষর",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1ZTVJQk9xSldJUFpNQTlfY1pBVTNsN2dtN3lqRE1STkZoUGgwMFl0eC1QUk5wc3FuZVVLVUlxVUUtNmY0U2hSUlhwdUluNEo2bnEwRVBlcmN0NU0?oc=5",
+   "source": "যুগান্তর",
    "area": "",
    "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T13:49:05+00:00",
-   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/oneuc1gh/collage-34.png?w=280"
+   "cat": "business",
+   "published": "2026-12-29T13:48:16+00:00",
+   "image": ""
   },
   {
    "id": "b63a0d96fc",
@@ -2124,27 +2303,15 @@
    "image": ""
   },
   {
-   "id": "89d9f67bc1",
+   "id": "5895797db4",
    "title": "ঈশ্বরদীতে চাঁদা না পেয়ে দুই শ্রমিককে অপহরণ ও মারধরের অভিযোগ",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wMUNtc2I2RHhmN2M1bmpJMVJ0cHJlaVJ1cVlFa3JlUUhZNlZkYjFFQU5vNmxoclU2NkhNWkJ2T2ZqVjdmV1h5Y0xFYkFoNDhBMGVSdUFYZlRMaDlScVlzb2gzYndUdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Fajd6WlFwX19KRGdHeFRGTlF2bHB4XzZtel9FazJyem9YRG94MVZSeUlUT0piVDJlOUxfcmk0aW5tMXB4Ykx4eFFWQnVHSkowT01JNEpkX1dPVHM?oc=5",
    "source": "উত্তরাধিকার ৭১ নিউজ",
    "area": "pabna",
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T13:43:56+00:00",
-   "image": ""
-  },
-  {
-   "id": "2e57220023",
-   "title": "থার্টি ফার্স্ট নাইটে গাজীপুর মহানগরীতে আতশবাজি, ফানুস ও উন্মুক্ত কনসার্ট নিষিদ্ধ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RT0xRYnlLWl90MHNPSW9JeGJqdnREczFUcV8xc2NIM3htb1EzSXVpblc0REtSQmRzdUN0ODNrZ2x2ak9RazFtMXNlQVVMY2hWc0FWWHpBMlFlOGM?oc=5",
-   "source": "দৈনিক ইনকিলাব",
-   "area": "gazipur",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T13:36:01+00:00",
    "image": ""
   },
   {
@@ -2158,18 +2325,6 @@
    "cat": "world",
    "published": "2026-12-29T13:34:52+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg"
-  },
-  {
-   "id": "c8dfc263f0",
-   "title": "গাজীপুর সিটিতে থার্টি ফার্স্টে আতশবাজি-ফানুস নিষিদ্ধ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0ZWVEQkZUcXphZzdjNnZEZkVPODQxeWFpbU85VGlEYVJ3eDNPd2hFQjhNRzlxQ1dNZDFaWWpHVGNCQ2UtSzFYT0N3?oc=5",
-   "source": "প্রতিদিনের কাগজ",
-   "area": "gazipur",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T13:34:20+00:00",
-   "image": ""
   },
   {
    "id": "565388ed6a",
@@ -2205,18 +2360,6 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T13:30:33+00:00",
-   "image": ""
-  },
-  {
-   "id": "149a960358",
-   "title": "দেশে আসার ইচ্ছা থাকলে হাসিনার ফিরে যাওয়ার জন্য হেলিকপ্টার প্রস্তুত থাকত না",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OV1JWNXdMTzhBVzZUUWNXeUlfcUdYOW9wdVk2WDdGdXdDeWZxLVhTRDFTSDNnZG52MzhlQ3VnVmFNX2xxbVE4aFZFbzBhNnVyeWlv?oc=5",
-   "source": "যুগান্তর",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T13:17:17+00:00",
    "image": ""
   },
   {
@@ -2292,18 +2435,6 @@
    "image": ""
   },
   {
-   "id": "58e372a882",
-   "title": "‘আওয়ামী লীগ শুধু বাংলাদেশ নয়, পশ্চিমবঙ্গেও গণধোলাইয়ের শিকার হয়েছে’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VOEFlbUlXOXotTXA2X2w2YU10Z1ZLcWlGVndRMnZYcWhUNjBDQk1sdVE5X3JpSUhaU2FZcVdjVGw2TDc4TmU0TzdnZVV4VkhKREd4U0NteklfWnJKQ2JSbXpMd2pFUi1OOXlBd0J4TmF0VlpUYlo1Tm9DYw?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T12:56:06+00:00",
-   "image": ""
-  },
-  {
    "id": "42bcb2ec64",
    "title": "হেলমেটধারীদের হাতুড়িপেটায় পা ভাঙল বিএনপি নেতার",
    "summary": "",
@@ -2364,18 +2495,6 @@
    "image": ""
   },
   {
-   "id": "3f9dc86ffe",
-   "title": "ভারত আইনের তোয়াক্কা না করে শেখ হাসিনাকে সীমান্তে পাঠিয়েছে : তথ্যমন্ত্রী",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85NnN5dlJUQTBMQjVUUHg2R2ZPRDZ2X3BLMVdDZnFxdXptRWw4ZjhqRFg2MTRud2RodmhMbnZRekw3MU1RSGF5QVh1SjRQSnFfTWwxOGt5Mk4wc1RlRklycExwR0xvRkpNamhCdFVLNA?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "world",
-   "published": "2026-12-29T12:39:51+00:00",
-   "image": ""
-  },
-  {
    "id": "7c154f3c6c",
    "title": "বন্ধ ১৮ ট্রেন, ফাঁকা ঈশ্বরদী জংশন",
    "summary": "",
@@ -2385,6 +2504,18 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T12:39:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "394beb6a06",
+   "title": "National Parliament body recommends modernising Bangladesh Diesel Plant",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX1pqRWwtRFVndXl4NWZuZzNFYnduaUFZeF9nRlozNzdoQTRPSTJDQ2VGeW42Tk1oWF8tZHVwZWk1YlBkeVlJZ2YtWkw5N3FiQ0xWeU9aSGppaXlPWUhxSGJ0NXdObTBqRVdxdnZTTFRWdnBVaWFRNG1GZGJsS2ZQUUFjdGxDeWtpdmdKT3NmUWZ5emF3LVBoX2VIcEl2YktURTRhaTAxV0TSAa4BQVVfeXFMUFpIS0hXOHk3WEp6U1NFd0lCQUEtVTlJanlvLTRLYmdTajBjZjdXMVhjWC1rYVdUREpKblNmVmJ5SkUtaFVNNERFVzBORUtpbkJXS0ctWVdTOERRYlRjXzJ2TDZScGZEMF9vSkNxMWp4cG9PXzA3M01oVF9iNkNQZXBnOTByZEFwd2lxcmoycEVNVnpvMVlMVWk3UGJGdy1JS2lmRHJ2ODF2UE14ZFV3?oc=5",
+   "source": "Dhaka Tribune",
+   "area": "",
+   "lang": "en",
+   "cat": "national",
+   "published": "2026-12-29T12:38:13+00:00",
    "image": ""
   },
   {
@@ -2412,6 +2543,18 @@
    "image": ""
   },
   {
+   "id": "be03c25cc6",
+   "title": "সেলিমা রহমানের মৃত্যুতে সমাজকল্যাণ ও নারী-শিশু মন্ত্রণালয়ের শোক",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9AVBVV95cUxOYVAtZTZUZ3l4OFZ2ZklFaElaM2RrNHBueFJTNzBId3BENmU1a0MtLWI2eE1VbC1HNm9vUXMyaGtMRThFT2hpc0lfdnVPTmpYQnQ4dGVyN24zV1BSbkpLUFBzS0psWERvYXRLclc3OHhkby1OYm53SllPYmpzeTEzY1VBcS1QZl85NGRtWFhnMUJoNU16ZnZFYXFkRzNjM2UxaXB5QU9qYzBKTUZJWDAza2RRaFgtUkRjM3hoc3U2TUZjdmczQ3BJSzhRV0hqcU4zZHBBTnMyRll4LWZ6bXNORVY3OE9GYkcwazhIUTFQN0JYMkR4bFItTnNxRUozVnlvdnh4c05ndFRLLXg1a1JjeHNsYUpvSTZaeXdLSTRRbEZHcVpWM1JaMXhYeVplejkwclFvYzhCVGcyYjRvank0RUxWWVRPaW9fUEo1Wk1vUnBRRThJZ3JzZGY3cXQxZGRUd3U5NU1KaGpkek9YWkZoRkM4UThVMXZDSlJVVW1nQThxa3RHdkp6S182Tng4dnhfRkVRdFdEVE9samhrM0kyMEpZSFRrVWJvakJxSkJlOVhBQW1NQTNsSjl5dEVlZE5YaFpLcWVIaG13bGhGT2FlUmt5aXB1N0xUdVBRckplUXZBamIxZXJjck5oWFJnR004YW1tX3B3cWU0OHpyajh0VmZKUjN3azhsbERBLVRsQmhoZV9SQXI2aTd1NHRQVzBKbUlydEUzdGNIakZNUWlqTVZ0TUZEMlpoM0NQY3Y1YzlMdlVqUzZWajBmUjZfUmVURGJ0Z0RhU1Q2NEhPUktjcUN1Z3ZFWmVtU3pETjJlRzFNc0hoUzRzQ21NVlFGcEMzNnBITXNjaDlzb1pKY3BJUzdOSmZsMGZwRFNWcWFadjhIZEhkeVN6V2RZMkptZEZkWEhjemREWmI5WkFzQ21QdDdqdTRoWklzb0d0QnBVYUxuZlRPeFVRYXo0RFUwaG84cG5zd0VmWmNheUpWRV9xVUFOT1k?oc=5",
+   "source": "সমকাল",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T12:32:24+00:00",
+   "image": ""
+  },
+  {
    "id": "e2de9d5565",
    "title": "যশোরের এসপিকে প্রত্যাহার",
    "summary": "",
@@ -2436,15 +2579,15 @@
    "image": ""
   },
   {
-   "id": "f72c40b797",
-   "title": "তুরস্ক থেকে ৬ অ্যাটাক হেলিকপ্টার কেনার চুক্তি, দেশে আসবে কবে?",
+   "id": "5bc77cb6b2",
+   "title": "মুক্ত বাণিজ্য চুক্তি ও বিনিয়োগ বাড়াতে আগ্রহী বাংলাদেশ-ভুটান",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15d1VLWk5VMVpHeFNoWWVFNEFQbEtKRWNxOHF0NTAxQktrSmJYZFdyLVhLN013VlNYSng1WHcwRmFFU0NReTVqN09pbGc5QkFidmtn?oc=5",
-   "source": "যুগান্তর",
+   "link": "https://news.google.com/rss/articles/CBMiyAVBVV95cUxPSDZ4S3hOVzBjaHVOQl9uOUJqYTZtTXlpeTh4bENwOW5zMUFEbjJEQWJjYXZuUm1LWURycHBuQWYzQ1o1Q20yTE11ckpJZ0hUS2hwYkJTMHRGaVdyUWs0TnFHYTNrS1pKbGVZN2QyNWtWemljSWJzQlFlYVFNRnNhQUdWdUxvcUEyY0tzOVJidzhCZm5sRjJQOVg4WTRaWk9EMmFLRjlYQ2t0R1RKS2VWYVhpTzhpMEFlVmRBbGVYS1MzblBmTWJxYUdqa2ViNlRzNlA5c3VkbnlhWDlEVjhuWnFZWHh5OC1EdEdRQ1FCV2hjUGVaTVhNVzdra2wyZ3c2MFROYUZvTXhQN3NyZTN1ci02RkdzOHN3cE10SUtkaFFfaGw2bmZnRk9pR0NraVdicm9oaXlwbFJ4Y2xoOHVlb1FCVTlkb0dpOHlpeW1MNGlkei1KV3RoTFhsVExHYnQxLVJ3TjVJbGo2dXJRcXpLSHdFX2VGSWZweFhpRjZDTDE1U0t1ZlFRV3k1MXlhSC01OWFsenlsblk0by1pWlRlWEtLSy12VTFyaXowcU82N3NsOFlSTGszTldmR1M5YTVJSUwwazNTSGp1T2pCdU5yUFpudzdMcUZTWTE0QzZfRC1wdFRIaHp2VlFWSzJFTGt5QUlCd0hzVUJ5VXl6MzlRRGM2TWdnT3R0ZGN3VFJLQld1MDZlb2YtMzlCOXI0YzNCYjVsaHl6QlFWbVlUMGVacFdEc0VrUk1Gb29KbmJkaHlzX0gzdUxRMjhXRXpWTm9kRlYwZE94cE9NTEw3WmRmQkRlOWFHRGZsRVkxV2RuTUhoTkl2U2Vqa1U5U1BnbXAxbjhUWXNURjhvc0xUcDUtWF94aVlEaVNPY1VuYWNsVHI2RF9qNGl0b2J1dUhSM2dmckZTOWNBRjRsdFNXTmhvQjRxajdHek9a?oc=5",
+   "source": "সমকাল",
    "area": "",
    "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T12:24:42+00:00",
+   "cat": "business",
+   "published": "2026-12-29T12:24:24+00:00",
    "image": ""
   },
   {
@@ -2472,18 +2615,6 @@
    "image": ""
   },
   {
-   "id": "49b43da742",
-   "title": "Quiz: Test your knowledge of 2026 in rugby league",
-   "summary": "Test your knowledge of the 2026 rugby league season with our end-of-year quiz.",
-   "link": "https://www.bbc.co.uk/sport/rugby-league/articles/c6174477kzgjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T12:08:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aae1/live/cdf29d00-fae5-11f1-a992-c729a2a68608.jpg"
-  },
-  {
    "id": "87cfa9877d",
    "title": "গাজীপুরে মাহিয়া মাহির স্বামীর শোরুম-রেস্তোরাঁয় আগুন",
    "summary": "",
@@ -2493,6 +2624,18 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T12:05:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "c8dfc263f0",
+   "title": "গাজীপুর সিটিতে থার্টি ফার্স্টে আতশবাজি-ফানুস নিষিদ্ধ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0ZWVEQkZUcXphZzdjNnZEZkVPODQxeWFpbU85VGlEYVJ3eDNPd2hFQjhNRzlxQ1dNZDFaWWpHVGNCQ2UtSzFYT0N3?oc=5",
+   "source": "প্রতিদিনের কাগজ",
+   "area": "gazipur",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T12:00:00+00:00",
    "image": ""
   },
   {
@@ -2529,18 +2672,6 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T11:45:07+00:00",
-   "image": ""
-  },
-  {
-   "id": "5eee64ab9a",
-   "title": "Loan Against Property for Self-Employed Individuals: Eligibility and Requirements",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1NmVlhQdzd2VDVtdkthN0Rwb3hZbFBvMXdiVmZVeWhuQml5UG0zM2VqWDlSYmxtZk9zbS1KLThyY0RVWlluZ1JURjItd2JpellMMzlCSVBYQktvaHNnczVaT3NHOXg0bnhOMVdJbUJGOEhfX1NkUGdManpMYmFFcmZnbEoyUUtvMFlCVURzUDM2ZlFuamt6WUd1YXBGbFFaXzZoXzRSdzhQZ3B0eXpaSnp5ZnVxalZ2NUE?oc=5",
-   "source": "The Asian Age",
-   "area": "",
-   "lang": "en",
-   "cat": "national",
-   "published": "2026-12-29T11:42:00+00:00",
    "image": ""
   },
   {
@@ -2640,18 +2771,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
-   "id": "96fffd8e81",
-   "title": "টানা দুই দিন বন্ধের পর বেনাপোল দিয়ে চালু আমদানি-রপ্তানি",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RcjJCcDI2RGVEblBGbmlTMkVFM3Qtejg0T0I3NUZEZHd1VTFFdUwtblBjZVlOX1hDVm1PRENZN3VGRjJfdUlyY0g5Z2lkUDR1VlB4emV5NDFjWWRvdzN6OUNkQzdOakxBU2pXWF9MZw?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T11:19:40+00:00",
-   "image": ""
-  },
-  {
    "id": "a78d94c45b",
    "title": "গাজীপুরে দাঁড়িয়ে থাকা ট্রাকের পেছনে বাইকের ধাক্কা, নিহত ২ আরোহী",
    "summary": "",
@@ -2688,30 +2807,6 @@
    "image": ""
   },
   {
-   "id": "fa2d736b3f",
-   "title": "জনগণের ভালোবাসার সাথে বেঈমানি করেছে মাশরাফি : রাষ্ট্রপক্ষের আইনজীবী",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xalJjZEI5ZzRpMkMteHdfak1kZlhzUkVQZzBVbGhtSVVmdExXTU1WWHBnT1NJWVFHbV84Zm9SaEZrUGVYOTdjMHZqcHI3Z19XZV9jaTlpQjVTakdqSTVLYzJPTFZQV3ZwS0RLN1N4TDg?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T11:01:51+00:00",
-   "image": ""
-  },
-  {
-   "id": "4609f97a8b",
-   "title": "গাজীপুর মহানগরে ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন শুরু, লক্ষ্যমাত্রা ২ লাখ ৭৫ হাজার শিশু",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5scnRudHhFenlJYm1iMEkxZDZBZHFTRHdaem80RXhwWGRIMk0wNENSVnB1c3VxSHNKdGJSVmduMkRBNTF6bGRJbHp6eUlQOGxqRW52aXluek9OSzjSAWBBVV95cUxOVlBSUV9mQjZvWWhnMktHd0tkVVgtNmZGN1JzRl9OM29TQ2t3dHJERkVqVm1fajhYSWtNRFdyM3VIRHF2QnNPZTdhWUJORVpMYVFBUHVyUW8tQ3ZSZmVyWkg?oc=5",
-   "source": "Daily Amar Sangbad",
-   "area": "gazipur",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T11:01:37+00:00",
-   "image": ""
-  },
-  {
    "id": "8938b205bc",
    "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
    "summary": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
@@ -2722,18 +2817,6 @@
    "cat": "entertainment",
    "published": "2026-12-29T11:00:35+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7537/live/91c3c5e0-b835-11f1-b4bc-39c67eb36497.jpg"
-  },
-  {
-   "id": "3fe211915c",
-   "title": "দেশব্যাপী খাল খনন কার্যক্রম গতিশীল করার নির্দেশ প্রধানমন্ত্রীর",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9wVBVV95cUxOSHI2U1FMQWlzMm15UUJUaXdZU05LRk9UbXhzTkdtZEdYOUxPQTRiLXJSaEJqY0djOWs2WXRBZHNvVlVOVTFkQ3lUTmVnUFdmdm9oazlULVRsblo4c2FNWTMwZzE3bXQ3WW10Nm9XOE83RER4a2NOMDBCUTBUWWZoc3pWR2J4VUliM2dGZV9wYnZzUmVTTW1DbllLNUw1SFZXZGJ4OXJGN0QyLTNtY28wMnlzSm0tVF95dC1CQklpYnZVb3h1RlI2bi1WNVlvTndZRlFUTHF4Mm4xaHBfamEwbi1OLUdEZThuMkpueXZlbmRzQWw3eVZ0bnZ0UkpYWVl2MVVNMDdmNDFsUzM1WHN1dlFZRGhhYjlKeV9ZMFI1TXk2Y3ZjbzJyWGlWdjRzanVqNmJnbkhQLUU1UGZpNldhY1JybUhaLURPOENuOTgtVTJXV2haTHNtUWMyNjJCZ1RybTIxTXkwZmotRWpqSkF3dU1nb3lqWTI0SlFfX3FLWTU4Yl9WaW8tMkFxRUdmUGkzQ09aaDRmOVRzTTI3eEIwWWc0WkdxX1Vfc0gzT2Ntekc5ZVNmR3pnU05qakR6SVlrYzdKRnBiby1OVVZDR2sxWE5uZWV0eUducDVjcHY2Z0VnLXdRd3RDOWJGVTVKclY1OURXS2QtZThBa1k1cGJiVzJib0ZKS0RUMTN0dHdmUGVydGZTMG4wZDljNHJUa0lZdUJRWnFrR3RUTkZtbUlmYkpMSGdWZ0F1RXBWVnllLTdQby0wc2pMM1hpSE9ZSTRWb0g3RjlrdW14SEZabWtmZkZWWENiVktiZFNWUGRQcjEzNkNrU001Ymh5eU02SkJuUUpLbGVaZVhPNmFET1AzTnV5S3ZIOS1VZFdITDYtQ1BiUXg5V2JramRtWDJvaXZaR1lmTXRnM3U3ZENGRkhyS3E2amo3T1hkeTJUVjlxY0pscENMUzFUc0ppRWkwN1g5bHVJM0U4YmJ2M2tmR3RSYlI5UzdfcTQ?oc=5",
-   "source": "সমকাল",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T10:59:48+00:00",
-   "image": ""
   },
   {
    "id": "953b276d45",
@@ -2756,7 +2839,7 @@
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T10:38:43+00:00",
+   "published": "2026-12-29T10:37:00+00:00",
    "image": ""
   },
   {
@@ -2784,15 +2867,15 @@
    "image": ""
   },
   {
-   "id": "50aaed1491",
-   "title": "গাজীপুর মহানগর ছাত্রদলের আহ্বায়ক শামীম, সদস্য সচিব মাসুম",
+   "id": "fe78c45600",
+   "title": "বিএনপির পরিচয়ে অনুপ্রবেশকারীদের প্রতিরোধের আহ্বান",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WYjF6eHduMzhmOTVtdnF4clFZNFpJaHNKdWt5TXVpQjJhZ0FjODhNcFRUV1M1X3FnSFFiRWZReThGa0IxWlQ0clAtdHpVcEJCSGhVV3Bn?oc=5",
-   "source": "কালবেলা",
-   "area": "gazipur",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zYnRaeFNFbVZNRm9MdXRQNWNUNkpHbnJUOHUxVmh0YTVPUmxOOU80RHh1T0ZhWGxCQzJRdS05Z2sxczFCTFpMSkE1VTV6TXg4d2xF?oc=5",
+   "source": "যুগান্তর",
+   "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T10:19:33+00:00",
+   "published": "2026-12-29T10:26:50+00:00",
    "image": ""
   },
   {
@@ -2868,6 +2951,18 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a57/live/f3cb76b0-0363-11f2-aad7-afc42b7c34d6.jpg"
   },
   {
+   "id": "c244b9334e",
+   "title": "হাম উপসর্গে আরো ৩ মৃত্যু, শনাক্ত ৯৬৮",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dDJCcmEtNkJjMWplQzZhUnlfT2FzRGFWZTJNWllmdUtUSGowYVFvYWxBcGh4TnhRaFRVRVVSZjgxS1RaOF9HVXd4TXI0SDZZUlFVUGVn0gFSQVVfeXFMT0JKdWlrV0kxT3UwYTdzbm82M0lVSjRyOUNOMTJWT0ZlMFplRi02ZHhEOTQteThsOWRRTDlacVA1ZlM3Qmp0Z0NIZEZqdndYMF9Cdw?oc=5",
+   "source": "রাইজিংবিডি",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T09:46:00+00:00",
+   "image": ""
+  },
+  {
    "id": "a02842dac9",
    "title": "পাবনায় ভিটামিন-এ প্লাস ক্যাম্পেইন অনুষ্ঠিত",
    "summary": "",
@@ -2892,15 +2987,15 @@
    "image": ""
   },
   {
-   "id": "474d73f707",
-   "title": "ডিগ্রি, অনার্স ও মাস্টার্স পরীক্ষার কেন্দ্র পরিবর্তনের প্রতিবাদে গোপালগঞ্জে পরীক্ষার্থীদের বি’ক্ষো’ভ",
+   "id": "537984ff87",
+   "title": "গাজীপুর মহানগর ও পুবাইলে পৃথক সড়ক দুর্ঘটনায় নিহত ৪",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxTWV3Y2dLVzFBWUhwalpxQjFHbmdvQlZONmd2X0dEcGZsdmZKZXpfNzZzUVAwSV83TFhoU3BZa3U5aXFydXNFLXRaTm5wMzlyYXBaS290LUN3VEh0?oc=5",
-   "source": "রাইজিংবিডি",
-   "area": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtc29LdEtmU3FKQ1NzcHF0SXNQUUVFNkx5VUJrZ29kY3FUNTEzSGdjdjFYbWtYcGU5MHVkQXFNUzVlQ0d1a3Zfa0x3?oc=5",
+   "source": "dbcnews.tv",
+   "area": "gazipur",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T09:36:00+00:00",
+   "published": "2026-12-29T09:39:57+00:00",
    "image": ""
   },
   {
@@ -2928,16 +3023,16 @@
    "image": ""
   },
   {
-   "id": "0556696648",
-   "title": "গোপালগঞ্জ হয়ে ঢাকা যাচ্ছে না খুলনার কোনও বাস, চলছে ভিন্ন পথে",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxNcmIxX28zWHBoODJyaDRHYVU4Zkp1b2ZOenZtZnR0WXdJdzM4NGVnWmFFRV9ZWlZneDUxbkl5QURselNMRGxVb1MyNUNaVlZVY1dFSTlRNktSNjI0Z0hrTkxWbFFRUnc2X1JQYlNydno3REZHVXgxdldtb19fREI2NHZQbUtoU1EtSzQxTVpaOTc3UTNGQVZDdVdUeVFPWUMxSTFyei0yMW9Kd1RCYjA3dHpscnBkLUpyV19Ic1I2Vy1rdzVqdDJ2eG1tOF9mSW9BQzlUam5adlBZNVBBMS03MkJHamFqNXI2S0pTX2hhZnBKODJSMExpVVBwc1FoendXYzlOQ0kyYVk4NmF0aTBhc2FKX0poSmgzNFhSd0l3SWh6SlZTYmdlMGx6M05NTnhScnF6bUw0VFVRR014b1JpcjBKVTFUUHJJbHZDNjR0OTNHWk5oLVpFVW55Vm91ckc4VUxYWmRsWmVxb251Q0Zhemp6S01rWk1qbGVybjB3ZVRvMExNUkFRRXpBZkk3dXV3MWdGVllTRURVUmYtOFZfWWs4VVhQZ21XYTQ1NzdTYU1zcWM2Z1R3eTJVR20xVW9CRXZFQXdsMThVanRLeWxiQ3d6SFhRczlrUERnTG5yQUtDaDZVdXplZVFBc0xWZzd2Z3BDTTMyTkJEX1UwZ0lzSzlycUprUEFJaEhrTFJIUE9Pc0RSTnBrWm1IM1BUUzhNbnBHcElfWEZnT0NsY0RMM2QxSTRZYmJuYmZScXFCVGQ3a1R0ZjFwcWdFTFNWUGNVN015S3NPYkjSAd4EQVVfeXFMTW9aQVd1WG9hMWtGNXRYQmp4RU1KOTFuUW1VQ3FXaExUWXdjcThobzctX3YxV00yaVdSdXFtRkNrclpYaWVvdVdwTjFyUlFIWDZHdXExWkh1QVoxeWFBMWd0R1BQLV85NG1hN0hTeE1XYWpGR25hSXdQb0N6dXJuV1dQX2dMT29GNVdyWENRYm02Zlpod0VCVzNwWGtTbHJmV0xNRkpVNF9sM0REQWdYTzlQaHQ4VDRfcmJQUE9fS3V5MF8yR2RWdTlpRWRDY0lVTGt2Ml9hejJYZmFMR0JKaXVsSFBaSmZObk1FTGVkX2RPc0J4Z1JlWHgyWi1mNU4yd1RxT0lXZ0l5ZlFscnRvNVM5NlpXMTBDRUVES3hfLWRCMmpEcTZsbjl0QTlkRDBsS3FHUmRmY016My1pRzBTTFJQQjAwbWRrMElhNm9MZWxjNkRnQVNwVVdpTXNEZGFFclVkY1IzQ1JCeTluVkdSZk1vdEh0Rm5YNmxSZzZMdlBuM2g2akNXdC0yTkZ2UUdxZVdHdW5xSXFyRk9BbDZRdTJNazNuZ0RGSjJsVVpoOWR1X1JYRS1XR0N1eUdwbjJBRUN3QXRwZEtrTnFtY1J3MnJrQV9ZdVNSM1k4a2VERmlJU2I4TTV3cDR5Y3MyT3ZaN0tQVzcxZWZaMHJxVS04ODdBalo0OGlNcWdJTTNFY25yVFZlNTdXR2VMcmI2M1JzVGZCRXNpYm5DZko0SVo1cUVlTjUtdDRJZkp3Q0RhSjFGRHZsRURjSFJjX21NR0hyaFgxQVprQXNfdDNoYXVB?oc=5",
-   "source": "বাংলা ট্রিবিউন",
+   "id": "5998306f0a",
+   "title": "কানাডায় নাগরিকত্বের সুযোগ, আবেদন করছেন হাজারো আমেরিকান",
+   "summary": "কানাডার নাগরিকত্ব আইনের পরিবর্তনের ফলে অনেক বিদেশি, বিশেষ করে আমেরিকানরা, পূর্বপুরুষের সূত্রে নাগরিকত্বের জন্য আবেদন করছেন।",
+   "link": "https://nagorik.prothomalo.com/durporobash/2s73oak63j",
+   "source": "প্রথম আলো",
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T09:29:41+00:00",
-   "image": ""
+   "published": "2026-12-29T09:24:55+00:00",
+   "image": "https://media.prothomalo.com/prothomalo-bangla/2026-08-22/q4s6k0oa/US-Canada.avif?w=280"
   },
   {
    "id": "0edec91c35",
@@ -2952,15 +3047,15 @@
    "image": ""
   },
   {
-   "id": "83a60d306f",
-   "title": "৬টি ‘অ্যাটাক’ হেলিকপ্টার কিনতে তুরস্কের সঙ্গে বাংলাদেশের চুক্তি",
+   "id": "c7f527d0a6",
+   "title": "দোয়েলের ১৫তম মৃত্যুবার্ষিকী, আবেগঘন বার্তায় মাকে স্মরণ করলেন দীঘি",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92SkhYTnc3b1B0WlE4LUJnQW1CelZaM0VBNktaLW1lQTJyY1NjUERORW0tRHAzcUxOcHJvNDduR2lXMjV4UnFYWllENDNHaDBSWFRuSGt2d3M4aER3T2tpQlZZM2ZpcGNzaVN1emVTOHJhRTU0dlhDRWpvU0U?oc=5",
-   "source": "কালের কণ্ঠ",
+   "link": "https://news.google.com/rss/articles/CBMiiAZBVV95cUxNTUl4NzdsZmtiemNVcEgtdUhwVFNZN29GdzZPaWc2dkp0MGdNb0RNX1dFdnNvNFlTT1FXZS1Zcm90RldvaHQzM0tHSVFhUFZJelRaZ0JiOHpNWU9XNW9OTHFqVVZkVUgxRTBLSXkwMzJMTU4yN1BmS0NRd1ZDXzNmbHJCZmpNRE5NNFJEa0F6QjNONGh4TEZNT1NibWktS0dhcTZ6ZE1EcTBXb1l4SlJpZFNsVkxWMVo3OHR3U3Bvd0pfcThPWWI2NmpQcEhaTWtPLUhvTE1EdkpVYUVEQTYzUXcxUVlvU0c2aG1FRTdMRUJ2R3FxQUpia2VMOE5lM1Z2MTh2YnN3ZVQ5NXBUVkZ3WndZdHpTWDg1WFhleV9MemZ1QmJyUUEtUzZwM3J6eWtDZVZGWW1uMjhvTkJ5TFJGWmotOGxSWGlfYUpDTFBORlAzVnFQMjMzbWE0NzNDR1VFemxHQ1A1YU1PRGt0aG03ZFc0aWg5OHQzMy1TMHVwRC1UQmo4LTlndjA2Z0xTUkdHWmhpS2dKN1FaZWpWaGxZeVhFRnpXNk8tcE5IMFA4V2xEVnF4b0FkUE9kV3g1ZGhJU0c5d3daY1JlMXhoaGo0X3pGZzJBWjk4OFpsMDFBZW40ajBhUUFpQy1jV3ZfUzVDdFAwTWhoVjdaanhUNGdpWFN3QTV0SC05dE94V21XLW9XakIxQ25Rc0dIVC00ZW1XdmxMOWxKa1c2LVFzV2dtdXlkSXNoRWFOTW45eTJOdGtxNGhsb0p0MWZYVUJNbmlkNnVYNHlPcHlRS19zWllrV0d4S2NpS09yTzRVdTJZUTVsenJmSGVoeVV5Z0dOWnFuSHQ4Q21wOHU2d3QyclhlakRUX2g1ak9fcDFORFVGdjIxWG5VVVZKVFlRZTNObExkdDY0SW8xZ3lNVF9NNWtvNzVGQ2twMW1hZ2RITTZYRGxLLURrZTliSWQ5eWwtRV9PbjZaclpGVjQ3T1Z1X0FfU2JLWlJudW9nR3hpd3BwaHBRS2U3cVBIMQ?oc=5",
+   "source": "সমকাল",
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T09:19:41+00:00",
+   "published": "2026-12-29T09:20:00+00:00",
    "image": ""
   },
   {
@@ -3000,18 +3095,6 @@
    "image": ""
   },
   {
-   "id": "109c229ab2",
-   "title": "মাশরাফির বি'রুদ্ধে কোনো প্রমাণ নেই, হয়রানি করতেই গ্রে'প্তার: আইনজীবী| Mashrafe Bin Mortaza| Risingbd",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DcTk0dmVJZFdQYkE4Z2VsYUk3ejV4LVUyV3ZmckZsX2JaUWdhT0ZWZ0ZCeTkxd3VTeEpJWm1ZLTkzUURCSGRvbWJSdU9Pc1ZCSUl3TzlpdFU5SG1r?oc=5",
-   "source": "রাইজিংবিডি",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T09:09:51+00:00",
-   "image": ""
-  },
-  {
    "id": "a4882a6a05",
    "title": "গাজীপুরে মাহিয়া মাহির স্বামীর গাড়ির শোরুমে আগুন, ঝালকাঠিতে কার্যালয় ভাঙচুর",
    "summary": "",
@@ -3024,30 +3107,6 @@
    "image": ""
   },
   {
-   "id": "4b70bd212d",
-   "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
-   "summary": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T08:59:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e0/live/7afdc2d0-fa29-11f1-89f2-4ff09550d950.jpg"
-  },
-  {
-   "id": "30d4002cac",
-   "title": "ঈশ্বরদীতে ভিটামিন ‘এ’ ক্যাপসুল ক্যাম্পেইন উদ্বোধন - Khaborer Kagoj-খবরের কাগজ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5QXdkUENfUVc1MmFCNi1oSXVCbTI0VjZySldmVjMwNUFBeVdtV21lNHU0T1A1LW1scE1ydVEya1EzY0k3NmE4MEZUbWo1alZlcl9lQUxGSQ?oc=5",
-   "source": "Khaborer Kagoj-খবরের কাগজ",
-   "area": "pabna",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T08:58:33+00:00",
-   "image": ""
-  },
-  {
    "id": "37428c8488",
    "title": "ঈশ্বরদীতে ১০ লাখ টাকা চাঁদা না পেয়ে ২ শ্রমিককে অপহরণ",
    "summary": "",
@@ -3057,54 +3116,6 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T08:58:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "83d20ef35d",
-   "title": "পথ রোধ করে বিএনপি নেতার ওপর হামলা, হাতুড়ি দিয়ে পিটিয়ে জখম",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45ZlVCd2hfdEgxRVRXX0FEMktCRDFIM25nOTFHeGEzbkk3Q08tTUpWRVE4UG9qdGlDdkNQQlh4OExVaUJ3R0laNlNmLVNsWVptTHM1YkpHbTh1YXRvZGZMTTIzRlJqYms3UW1kOE12TzjSAXZBVV95cUxQeVc3eDkxY0x5cF9veHhfYVFrRWFZcXdmVm1EZXdBZWt3ZWlMcEJKZmRpYnlueGs2VGx4UFdVdmZ0ajR2bk5wcW80M2wtNV9tRC1zOU5sT2VzdUxFdWZGeTJ1b25FUzVXTEJ3Rl9waHFRckQ3THJB?oc=5",
-   "source": "Amar Desh",
-   "area": "pabna",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T08:48:35+00:00",
-   "image": ""
-  },
-  {
-   "id": "d951b54a03",
-   "title": "৫২তম বিশেষ বিসিএসের আবেদনের তারিখ প্রকাশ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBdUhQM2t1cUFNaTllcFdOV3IzeTI2TlhrMUNSWEIzTHFpODNORmt1Nml0RnNJdEFUM1VHUktCV3Fub2Z6eDI5Y1RFdGluSUl6eEZB?oc=5",
-   "source": "যুগান্তর",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T08:42:11+00:00",
-   "image": ""
-  },
-  {
-   "id": "150b811b31",
-   "title": "আয়কর রিটার্ন দাখিলের সময় বাড়ানোর তথ্যটি সঠিক নয়: এনবিআর",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NTlRPN0lvaTB3bGMzM0YyLXhuV0RiX1Zfc0haWjFCZGVJbVAwM1V6VE9nRGJPSmJUS0pHMWRqUlN4V21zeWtDRkh1eFE1UXRxT0pYdw?oc=5",
-   "source": "যুগান্তর",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T08:36:12+00:00",
-   "image": ""
-  },
-  {
-   "id": "4c314fd93f",
-   "title": "আর নয় তামাক, কৃষক ইউনূসের স্বপ্ন এখন সরিষা আবাদে",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQamdZdXVLa0gycnVtUFQwUmZYUVJnY2RBWG8zVDU0TnBQTEFVdlpVRnprbUZBd1pMUWJtdjE5T3pTTkkxcEVLZjdoNGVaY0dJSHZsaHhnQTBMdUszNXRPMER5YnloajMzSnJOQ3VSV2k1dlJpa01ZV3RuT0FxQklzLTZsNEI?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T08:32:42+00:00",
    "image": ""
   },
   {
@@ -3132,16 +3143,16 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/17d8/live/e530a1a0-0360-11f2-a3f2-9da47e927ae1.jpg"
   },
   {
-   "id": "dcefd2d94f",
-   "title": "The potential striker signings that could save a club's season",
-   "summary": "BBC Sport looks at some of the strikers who could be available this January.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
+   "id": "609e99a261",
+   "title": "ফ্যাসিবাদী চক্রের ষড়যন্ত্র ঐক্যবদ্ধভাবে রুখে দিয়েছে জনগণ: প্রধানমন্ত্রী",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xTG81ajZBdmYwWHhxNy1xTUlYem1kbXQtMTBwTFNacl8yVkdXckEtVDEwVFZEdzZ1RFZSMERQcjB0RndpRTN6OGRCZnpGeTJfVUdr?oc=5",
+   "source": "যুগান্তর",
    "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T08:21:46+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg"
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T08:15:19+00:00",
+   "image": ""
   },
   {
    "id": "7e2d6d3b67",
@@ -3202,18 +3213,6 @@
    "cat": "national",
    "published": "2026-12-29T07:47:00+00:00",
    "image": ""
-  },
-  {
-   "id": "c8a62a46b5",
-   "title": "The amateur goalkeepers with millions of online fans",
-   "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T07:32:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png"
   },
   {
    "id": "e445ac1af7",
@@ -3300,18 +3299,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg"
   },
   {
-   "id": "dc63a79e98",
-   "title": "গাজীপুরে ট্রাকের ধাক্কায় মোটরসাইকেল আরোহী ২ জন নিহত",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxQY3ZBWm80M2hxaXFXY1JFb2hKcmtNanVmU2RRNnhpOEVZZmpsSkRkcWZIQ0FwQ3h2OWNtYVpwd0JIaWV1TXE4dFBxblN0LTdIWEkyaGlaeU5XSlcxZ2kycGRlbHhlN2w3OWxnQ09tWUZiQzU3dU1FNGJTVlF4Ull0T29tSHVtRkpSX1h6SXNobmJ0YkpLYnNNMjVyb1RJR2pURWdrOFc0VTJYMmEzWTFDZFVMZXFwb3FqMDhaVlBOZ1ZYZzVPaWNfbWdkRUNTLVI1Q0RmOGF2MHZuRWY2VXBld1lMWWotNXNYM1hYUXdwdXd1Tks5bUtUWUE3NTJUNFNMX3cxU3BHOU00Y3Q4cjlTRWlFd3JJREJyRFdJSlNDaDktVEFqNUdtaC1pRXhWNmoyZUNmRHJxcnpia3EzbnF4QnctaGhIcjlmeFdrcFgyT0FfQkNoYXk5Q2E0b0RWQl82RlpHYXgzc2JYV2w5U2prbV9NVG9HQXFLaTBsX3NLRVVwMjRJTUxuVHI1VDNtTG5iWnNlLXlBaDNZbmhrbDhOX2tFYkJFWFBJRG5tQ0gyU3ljeW5pMWVERHJVQ05rWTlweDJSdk9vb2JrUjVGTG1uRktjcElWQktfZ2VhYVVSYW1tT0U3RkkwcG84NS1WdVNuRDBsSE9DLUFxNTBnaWZCbU1ibFBxQXlKTWNHUjQtWnJfS3QwMGhvSG01a241UVV5cG1Yc0pyUzVibzhoRXI5cTMzS1RHNTBPYmVGWEZETTNIejNVWGlJOXhR0gHPBEFVX3lxTE1WZEcyV1R5VUdYX1pibERpWFlRalV0MXNMZU5wTTdkYTFydEh6aTg3Q3l2QjFTREttMWhyR0lnWDdaR2NIQmdFbnlFX0tMTHBBMGZaMDNZVzNDYmpnRTNoQW81Zk96N3dUaDJpQlhfRTduNU9DcEhZX1ZlV0dqdS1jMnBfSlI1b01fR0Z4YVZqUUpsbDhqbllfVy1UQ2J5eEFkdEhSN3dEa0c3MEFTWXBaWFk5cU53Y19FUGVCM3pnLVpaOF94VDdoazFTelZ0aGo5bUROV2R3ZVNCWEZZeWlGSlVkaUZ4VUhTY0dZWXpqSmM5ZHo4Nl9NTURQUVc2VnlDS0JXcy1ZS3UybUwtRnlYTUZKNzJRejBUV3dNM0l3LUxlWllQS2JXX0Vacm1ma1ZIeGRHTkJrellrM3RiRTNYSEloTXdVVmpDdTBMMVFwd3MySlpOeTcyYVZ6NWxFQzJaZ0RVOFVzSHFuS2d3ODJVclBOdHhULXlHOEVfRG9aSWVlaUd3OHVZYVZsY2dYM0hucWV0cWxKbW0xQklMS2hqQ0hlNF9NYXFsclc5eDhpZTdZSWNuRGYtTmVyM0hIeU9QOVVsVmdfdzVKRjFYUWhfeVpwSF9DZWVfUXd6NndSWW1ua0NSSEhZSUk5bGtKUHJRRXZPb0VUdEw3NEE0eFpoNV9lanRzak5NdmtoSy1KOFV0T19WQXdOUUM3TEo3dk0tdnlEVnRGVjJaelM1SUNRZXYwOFZNdEtIWlJlQmJ2aThQMzkzTUU1akdxY0tFYw?oc=5",
-   "source": "itvbd",
-   "area": "gazipur",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T06:58:32+00:00",
-   "image": ""
-  },
-  {
    "id": "517b2cd0bd",
    "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
    "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
@@ -3345,18 +3332,6 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-29T06:44:17+00:00",
-   "image": ""
-  },
-  {
-   "id": "e8ee6055b2",
-   "title": "গাজীপুরে ট্রাকের পেছনে মোটরসাইকেলের ধাক্কা, ২ আরোহী নিহত",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0QkxnOWhDajdjREIzOEJ6eVJDeExZNWJJY0tjRUR1VGFNUzFkWlJselpjNjFvUkNuUURqN1VpWEk4T2doUTB2LVRsSEFDTk5CWVhqUm1Dem4tbEVXUVE?oc=5",
-   "source": "এখন টিভি",
-   "area": "gazipur",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T06:42:47+00:00",
    "image": ""
   },
   {
@@ -3394,18 +3369,6 @@
    "cat": "entertainment",
    "published": "2026-12-29T06:24:15+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad76/live/39d9d550-02da-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "id": "439e4cc3f6",
-   "title": "এনএসআইয়ের যথাসময়ে সতর্ক করার সক্ষমতা আরও বাড়ানো প্রয়োজন: প্রধানমন্ত্রী",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxORU1RTllRTDd2R2sySFpMQ2hrQVYtbF9pek9EZ3V0N1RNR2l5ZjFKX0c4MThyV2tkUC1RN3VoY1Zneng0Si1XUlJMdFRqT2ZTbTVVc2ItV1lOTGRhRmY1ejNwcEx3X0ZvZUt2R0RIZ3JxeEFQblJOU0hCRTlkTElXcnQ1U0p3NnRtSlN1V1dmV3VPQ2cxLXdJQkk3a2lpU25yY0NGZFJJMWd2cWpCcTJlcHFhTk4wTndwY2NqeU9BWWkzdWZGbDl5SEFFQkdYZ1AwQ1BfbC1QZ1ZXSlFWQnViSU5JODBuWTg1NVBOMWpTUG1odmFxOVV4cVgyd3VMcWo4WTVPZXJGZVVET2dmZ18zNEhCLWJpLVJLbEJ0bnRvbUJqV0UydXNNbU9RUG1sSW1EeExRa2g4eTVyNTZvQ0VyVlVDNERmVEVwa01HVVp4Wmh5YXJibVlTb3Fobm1ONVhWSExHaGdMSGVXX1NKbWotTFg2dDFOZEFrUlE1ZTNUYTlDMmFwS3pLMW40eFpZZWp1T21hbnpDM3NCcmlDUFFzTmo2N29mNEJldkRIMXJ6OWlOZ1JhU3JhZHBvYXdyWHUycVFJWExQLV9iR0t5dTdXUzZDZ3Nqdnk2bzlmX1FHR1c0S0FCVk53MW81UWk3bVB4RmFXZ1ZVMllJbUo5dmZ1STc3MmxzTTRrblROUVlUaTJONS1iTVJLZlh2NFg0amkzSkxUUGkzSGw3Szg1c1hTbmlTRDR3S2hJMXM0c1cyQ1NpNGxic3lLWHliMWo5UdIB0wRBVV95cUxOOFAtYlRVQ0JGN3ZxZmRSa3VXdEN0SlNEcG5BWV9GZG9ESXduTWxBTkJsZzhxYzZZbmROa3p3eXZRTF9scmdJTTlIQV90WFhtb05hcnJScU5Vb05xWXJSTFk2ZmRWQm1vbnkyZnUtbEZjUS05dHdwUVd5dnRIVFNqS2lPMGw4dWE2RUYxT092TFVkUHQ5VE1pLXRtT0ZSMlA1M00zQS1BWklMUzJCb0dNc1VOSWcwbXNQRmxIQWNuTkpYTEE2OHlqbDRWR2VGeW1SS2ZERkxNeEtoNEFfb0p0aXlaZmJoTFhsaGdHakZXdEZQd0o2NDlJV3puYTlKZXpPeEFuN0I0RzBCZFNqQmdMcnlQTU9rRXJHcjd6WnNwSV9DVVd4X1J6QUhBeldDYWIxNnY1MXN1VjJua1U2NG02dlRtZm1yUzdaREgxamNiWDBVblpSZ1pSdE1teEx6UzBVMXFYcm9qSmJpVDZQamY0N1hhY0JJU1JDUFNmZlh5OWFSVkVWa3pnUDBIU3NiTTVBZDJtWHZjUHU0dXNCYUpMVGpJeWx4RmlOVmNMeXpyTmRQajRFV3RrU1l4TENZZU00dDRjd29YcDFycy01S1dlNGlTX196dVVaYkhrVF9ZWVh4QVROUW5YVEUxQkl4U09Hd3g5NVVHcjkzdUNMY20xTTRhSmJUNE5ocllPUTVuQjFBaVpCblpPcE4xVk9HMS1oeFhyNGRWbmZnYUJpZWdKY3RrQTNSQVhZR0Y2NzFTVHFFUUJpRllxZHk1WWE0V2dfSVBR?oc=5",
-   "source": "বাংলা ট্রিবিউন",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T06:14:07+00:00",
-   "image": ""
   },
   {
    "id": "e1165cd681",
@@ -3480,6 +3443,18 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01b6/live/4a8a6860-0348-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
+   "id": "7f0c7a005c",
+   "title": "পাবনা এডওয়ার্ড কলেজের সহযোগী অধ্যাপককে মন্ত্রণালয়ের কারণ দর্শানোর নোটিশ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13OUhDY1RIdkFvWW9DQmFuZDNBdTQ3VmhLM0UzeGdXUXpMc000elRTekNSSzR6X2h1TC14WUhsUnRWTXlqVEliSjlR?oc=5",
+   "source": "dbcnews.tv",
+   "area": "pabna",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T05:57:05+00:00",
+   "image": ""
+  },
+  {
    "id": "96725fdd73",
    "title": "বেলা বাড়লেও নীলফামারীতে নেই সূর্যের দেখা",
    "summary": "",
@@ -3540,18 +3515,6 @@
    "image": ""
   },
   {
-   "id": "712da62dc8",
-   "title": "BB sells $144.50 million to commercial banks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjhwc3ZlYzB2aVNXcVJvbDlYZC1oMU9qZXUxb0dwUWg5QzFhUElEcXVISE1WY2RldTZCYW9sclhma1JsZ2FOU3hDdWpSeW5XOV9aZFBtZDlueHNydEFjWGNMOU5OOGx0bV9XZFZURjNCbVBRWkc3TGpTWTNvZGJKNF9TMG9Na00?oc=5",
-   "source": "The Asian Age",
-   "area": "",
-   "lang": "en",
-   "cat": "business",
-   "published": "2026-12-29T05:39:49+00:00",
-   "image": ""
-  },
-  {
    "id": "993933a8b7",
    "title": "No session charges for regular school students: HC",
    "summary": "",
@@ -3564,18 +3527,6 @@
    "image": ""
   },
   {
-   "id": "282afc8978",
-   "title": "Actress Mahiya Mahi sent to jail after remand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUDh6c253dURBUmRhaWpiWEV6V1JsaDJBcHFGMmpVS3VlblhFdVd5bDRPN0JXemhyRUU4UTdSbmpsZjd2R0t6WXozdUdMOG9qM3UwNi1ZUHJxX1pIYmR2X3pBUmg2TFNsWGkzUXBIc0tFa2h6clZhNkdhNTFwRXJCX1dQWDUwWmUxbTI4?oc=5",
-   "source": "The Asian Age",
-   "area": "",
-   "lang": "en",
-   "cat": "entertainment",
-   "published": "2026-12-29T05:34:39+00:00",
-   "image": ""
-  },
-  {
    "id": "f617e2badd",
    "title": "Call for interference-free FOPL at journalists' workshop",
    "summary": "",
@@ -3585,6 +3536,18 @@
    "lang": "en",
    "cat": "national",
    "published": "2026-12-29T05:34:38+00:00",
+   "image": ""
+  },
+  {
+   "id": "1de28ac3b4",
+   "title": "পত্রিকা 2026-12-29",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44S05NQk1zamhFSGJIU1RBc1ladm9lQVJJTmVjckREVzIta0o5RjFQSkVVZ0hjU1FoU2k3R3AyeGZxWjlMay00NFhCWmczWE9RSHYyZmVvQV9DYlFO?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-29T05:31:43+00:00",
    "image": ""
   },
   {
@@ -3612,18 +3575,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83d0/live/d5cf1ad0-0355-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "id": "da7b68cf0d",
-   "title": "The Welshman trying to improve world's second-worst team",
-   "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "area": "",
-   "lang": "en",
-   "cat": "sports",
-   "published": "2026-12-29T04:45:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg"
-  },
-  {
    "id": "b329e7b625",
    "title": "ঈশ্বরদীর জলাশয় থেকে বিলুপ্তির পথে কচুরিপানার ফুল",
    "summary": "",
@@ -3648,15 +3599,15 @@
    "image": ""
   },
   {
-   "id": "c1c07b23e9",
-   "title": "সাংবাদিকতার বাতিঘর ছিলেন রবি, রেখে গেলেন অনুকরণীয় দৃষ্টান্ত",
+   "id": "f9bee8d978",
+   "title": "বিএনপির স্থায়ী কমিটির সদস্য সেলিমা রহমান মারা গেছেন",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuckxzOGNDRkpjMTZtcE55TE1va3UtbFVGa3RVQXRtamt6ejNVRm5SVDhITnBkSF84dHY3YVlUTDRRajA3WEZXcmJIaDc5VFFITEVv?oc=5",
-   "source": "Daily Bangla Post",
-   "area": "pabna",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sVGxaZmx1QWJnbGtNcG5BUXNjckhoSVY3VWVoWEhnMVlJcUtNcy1JTGpFemxleWtfbUJOTGQwV01sbHFVRVVLLUszQjhmSjNzTjhFbWZn?oc=5",
+   "source": "সমকাল",
+   "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T04:29:00+00:00",
+   "published": "2026-12-29T04:11:00+00:00",
    "image": ""
   },
   {
@@ -3684,15 +3635,15 @@
    "image": ""
   },
   {
-   "id": "43ce81f79e",
-   "title": "পড়ে যাওয়া দামে স্বর্ণ বিক্রি আজ",
+   "id": "0a6ec2d4fb",
+   "title": "তুরস্কের কাছ থেকে অ্যাটাক হেলিকপ্টার কিনতে চুক্তি আজ",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQNExiMlhJQWJOMU1ObWFFTEFwdGtFbmFpeUFKRnJkMTVaLTlFQTMwblB0U2hVeEZKOHZkMWNOS0ZaZlo2U3BpUE5RNk9QQVV2Vjk5eFkxdUx3RHA3Y05ULWZJWEhoRDRuYmNJSnZneEdSMnRPcXAwYjE2a1g1NFJ1WWlJeTRNZzZCbmYzUnV5ek5BbThLOC1YdU5CM2ZUOHEyaU1hNS12TWY0Y05qWWVqTTYxOUl2d3NwRklkeVJoTkptd3ByRE5oVnhkUmk3WVo2akxidVdicVRqWkF5anZYRENQYkpqVUs3aU83YXRUOVZKSmMxVTIxOTlacFRiaEtuWjIyanQxU29ialpfaG5ZZ0RtUjE4c3hYY3M3V2YyU2U5Mkc1UEEyRWlCRTJBUFVCU3VuYVF1bFhCNXlBUFBKRlV6RzRpdXZFeERhN0MteC1xbGdTakxlSDNzQUc3akZyOFBHeDVydEVUYVNxcUdnMTg4cmVBU1ZFbHMtdmloOXNTblhHN0Q0N1g0bXhicHc5UXExM2gyRjjSAZ4DQVVfeXFMTlN0TE9HNlYxaWFGeWZIcmZVLXEyQTlUeFZoX0stRmFwYTFUazZfei1tRUxOWE5KTkJ3cnluM0UwVU1DZlZ3Y0J0ZWJQOVNGVi1DUTdVbEV5dGZSNkVmb3R0WlA0dlFIUGVOT1BtREJ6WW1ubmRwbi1oOW13djg1cXBuNlhoX3dLVWFfdFA0NG5URV9IRmxwbS1vaGlyTnluZlA4VnFrLVVhMWxyTWtIVm5qMmNpWmI5cHRFdGYwalNXSzVZT2hoVmpqOHpRUjRmcGZ0QmVmRU9aaVBOalZPeTR6alJWdWFOV2V5aElCd3p1UnJfVTJkWDh2azVvMVMwRkh3VlRObE5ndzVLMVNnVzdVMGJnVzhvSkRHbnFhMzIxR3VXUTlzR0JpQkxMck1TVEFjVXF5cUhkUldGa05xSzNBMkdrNHRqN2o5dmRVbEE1dXlQTnZTU3hCa2RZdzBIWExUWnFpUnU5UVZMcGtBZ2NhMnhrWXgwMUI0S3Z2MlNPU2NyOWlacE1nZlIwdEZsQ1ktRFBabFI4VTJlU2NR?oc=5",
-   "source": "বাংলা ট্রিবিউন",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EdW1faXhWNl9MS3NzY2UtbUZ1ekVlQkN2THpkLVBHOUR3a1JrYzFKaWlSaUlJams3R090dFVBamxacXdHRkJtWHh0b00yaV9oLWVjTE1SS2nSAVJBVV95cUxPb08wVEdlVmtiQjg1bWFjSzFhb3Z4dEFWcXNZSjBRUVNZMWxxQzg4WnVPT3RKUkZwdnpaU3RaeHA0cVB4TmJrWHZkQTJQN3pOYVFR?oc=5",
+   "source": "রাইজিংবিডি",
    "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T03:39:18+00:00",
+   "published": "2026-12-29T03:44:00+00:00",
    "image": ""
   },
   {
@@ -3768,15 +3719,15 @@
    "image": ""
   },
   {
-   "id": "803fdac658",
-   "title": "বোতলজাত গ্যাসের বিক্রি কমেছে গ্রামে গোবরের জ্বালানিতে ভরসা",
+   "id": "669193ab27",
+   "title": "বিএনপির স্থায়ী কমিটির সদস্য সেলিমা রহমান আর নেই",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywVBVV95cUxNdG81WHZISTkwWmI5a01LSF9mYWZkNGdWTzlCZU5tb0Z3Y1Z3Ym9TbTRFTHE4dnNucGg0eUFPOTRBTDZfT1kxOW0yUExuZnd2Rl9ES1ltNDlCdkRNNnRIWkxYd096VXJoc3hieERwanlSTmxuUG85VnBCOW5SZE9nT0U2Rzc2VEVvSG5odDlRcjVWejRYTmNsUm9KTllMUmtFM1h6NVJ3VWtTY1pvMGNfMUx1UXpUV0JVQTZ3WXNCbkliandTeFZfcjN3a05zNEpxZkJvM2pnQ2pEa2pKRlBKc3F3dVF5U09KYnhYc2x5NmZKT0hBRzVyUDNuUzE0S2xrdHNmNGx3M1Z3OW1jSzlkSklSVTdSSV9sYjBNX21CZmUwLXJrZk5lWmJuSFEyVFNlOXpuZElPZnpMb2R5STZHWmFXSzloRGpSOWtrNURRV0xqN1RSQTd0NGxxV2RoVEFFOW1GYUZDYWNXZzFWSnd4UUhJR1dHVmUyQVZVZDBlZzVMZExMcFVMUHpzMHBfclJkdDJiMHBEc2lSU2VJd25fSWlkYjJ0Sm5RZ1JKenRqWlk3VlBsMl9ydVI2M25aVE41YmxwbHlhbmdrNmxpcFp2ZW9RcTJmRWxiMW10bWNfSE13bXlvc09iNkhuSzFiZUh2eVhGZkU4U1VQWUFvMURBaUcxYUJFVFgxN0FlYm51V0czeHNhMi10OWUwNUc3NEZCb1JVVGQtc1lLYlNZU0ZQR3JvWU9uM0VOcGZtRmtMUjF0NlIxYjM3SXQ0UjdSaWNNc2s2eTdKNEVSMV9QNVVkMWVDTGFnNTByNWpoZkdPVnJCU0U5NTlMVWZQYTM0RXhSX1FLVHBqZkt4SXpmSUVaQTdsX0FiZS03Wk9OZWhBa2xjc25SUzJ5MXl2TG5HanE3NFZ0VXR5SXM4Ry1ka09DckZuUU13clllckpj?oc=5",
-   "source": "SAMAKAL",
-   "area": "pabna",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9weDJjTzYtek0zV0lYY1ZlSWtDY3pYdGo5ZFFWR3pIaGduMmJDQ2ZzZWQyWGxzWXN1bTFLWkNJOG05LXpoY1Q1RWJFZWFPX1c5anJB?oc=5",
+   "source": "যুগান্তর",
+   "area": "",
    "lang": "bn",
    "cat": "national",
-   "published": "2026-12-29T03:14:35+00:00",
+   "published": "2026-12-29T03:13:29+00:00",
    "image": ""
   },
   {
@@ -3828,18 +3779,6 @@
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0eb9/live/59683580-032d-11f2-a0aa-7bc80d9ff768.jpg"
   },
   {
-   "id": "d5ed23cda7",
-   "title": "বিদেশি এজেন্টরা ষড়যন্ত্র আর সন্ত্রাস করছে : রিজভী",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zb2RZN3NFZC1ydGl6dElXNDdvSmhNVllGNTRVMmxQRjlNY3cxRFhYcXpJLVdSbUFDLUM1ZG1zbkhLelh5NjAxei1QeXJSd01VemNFdFVBcG5RTlBmc1FqdmJ6UmZVUTJKcEZCV0NWcw?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T02:34:18+00:00",
-   "image": ""
-  },
-  {
    "id": "791c52fc8a",
    "title": "মঙ্গলবার, ২৯ ডিসেম্বর ২০২৬ | যুগান্তর ইপেপার",
    "summary": "",
@@ -3849,30 +3788,6 @@
    "lang": "bn",
    "cat": "entertainment",
    "published": "2026-12-29T02:20:20+00:00",
-   "image": ""
-  },
-  {
-   "id": "259651dfd2",
-   "title": "শেখ হাসিনা আসবে না : মোশাররফ ঠাকুর",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTUF3b3Vkei1RZFNzRURiRnFWSDBEUTN0ZkRrY3lMSDloTXJIVzZoQ0JuU3JJS05Pa2pmdXcwSWIyVXRhY3BoV2lydmFkdjJfeE9aWmNNbnBZX2dFbVNpZkpFd0M2YWpRMkFKYkdNRlU?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T02:00:11+00:00",
-   "image": ""
-  },
-  {
-   "id": "0d03d23a54",
-   "title": "পাবনায় সাংবাদিকতার বাতিঘর ছিলেন রবি; রেখে গেলেন অনুকরণীয় দৃষ্টান্ত",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kN2pNeVE5X1Y4LWRudU9tZTI1enN0VFZiSGRjVjgyYjZhSGt5WUxENldKN0U3TjJ1QnRYdHFvMlpYTXR3bTNzQ1Ztczc2VEUyZ3kzMjhhT2hfTm_SAVJBVV95cUxOQkM0MXZHVG92eXZLd2VmamJ5WTFiWS0za1FsajVFaUIwZWt1MlAzRlFTVEhRSHpJRGFDUmNTcnJMSkJTRGlDb25TSm5XZXRZczhB?oc=5",
-   "source": "Risingbd.com",
-   "area": "pabna",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T01:58:00+00:00",
    "image": ""
   },
   {
@@ -3912,30 +3827,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg"
   },
   {
-   "id": "0748cfc559",
-   "title": "চট্টগ্রাম বন্দরে কমেছে কনটেইনার হ্যান্ডলিং ও রপ্তানির পরিমাণ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUGg4amt2ODVVYV9iaVYyZkFFUGVDN0g3ZzFHVVd3Rm85MjhHbUd0TlkzUzItUnB3Ym0xNnNoaXNzeE1fTDdwVVY5SkZ5bmdwYkFrbGhaVWtTSnZiczEyYXhvb0JidWltVkhnUlF6OA?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-29T00:48:27+00:00",
-   "image": ""
-  },
-  {
-   "id": "5614b7abf0",
-   "title": "ফ্যাসিজম যেন আমাদের অর্জন ও প্রতিষ্ঠান ধ্বংস করতে না পারে : রাষ্ট্রপতি",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TjFfSlNRQk12MU9kRXIxWk9BOFJ2Qmozd2ZPTDBtTXNkMG8yMFcxVzJWU0dGcENwemQ2NnBfMUFxWHV0Qk9zQTVGVWxvZmZ0Tk9QaTUtMjhKXzFHV0Q5aV9scFRxdUgwS2RZSHFkRQ?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-29T00:11:15+00:00",
-   "image": ""
-  },
-  {
    "id": "d4d7883a75",
    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
    "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
@@ -3948,27 +3839,15 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg"
   },
   {
-   "id": "dfd8b78084",
-   "title": "গাজীপুরে সংঘর্ষের পর হামলায় বিএনপি কর্মী নিহত, গুলিবিদ্ধ পুলিশ সদস্য",
+   "id": "9f5632054d",
+   "title": "ফের রক্তাক্ত ভারতের মণিপুর, গুলিতে নিহত ৭",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogZBVV95cUxNVTFNeXp3T2tOZ3JZcWRKakZIQ2ZENU1Ed3NSZVBTN090TEN5dUtONkFrZmFfWm0zVWlDMDBtRTE0UDdnSmJocHZIZ2ZkZ2ZLU2xmTllpYm1pZFdwT21VTU9qUWZNRW1DazI5eUYybzZvQ2tteUxQZUh6VHB0aVpub3I4R2hGV0paOUR6b1ppanZ3c2h4UkI4c2QwWFItNGRiejJGSHJwNjJQM08tN05DdGJFWXVIUWFIWkljOE5PcTh3V0lkeUN5d1BwamEtX2dzMGNIU0prWXBUWUR5OWZ2eHhlQzV5VE53UGctdVRYMUdGRUJJSjBlbjUwbzVWa2FIdDNuYUlfOTZMUkhNdktLRFRZQVVLLWlENGlCbWo5SkZFVjMzcHNPVlZrT2JWeVRodUlfdExEcjJBa2xlaWZlQ2hTazF5U1Fhd3ppUG9pOG9Ma1IzM01XYXItRTVuMEhST255ZXhveXpfVHFuTDY0SWFkRWstdFVYU0cwSDVBTDRDbmhLMkN5eDB0OTZ0bGZRemJNR1Q0Zm9wTnFFMlR3bXBDMXVsbmVyTXk0S2I4MDBHUGljcndNaVRjOFVWQkM1SnpBZ1pOUC1aVU1lOWZkZC16TkVsWTFCcTVVMEZOalBOeUNXcDVFdGhZTld4V2lMUmN5WEhVNHFmc0R2czlzT29VTHdPMUsxM0w0VDkyUHRZTGZxQ2MzTk1LYlJhVVdLQlJhcFNWbzFvNWZuaXhjRDNqSDVXVVdxZ2RLNEtLRTZENk9Qbl8xWWg4OHRtM01HdFRYX2x2cW9zQXFLRFhMMkJObmZlWVg3OWhuVGdIWUU2UEVGNDY2U2l5SzNIMFA2NFpaWFdHc3ZPc2hyVWF6VTJ6b1VteWlYeHpBMEpPVTVra1VBaHN3MDRCX0w1OENSRHRpTHNZTE5IeVNDMFpYR3prcEtsTmpZMVBpSWFmbHQ1c1JpblpFeHdEM0RtallLS05oNE50dVpFUXZ4ZmxsUG9oWlBrZVMyU0FlaEM1cGJhU2NFbXlsNm1Jcm1uVGQ4azZoZ1VlX0NqNWd1R2ZWVXN3?oc=5",
-   "source": "SAMAKAL",
-   "area": "gazipur",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T21:13:37+00:00",
-   "image": ""
-  },
-  {
-   "id": "ba3f516d70",
-   "title": "মধ্যরাতে আনোয়ারুজ্জামানের বাসায় আ/গু/ন, নাজমুলের বাসায় ভা/ঙ/চু/র: দলীয় কার্যালয়ে হা/ম/লা",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQRi1zb0VuSE1MMDhLc1FWaE5UMUNRLVIxY1ZEb0xLQWYtOVBkMXFsWkZZMDBGcVNDV3E0cGVXWm93WUpTUzRnQ18yMWRuaF9lTWRjVmU3ZzZleFlDYUZucVVvNXJzM1J0QWJRYXF5dkZLNlRiejd4bkwxemxteE5CUG9FQU1DUWgyeEdLMGtaOWhxcUFlWXJOb2hfSTk5R3NVWjVfWUp5TWZucm9IQ0xXdTd2S0FyMVZzbUtWTnFnd0FKcXZjNVZnaXNYRlRZS2xSQzVsWHVKeXRYNEc2TkZXTlRpNmVtMHJvSm5MT2hyN05nRW1nLUh0SUk3MUhKSnRHTVV2TVRNbFRwdDU4MmFraEFKWmNRWXZGb0QxQmxNbER3cUU3UnpUbjF4UXJ2dGZ2VURyOTZhVUk4Z0ozTHJkaEZ0U3BFM3FpWDBlV0F6eWhQVVU1ZGc2bk5wUUprMk9wWGd1UkZHV2pFd2FRYVJ2VV9nOTFmM2o4NUFjNnRJVVVrRTlhTFg0VlRROVZyZE12eXRBbjhLNWN5WnVWbEpEVmlNLUdrbGh4ZEFUd3gwQ1BFQzJmZVdMbl9CbnhxRzhJQVB5d29GV1hQdmNoRVBJVlI3aFp0aHRNXzV1aFhiY2NMM1YxX254TVJUQXhaVzNsM0RXVnRtYlhUT1lGV3JNSzhSTl83WURRS0U2SHVRdzNnSDgtd3k1VDhyazVoSGxoZExvVWRwbWhCQjFZQV91M2Y2RmEyNml2QUxfYkF6dGFCZjFCLV9IeDBwV3I3ZVp5Z1ln0gHYBEFVX3lxTE5GQWhLbDljTGxJX1VUYzJUci1OOHlybVNCX3VDV0V1T2poQzE0WDE1dFJXenVSRHJVRVR6TGVQQkFWU0xkelBTc24tcHpOVTRuLU1rNnB1VXdmNnYzaXZLX3RjbW4xOUx2ODlRUXNkZlRPWExOOTBwVDhVMkpyMDNvdzVyb2dQMEF1TzZ3V1E1SnRUZV9TYU5PXzJ6WEJESHZmOXJubzJzODI4eWRFcXpYMG5hZ3JQZGh4bUNpSlowZlNqRU9UTDJXQVJEdEZXcDdubFhYR09od3ZfSGlqWGxGbU5zczFOV3AwX1BHX3Y1Vzc1RmRpVkR5U1k2blFJX0drNjF5YjcyTXNpVVBGeXVELWE3T3dPbjJTMWtVNmZQbjVRTlNzLTVEbmhhVnhWQTZKRUhlNDVGV2l2Wm9sSzJMSlJpOEh5YTdHb0xsR0J4ZlNyeDFCajhKZU11clRwODhZNmlkWjBPeEExOUZiLWpQTVV5WG5Eb2Y0ZDhVMkJpWVBFdjV6d3BBZU02MkdsVlZFc1BfS3lCbjBNT25IbThkd19DSmx6TWFnSDRhbGJEU1V3VVlFN0tuTmI0a3JhUVZtRndSS3V6LXVReWpLNVJmNkNmaDg1M0JnNjBKbFl5WWlrczVSN2pjXzB5SUkyaEVvY0Nqamc1NU54MkVSYkgyTF93cGx4YVIySVhpQW1DZUZwMmdrR1RsZF83eGpSYmN4YVZoTkNBY2F4aFYtRlJYaFBTZXlMYTU5bWd1bS1rdC1oYVhadWFvVXVGSkRZbFZUd2lyNGpzUw?oc=5",
-   "source": "বাংলা ট্রিবিউন",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkZXRPbDJJa25aUVVlLXBsSDZnVWVvcXpfMXdiTENsV0lXTVlEVm9xX3FxUDN6MVRrYnFxZDQ2R2diTTRWb1g1UVVCVThuejg?oc=5",
+   "source": "যুগান্তর",
    "area": "",
    "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T20:16:57+00:00",
+   "cat": "world",
+   "published": "2026-12-28T23:26:26+00:00",
    "image": ""
   },
   {
@@ -4020,18 +3899,6 @@
    "image": ""
   },
   {
-   "id": "69ed76a544",
-   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-   "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
-   "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "area": "",
-   "lang": "en",
-   "cat": "world",
-   "published": "2026-12-28T19:00:14+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg"
-  },
-  {
    "id": "103bd1dc2c",
    "title": "উজ্জীবিত করতে ‘গোপালগঞ্জেও গিয়েছিলেন’ মাশরাফি, অর্থ জোগানের অভিযোগ",
    "summary": "",
@@ -4065,6 +3932,18 @@
    "lang": "en",
    "cat": "national",
    "published": "2026-12-28T18:01:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "d4056a47c0",
+   "title": "সাইফুর রহমান মজুমদার, ব্যবস্থাপনা পরিচালক পুনর্নিয়োগ, সিএসই",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcnVZaTNfcWFpSHpzUTB3U0lOS1ROZlB1MGlpdWxkYlhtMy1Xb0lzTEV0VHY4eVJ5N2YtWllFRUlZYWliNG52MzlwRExFTlNSNHdQUy0tOHdBQWtrcHBsNzhXOGtsazdSYkZkN3BQX3hmeFlzVEw1V2VDSklxY0hkcEFnX1U?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T18:00:00+00:00",
    "image": ""
   },
   {
@@ -4104,6 +3983,18 @@
    "image": ""
   },
   {
+   "id": "aa02fb753d",
+   "title": "ভারতে সড়ক দুর্ঘটনায় ছয় ক্রিকেটার নিহত",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CNlFUcEF5TGRhRTBzWnJKbDV2a1Vxb1IwT290UXg3M3BQTm9XRmpvd1JmbVczb2txaU5sRzMteHh0Yk1FUFA5QUNIdmd0RzV2dktjZ1FwRTBONi1xWUJYRWdyeEtWbmdXYnFFcDc2MHl0ZlFjTC1rZHNLc3E?oc=5",
+   "source": "কালের কণ্ঠ",
+   "area": "",
+   "lang": "bn",
+   "cat": "sports",
+   "published": "2026-12-28T18:00:00+00:00",
+   "image": ""
+  },
+  {
    "id": "7dfd27e083",
    "title": "১৮ নাট্যকর্মী পাবেন সম্মাননা",
    "summary": "",
@@ -4124,78 +4015,6 @@
    "area": "",
    "lang": "bn",
    "cat": "business",
-   "published": "2026-12-28T18:00:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "a46547d2be",
-   "title": "দরপতন কাটিয়ে ঊর্ধ্বমুখী শেয়ারবাজার",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1Q0QlBrUml5T2JZZEdKRnpkOWx2d0o1aElubEYycFRJc3FzQkZoc09WXzJpVUtaTGp5Q3o2eW1mNEZvWEJ4VGtYS2J1ajlxTXVlQS1ORkJnRnNfZkItN2ZkNkVNYndoUGxNdXF3akxleWJqdGtmQ1gtcFowQmdDY3JzVjE?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-28T18:00:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "0a0b8af377",
-   "title": "ইষ্টার্ণ ব্যাংক পূর্ণাঙ্গ শাখা খুলবে চীনে",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUNqOVI3R2UwLV8yWTRfSWVYZWRzaVY5bnR0RVpjeFU0cE5WbVY1MnhJamtKc2JsanpjMEhHV3JiRVp4cmZRN0g0QTlzWWpCdjlRaVYtOThFWmxLS1JXMndBb01vV3YySUwtMDBnSkQ5bjFLdjJNeFlHbWxnNS1NdFAySlE?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "business",
-   "published": "2026-12-28T18:00:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "cb22676869",
-   "title": "ডলফিনস : মাই ক্লোজ এনকাউন্টারস",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94SXBjS19FczVUeTE5dmJxZVFoMmhYT3QwU0otRzR2Zzc4bnM5NTZTQ1ZLMVgxSVMwdGlwNG55SGgzbDJ0N3M4M0cwSkhDcEVFaWI5a2JvSEp2dTQzaEZHTTl4R1p1ekVQbFFvSFR1LUU4LV85TE05MXUxVQ?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T18:00:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "35b1ef2ac5",
-   "title": "শেষ মুহূর্তে স্থগিত জেমসের কনসার্ট",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XYmpqUnh4TDlEZGdaTUdCUXl1d0pMeXhJRk81TFluYWVlaFFJblI3QUo2Mi1obWVGcFdkc3J0VEZlZFZXaWloZ243c0o4RVFMU0gzMWZKYzRXZVJhWVdBeEJDUlV5UlhTZkE0b3k5WjB5djc3d3VsMFFaWQ?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T18:00:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "514c2ea540",
-   "title": "জাপানে দুজনের মৃত্যুদণ্ড কার্যকর",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ob0tOSHVwR3FJTXJvaE8wcEVmVXZfQW5QMXlmbWxDaUc5S3RlZy1QWFhfaDV5c1g5U0ZQVEx4cnVwODA1WVBCQzZ2bFlFcV9NMW9EcE5wTXRRSkJrWFVWdE5GSzFjZWdTNFFEUFllaTRJSWNLSXl4OVVlOFE?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T18:00:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "166df5df71",
-   "title": "স্নাতকোত্তর ডিগ্রি নিলেন এমা ওয়াটসন",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GRzZSaGEtNmlaRzhuUzl0ZC0zSzJRUUUtZEFTTm5GYXF5RVhSYXB1REVDbFhBVF9ZS2o4NTk4YVV1dWhkclR2bDJlRTVOUVpYRlg4OEhOQzZlUlI0Y0VXUG5ic3FXWlFpWERoZVRlRFl4YnJqQ3RISldtbw?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
    "published": "2026-12-28T18:00:00+00:00",
    "image": ""
   },
@@ -4236,6 +4055,18 @@
    "image": ""
   },
   {
+   "id": "712da62dc8",
+   "title": "BB sells $144.50 million to commercial banks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSjhwc3ZlYzB2aVNXcVJvbDlYZC1oMU9qZXUxb0dwUWg5QzFhUElEcXVISE1WY2RldTZCYW9sclhma1JsZ2FOU3hDdWpSeW5XOV9aZFBtZDlueHNydEFjWGNMOU5OOGx0bV9XZFZURjNCbVBRWkc3TGpTWTNvZGJKNF9TMG9Na00?oc=5",
+   "source": "The Asian Age",
+   "area": "",
+   "lang": "en",
+   "cat": "business",
+   "published": "2026-12-28T17:36:00+00:00",
+   "image": ""
+  },
+  {
    "id": "8166db33b0",
    "title": "Sheikh Hasina’s homecoming bid ends at zero line",
    "summary": "",
@@ -4257,18 +4088,6 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-28T17:27:18+00:00",
-   "image": ""
-  },
-  {
-   "id": "9eed02bde0",
-   "title": "bpsc.teletalk.com.bd - Bangla Tribune",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPem9qYlExVDNuTXBCUWFPSlBXeU1NMlBqZUJYN0hiMXNHdW0xaDFDNTBXLTJEYTNjRXZYbXFsQndmZHJGWDBVVnRyaEc1ZHhjSnRJYklULWphVHpiWUFDeEFTNlh5Y2R3TWpjMnRFdVhXVjZPaHlGWHNiS1ptSy1QbmxtbV8zVFpMcTZRQnRmaXh5aktxbWZ4TVhn?oc=5",
-   "source": "বাংলা ট্রিবিউন",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T16:40:49+00:00",
    "image": ""
   },
   {
@@ -4329,18 +4148,6 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-28T15:28:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "caf1bc59ab",
-   "title": "২০৫০ সালের মধ্যে কমতে পারে আবাদি জমির ৩০ শতাংশ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SQXhIVE9zdlFCaXRVOHFQZUxOWW5veHZfanJaVVlCR08wVjZSZlg0SmZEZlprTlNtbEdfYnhvVThwcllWQ0YxbDBLTEc1Zm5YN3k4?oc=5",
-   "source": "যুগান্তর",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T15:21:59+00:00",
    "image": ""
   },
   {
@@ -4428,18 +4235,6 @@
    "image": ""
   },
   {
-   "id": "00b755050d",
-   "title": "পেট্রাপোল থেকে ফিরে গেলেন শেখ হাসিনা, পরে নতুন তারিখ জানাবেন",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgVBVV95cUxQZ2Z0OHRiX2NySnp4ZXRxMllmZ0NpZmozdlk4d3ROWEtFN1J6M0tNVlc5d1RSaEpQY1VQWkhqM25sY1VPOGRXbnRNTWlZLVY5RzM1T3hmVlBYYTdKUVpzb1QzOHJiSnR3SWFVYmZDbUE4d3pKRzZjZ0ROdldZNUVxTEFOa2FMRU0wYnhTbm03Y2hITzJoS3NUaFRCZ0xnT05NcjNET09Zb0preGRaQVBUZEVJZy1scHR6N0NYakt4VGZSblZsZ3NWUldNaWNvbXJpbTh1c29QWktLREQ4RzhJM1JjLWF1WGxNNkh4Yjl6d1BLNUJTYnNGWWZCSGxBQ1R0LUw0aVpQV1VYb0pCaThUTXkxMUNLZTlvM1ppZ2thR0lPUXR4ZHdZSFZzd09Zem4wbmp6U0Z5SGNnYnExUHhYbi1MX2FBLWlJekJ3S19UOXhvOTQwcXJ6ejQ2bUNqam9INW1Ibm9xVlhWbUtKVzFrOHdCQnBzR2dLNGJ2YjVTLXU3QVZHVVFtcG9HS0JCWkZySmZuNkF6dHY0SW5uWkhpUHBfQTRYcUlQQUl6V3phREhKcjdsZVNtSVFDcExtellJWU1wdlp4ellNSF93dzQwaXNxRDdtNWZMQTVSbVpVakJKRlR5RFhPOW9kMC1IcGc2YWtqX2tEVHQtVEhFN3g3bEp3aWJJRW0yblhDZDI5WmRUZ2p0SDc4Q2RnV1Qxa2l2RU1TRmRabFMtN1ZQNWd6bzJDeDJnSzhISnVUd0FpV2x2aFdTbEVVOFNXYkJMcVRaVmVMUmZjZjhyaHlkc1ZPVjl1dEJZaDE1VTJwbU01d3RGMGRKUmdmNExuVTBISExWVjNOUW1YcTZ1NS1TUWlLS3RJdHJDajcxT1RfeDA5Zk9lek5qZDJMRms2R0ZRV1V5U3p1Y0NWUnhhYy1QSlE?oc=5",
-   "source": "সমকাল",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T14:51:10+00:00",
-   "image": ""
-  },
-  {
    "id": "fb54ba38b6",
    "title": "বেনাপোল-পেট্রাপোল সীমান্তে দিনভর যা হলো",
    "summary": "",
@@ -4500,18 +4295,6 @@
    "image": ""
   },
   {
-   "id": "8ef9574685",
-   "title": "কুষ্টিয়া কারাগারে বিদ্রোহ করে পালানোর চেষ্টা, ২ বন্দির মরদেহ উদ্ধার",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgZBVV95cUxOcTJsdklrbzRQd19ISm5PZmxmVlNWZkUxcDJsLThEa0lzNUxNOVRiSzhEZ215Q2ZWYTZtaVhJUlJoVTJCUENqVkRrczdFeHVLTUVUMVJCQjJSb01ya2ZGZjJwNDVrVmptYTlvMmg0bWZPNU1SN0lVUnEyeENVZllpXzhuT3hid1JYMDZlRExUYldpdEdkZE9aTjAyOHFDdGhtSmp0WklIMk9SYTZDRTJkSXFfTzFNd3V4QWF2MGFnWUlUTWJydlljcW11UHNfcmNxMG1oVGV5cUZuU0pJYl9WY1N0QWZ6UG5YTmZ0NEtER0V0dTBXUUNCQlItaDRzZkptc3dPM20wQkJEcTB1WnRLdlZWVTRNQ1N5R2NqSVllbGo1LUVVN0lZdW40NFd0bmhRQTlMY0lvMTM4anl3MEdmTk4xNjV4bTJ1RTFxcDl4MlUxcE1NdTZYTXNCQWU1MGZ6ZzZjYXd3cWJCZ3lYd3Z4YlFjOGlYdHRrV3hCS3VEUGg4Y1B2cTd4SjFaRU9xNDVfMnhzTzNIV2lMRzhiREZNekRRSS10YUY4NTlVZWJIVUpDRGN3MTB1THFmN2ZiVEhNM3hkOEZTT2U1MU9LSnBkczRvYUZkVnB6cEZPc1hIYkdpbUdoMHZCb0Noem9NZjZBVjRnaHZhOU1Gb2I3eG02dkdlU3FEakRGUU5TNFlhOGpmS3FnLWNlTXlJd0NtSV9ZWDVuZDNEQTlQWWtZU1cyZm9nQjg3VjN2ckZBNFZJWjQ2YnBUMnRrV1V5bEpMRHNxNDZ1NGJXdU9ldHRVZ3ptYXNSLWhLRzYyRW1JdEE4dGlMZ2E0eTNQU1l6Mll4TGYwajJXeUV5SWlZQnB2N1d6aDBZNGx3aVl0ZFR2SV9wbHlKV04tYUpTVURreWtadmhyWW1JaWF0V3pYY2Y3T2J6MTR1WjBtSENTUzRyWE5mVDl1TmZvQ0xvWER4OHQ5Q3FYbkRuN0RrM0FYVVV3VHZxcEJXV28zbDAteGU1TGd4U25IYzlIQ0lXbDlYUkdaMDdiOTM3MF9B?oc=5",
-   "source": "সমকাল",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T14:10:44+00:00",
-   "image": ""
-  },
-  {
    "id": "0b66d1f841",
    "title": "বেনাপোলে সাংবাদিকদের ওপর হামলা, আহত ১০",
    "summary": "",
@@ -4557,18 +4340,6 @@
    "lang": "bn",
    "cat": "business",
    "published": "2026-12-28T13:19:00+00:00",
-   "image": ""
-  },
-  {
-   "id": "5f3cb9be33",
-   "title": "রামগতিতে আ স ম আবদুর রবের প্রথম জানাজা, শেষ বিদায়ে মানুষের ঢল",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vXzZlSG43bkZUbDRhZThfN2Q2SUdiNWlYLUg1dkNSMjllMWNCaTExb3dZbVdZczdKOElVREl1MWhhcFNPSnl2eTYyeWNCZ09icEJ3TlpNR09KUUEtWVBqQXlaV0wxZUdMUUs3UmVKWQ?oc=5",
-   "source": "কালের কণ্ঠ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T13:02:23+00:00",
    "image": ""
   },
   {
@@ -4653,6 +4424,18 @@
    "lang": "bn",
    "cat": "world",
    "published": "2026-12-28T11:55:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "10b8aa86df",
+   "title": "গাজীপুরে বাড়ির সামনে বসে ছিলেন, অতর্কিত হামলায় বিএনপির কর্মী নিহত",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xaFQ3TDlOYWRjZWNpT2hkdzRwNWExXzE0U1ZIaXVLM2dNMTN3NnNURHFidG1jZ1M0dnVXeHhmNEZoeWZVdGdRNFJYYndSLV9LbEQ2djJFYUZxNE9DWk9iV0ItMTVrdTBo0gF2QVVfeXFMTnlvX0hvcEt3d08xTjdiWmJ0RmxmU3Y5ZUlLMlpvcG9rOEhOdWwxbDRzaExwSmpnNG9LYlBTeXkyZ0pBY1U2cGkwYTR2bHpKTnloZ1hKZ1I0UllYTTB1UHdVVWpoZHVrTTNndTN4cUVaZTVOV0s4Zw?oc=5",
+   "source": "প্রথম আলো",
+   "area": "gazipur",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T11:44:34+00:00",
    "image": ""
   },
   {
@@ -4800,18 +4583,6 @@
    "image": ""
   },
   {
-   "id": "fdc8eeef59",
-   "title": "বুলডোজার নিয়ে আওয়ামী লীগ কার্যালয়ে এনসিপি নেতাকর্মীরা, ভাঙচুর চলছে | রাজধানী | Daily Bangladesh",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RU1RyU3Ztb2N3c2licFB2THdZUzR6MWN1LXIzcDFDQWgxcFNuYm9sTUo3ZkVMbHFNWlF5Q3E5eGF5c0VRS3Z4dHpVRUx5T2RNU0xZcG1LMVExcms?oc=5",
-   "source": "দৈনিক বাংলাদেশ",
-   "area": "",
-   "lang": "bn",
-   "cat": "national",
-   "published": "2026-12-28T10:15:00+00:00",
-   "image": ""
-  },
-  {
    "id": "18abf84c8c",
    "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
    "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
@@ -4848,6 +4619,42 @@
    "image": ""
   },
   {
+   "id": "c126d212bd",
+   "title": "নো ম্যানস ল্যান্ডে হাসিনার উপস্থিতি, এরপর যা ঘটল | Benapole Land Port | Risingbd",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nTFR2eE1kakpFcU5OaHlDUjVYWGNJLV9NTkcwYzQ1ZGg5dGlrSXU2OWFTRkVVMW1UUktpY2xVTzFSLVdPYVZXM015Tkh3dHFFTFdYbjRNNlFmQkF2?oc=5",
+   "source": "রাইজিংবিডি",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T09:11:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "d37135f8cc",
+   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+   "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+   "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Health",
+   "area": "",
+   "lang": "en",
+   "cat": "health",
+   "published": "2026-12-28T09:09:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"
+  },
+  {
+   "id": "37152eb6e1",
+   "title": "দুই দফা রিমান্ড শেষে কারাগারে চিত্রনায়িকা মাহিয়া মাহি | আইন-আদালত | Daily Bangladesh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjVzFxR01YRWtBaU1hTDFIUTF5Ny1MQThxY0plNHF5OHhRTXpUNGhSS1E1UkI0STIweHRQYjNmdHVZUXBYUmxUTk4zUVNiVW4zOXM2VFdwQl9ZcFF1OGl1STQ3WQ?oc=5",
+   "source": "দৈনিক বাংলাদেশ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T09:05:00+00:00",
+   "image": ""
+  },
+  {
    "id": "9dbe395867",
    "title": "Clashes, arson and highway blockade disrupt traffic in Gazipur",
    "summary": "",
@@ -4857,6 +4664,174 @@
    "lang": "en",
    "cat": "national",
    "published": "2026-12-28T08:39:35+00:00",
+   "image": ""
+  },
+  {
+   "id": "11d33c4eb2",
+   "title": "সর্বদলীয় বৈঠক শেষে যমুনা ছাড়ছেন প্রধানমন্ত্রী তারেক রহমান | Tareque Rahman | Jamuna | Risingbd",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FOTF0Wmc4NEZFVF9XTUZpejlvTGI4cndHdjBHRmpxTVY0YUlfbTgtd3Z4UWk5cjJFWHE2dEdHWWxCTm9nN0lRWGZNTjM1QXA3MW13dHJHUllHU2hm?oc=5",
+   "source": "রাইজিংবিডি",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T08:37:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "b54d7254a8",
+   "title": "আজকের মধ্যে বাংলাদেশে ভারতের হাইকমিশন বন্ধের দাবি সারজিসের | Sarjis Alam | Risingbd",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yWERFczBnRnBBcUk3RGdVYl9sQXdKZTVobE5tOV9PR0l2aVJhQ2tad09DNGxveXVNYmt2QnQxckVVeVNJbzJLRXFUWFJzQTU4VjBDQ2tSRzRXZzBk?oc=5",
+   "source": "রাইজিংবিডি",
+   "area": "",
+   "lang": "bn",
+   "cat": "world",
+   "published": "2026-12-28T08:34:40+00:00",
+   "image": ""
+  },
+  {
+   "id": "9e6c0f3e88",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "area": "",
+   "lang": "en",
+   "cat": "business",
+   "published": "2026-12-28T08:29:23+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+  },
+  {
+   "id": "cb25d726e2",
+   "title": "ট্রাম্পের নির্দেশে এবার কিউবায় হামলা চালালো যুক্তরাষ্ট্র",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxOMmwzYjdNeFMzLTdzWklDektMM2V5UFFBb2FiYWJubXU2ZXVPQlZJenR6T21HZ29pVV9DYldUVlR2eDBMZmw1eVN3Qi1IVVlNbUszOHN2ME1mUVlHeUtpUjlPQ3d1c216RnF4elRnazZKck5IQVBPdTlBYlhEdFZ6Sm56NmJXY0xOVWtKV3BNZHZEdmw2cmVzRVlkSnZMSk45WHY4T08weHJTcmo5bmtQcjA3OFBoY2l1Sm1FQm1CMDAyWGVZcjdDQjZuc01XcEZWTjR3OUUxSGVBSFNUVkllcnJmSWNmOEZad3U2aXFTTDNVbHZLdmttclo1QXVtb2ZhOGEtR0Iwd0t2Rnh5WlFSWjBtb0lpWTY0a05CLVlnazlQS1QybV9feGdySWVqVExVXzAtM1FwemR1X3R6MmZVTFdtT1JOa0ZQNi1HWlllQWxtYWF0WE02eFRFNGNRU2ZTbVhGMlNWRWVxV3ZJRGRMMTgzd1k2b2dadkVQeWQtZVZYb0I3NGxBa1NQTGQ4cUE1a2hkSVpMNVM4NEVSVWxiN3c3dmU3SHNwZW5HeUlmcU55UTkyUi1xV3djeVZCYk9EcGRwUXdUTzkycWc5MDNBNy1sR3JUajZEX3BzMWJYejRqek5pSzFwbGNqWnlEQWs0aGF4bno1eTN0b3J0MnpYaHhWQWl1QmJWd1k0UWlWb3Fqa01LMXpncHdtX0E0WVQxZFVGVVQwMTV0TkYwRVBvRVNB0gG3BEFVX3lxTE8zazJZeWtjOHlDZU5CQWlGYmZJdHoyLUFiUEVCYkhWRUx3aTdpbWJZOGRnX0JrVkVhYk9BUlhVanpsYjZXZ1ZQZGY0MTdzSFFaWXVUb2ZSUmMzUVVLWDRMNzRUY08tazlqWk5aQkM3YlVLUmNtMm9iUkFsaERhRWFHcG51azVoX0VNck1lbnlJeFlERGY5QWJqSlNyYnlDQXJMQy1NUUpXZmt4czBycEFITEhkendNR1ZHRzJOVC1kYnB0UXdFemNaY0h2ckpjZFpDS01QT1BUSC1VdlVZTHJaMkVlcThOMWlJSlRyYWh2NHhsczZlbWdhcUIza29EbGtJdnlYcldzYmg1cGZvZUNSWXBOZkNCTFhvN25heF9ua0czU1U5UllhbDNRbWlNeXZXUE9HZGFkNWFLeUJTcW1kWjhMQkZzZktJcWJSc1c3MjRrOERKQ3pRbHBrcGNpUmxsb3F1SVlfZ05pdkhndkhZWWNvWkFtcWFkbDl6Wm1IazJVbFk2SFlSYVp2d2p6aURNdVZibkY1TjdyVUE0Mk9RMXZfMUtmSDV3SGxYa0xlcVBXQXJjUW9UcEJJUUdzdDFGaFJ3amRhdF9nc2R4S3A3TS1oT3JZbjFiSFdjZmNGWERhaFQ0NnBTTExERS13ZjI4dHhKUGJZWGxHYTU4VXRTbGdZT1MtSE9EYVlQZlNwTE50OFRnRzBkVzVqZ1Qzb2hkbDI2WXQzUVl0ZG1zTWtYQ0hIRVVidw?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "area": "",
+   "lang": "bn",
+   "cat": "world",
+   "published": "2026-12-28T08:08:24+00:00",
+   "image": ""
+  },
+  {
+   "id": "7c374b2b66",
+   "title": "‘ছাত্রলীগের অপকর্ম বরদাশত নয়, দাঁতভাঙা জবাব’—জাবি ছাত্রদল | ক্যাম্পাস | Daily Bangladesh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qREVRd3pLOW4yODg4ZlVSVm10c0dxYnp5TzVTY3dVcFhhRkFQX0ZYVkVVRjhRZVZyOXpjYWdjeVhaMVFRaVg5Q3hhRGMxRHJLTEVGb1l0U29FZw?oc=5",
+   "source": "দৈনিক বাংলাদেশ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T08:08:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "889bad0389",
+   "title": "‘গোলামি নয়, আজাদি’, আধিপত্যবাদবিরোধী অবস্থানে জাবি ছাত্রশক্তি | ক্যাম্পাস | Daily Bangladesh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jYkVMT3Jqa1ZGYUVXbG5NVTRWbGNXVmlyby01NmUtTEhtaFFzai1MZE9RZ05VTzlIYUhraTFZQjJVME9tV0UzTHRoRkpIcVdGWDVCRkl5X3dRdw?oc=5",
+   "source": "দৈনিক বাংলাদেশ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T08:08:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "bf959a5bf3",
+   "title": "Trump bombs Cuba and threatens more powerful attack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXo2cjJXZmFvNU54QUxHajViVFBsNkhoQUwxLVFWUnQ1dDFKWEdBWGplTk1VTjgyWHl3LWNvMWFOdDNSTHN0NWVuQWtqZFVyeUc4dWZheXR4aVVNeVpYVVhLS0wyRG5jc3ozYk12T2gwNC1UY2JxWnRpdzRiZEV4aDc0aVVkcmQtVWJjQlAtSWcwZHJaSElLQVpaRV84UdIBowFBVV95cUxQMURvR1plM1JocUI2TzRRaGR0bzNIOUVTb210c19wQ0FMWFdlRGd1TlJXUkh5dlRta2NZVy1VX3NKZTdSRzNITVJSWVJqckNjRGlhdG9xMENiWllUOEpubW9KeE8zd3lDcVVFai04QVpDT1RwdUZYSkR6RzR0cUVPa05mVWRubUluXzNTMGdHWmtTS2hDUnZ5Z19CZUFyVVR0ZlRN?oc=5",
+   "source": "Dhaka Tribune",
+   "area": "",
+   "lang": "en",
+   "cat": "world",
+   "published": "2026-12-28T07:57:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "cad7f37212",
+   "title": "‘শেখ হাসিনা আবার দিল্লি ফিরে যাবেন’, রয়টার্সকে জয়",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPaWs1VTEtbUROaVhsbjNPUXFFRjlXLWJ5Q1dMYjNUSVh4TVdYUWNjTi03enEtXzFPQXNTa2lIRFpJVFdVdFJNNkNFaEQyeFhDTm9PVWlMZmhUOXJ2YlJQUkNwV3UzVDd4djBqcFBxWUw2YlI2UmgzMnpWZXZqeFFJVk1hMzNCdU1BX0g1U1ZwVHAxX0l4NnFCNnhnRmV6QkVpZy0tQnJhanNNNjBfUmhqM0R5MmxIVnpvc202ell4ZVVtb3pSeWE0X1NVeE16aFBjRDItSloyTUJtNlloN1d4d3RLUml1cXZ5UXk3VGNiRTZsNUlqVHRvZEVXYU9Zdk5lNDFBaEthbGRPZEQwUEF6MGtBa3o3Z28tRm1YeGdVWEhXQlFJVVBWalZUTldJMW9GUGJld1hEQ3VXVkFRR2t4dk5FdGM1YVY1b1RmVF9WWkVnTW5SWHMyamkxVERCTmhIcFkwdlVaWXBmZVpIZGEzaW9HdTRPWDRTNGt6M3N5alJpdTlhMXhPQWtHREt3WnBlVDA2dlhiMXh3bHZVZ2huNkZaS05QN0dET2lJTHlfcy1DbldoeldDWTNDOHFpWHAtTloyNlJ0RXZ6RGZhTWhKWE45NGNEY3A3NFZGZEJJdVRHdW1KbmcwcEpuWW4yZ0NsZXdXRVVYaVY0SWJ2WHBPUzl0dG1yTlU2Y3JreDNHN25qZVRENDRSUFFJTVE0aXdOS25Xd3ZjUnlSLXc0MFAyYm1UM19DNzREdVlMVHRfZ3F3Y0dqd2d4by1GVmZEZ9IB0wRBVV95cUxQUXk0ZFRsZkstZ0UwekdoY09fMFZJU09FYXhrUEZkRDBYdmhFNUpQdkxycWRMZ2dnUHF0cEhVZTNzdnlYeGJZU3BMZjRJOEdjcEc2WVV4QWUwTkc2ZVBNRThhUnBFWHFJZnpsbm5IOGtZWm9xSTVIazJPdUNxemVaZEZ4Q1F2MTJRdjVDV3pvZFJCLS1LRUVaTE5oaEtscVpKeUtBYzMtSFVHaHRWa3o0YV9YdWI5MXI4Z1JLR0NtaUJXZUJueDEwUHNpZzh0aGlnMTN0a2NpRnEzNlBWTng1eFV4MWpPU2JJMm9oUm5nUUpwa3NpYUJBekJJNGtuUHZrSWZnR2U1X29IME05azNUVWFBeVpMMVl0Xzluekhsdy0yM0VmM2RHS1NEeGdvSWJja2xSVV9CbFRGSFNYU2YtRzdpdFY1ZnQ5ZHpuUmJoWGRuZUozOXY0a0MwaWRtQV9HVDBwN18yWnVLVVE1Mk1FbHE2cmg3TFR3T2wyU1A2dk1haWIwTUw2R2t6YkwtSVpXdFRkSXk2a0x3WldPUjJiTXcyN2hrN0VkLUpYaFIzc0tHeDlrUzI5dWlWc0FfaFZUYnVHUmFITnFjcmM4cWQ0MmVPSE4tV3U4WjNiNEpiV3hQNnJhRmlDZGUybWlzQUhYZElEaEVHQ0J5LXFSZzVNTUExY2tscm9wcjNXc2xKN2FJTlJLR1A3US1oeVJOVGFWXy0xNjJ6YnFudi1JZ1FGMGlNUFJuUGExVE1EQlFCYUw5YkMxaFZKcWRkUnVSS3hYWnBz?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T07:56:28+00:00",
+   "image": ""
+  },
+  {
+   "id": "c1821dcc80",
+   "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+   "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+   "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Health",
+   "area": "",
+   "lang": "en",
+   "cat": "health",
+   "published": "2026-12-28T07:33:01+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg"
+  },
+  {
+   "id": "bc00fafed5",
+   "title": "সীমান্ত থেকে ভারতেই ফিরে গেলেন শেখ হাসিনা",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPV0xNMEMzWTRoN3JVaUEzaHpHNUl6NkVqaEZqTkxtai1xaUR2SHdGYTdzbzFDQldIdlhCR3c0S1VGMmtidDFTdTl1ekVaLWg0cHNPeGJON1FQYzhNUkVHdTJidkRPQkFZdm83ZGlRcjdLaDEzUHJTUFdfSW8xVG9Wa2lzQ3h5SzlvVEZQREpGVTJDb0thN1VqS192akExcnRwRkFsQ2tkcFh5Q2h4dzVMSnhlSDA5aHZqcVJ6N2p5OHpEakM3V3NqTl9jV19zTGJmaklYcmt2TGtRZ21JYURrN3E3UGFDWVRuRmVGWV82QVRDdEg1eTFobjFSTEZDQVZPZ0xkSVRqbF9aaDhUUk5UbC1lcWZPdmhqeTJfQm9sY2pGRC1PbzRDZmVTTk1acTVoQ0FhQXMtNDBucTMzeFdjT0ZwSllvRjdnaFlQLS1ueWdDUlNtR0NfWEluY21CX3JxVDNjSnoyc2d4YktTVkZLSEFneGhhWjFLd3hyTWtrT2dfektvWldHTmxQTU1SaFVBc0ZKSGtqR0k2cjZXUi1DZzZDNTQ4akUtSWQxV3AxbUZnYXVEOUc4ZVNRYVA1Z3FPT25sYWpjRGx3VTJ4TW50SUJsM2h5ZEVKb3dfVm1nZHJYci1TeHBOWENyOWFwQUg3VlI1Y0tWMHFIc05EZl94VWhwVlJPWDEtamc40gGQBEFVX3lxTFBlRWsyZkk3TWhzWGNVMDBtMkNDeUpLRHpXM0RRVTI1VDl6emNELTV1cE1GR0VpRDFHVmp4V2tTOExRdzYtSUpmY2sxREo2Ql9yMWlSM054TkFWWjBaX2N0N3pWUzZSUFg0anVPOW45NGdpZTR3ZUx3X1QzSGItZnZDVXZPb19tR2dnYWFILU9sUDNxWkxkMU5feVEwTkJMeVNfSDllMjlWMTg5SERTTWhKQmRzSFJJel9LX3E2SmVJcnU1eDdwbHh3WUFDMWV3QXNKendYNU9LZUwwVE9JY1R2UWxOVENMTHRlZkpCckwyY2prUlFOamlVdlNReml2dkc5NHlObFcyZW5LaHlMbDcwVDh1aW9ZTkVJNHZJZ1k1cmRrODduaFhJdXZhdFhDREtteXgzM2V6TWpJNXQ4SW5Fbnp3RkhYSFQ0eEdMNHVfREYtY3lQaDlOM3Zfazg1OUFzQVZKNmMxTExEN19RUjh4U0hPMWVuSE80enJxUHI0SThhSmF2RGloRnh4MWVYRXNiQTZaVVI4SG1YekQ2a0dwX0xPZUpaVWQzMWYzOHBpLTliN1JrS0owNWJKLW9pb1BLOGZqdkZBVmRHUkpUOHZDeWcxRnJJN3lDUE1QTDBSVnZtMldoT2VWWDZHVmJyZFpueDhNRmx1dGlsWTktWnpyLS1HakMzQlpsZnllX0RtMg?oc=5",
+   "source": "বাংলা ট্রিবিউন",
+   "area": "",
+   "lang": "bn",
+   "cat": "world",
+   "published": "2026-12-28T07:27:47+00:00",
+   "image": ""
+  },
+  {
+   "id": "2174c6a014",
+   "title": "বিপ্লবটা আগে আমাদের মাথার ভেতরে হওয়া দরকার | মতামত | Daily Bangladesh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95a2ZpVWRvRnVLZ3AyRHFyOHNfeUl0MzRNdFVLYzR2NFFNZnJOeVRkMGllekMtcGxLaTI2T1pLYjZUcGdOWjB0Vjl4NzNBRWluMWg2OVhDMjdiaEE?oc=5",
+   "source": "দৈনিক বাংলাদেশ",
+   "area": "",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-28T07:27:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "4c4119f603",
+   "title": "India issues advisory for its citizens in Bangladesh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzFCeHJhVlIwU2cxa2pSRTN2dV82S3BpTUcxeFY0WFZIRXBacllBV0tGTWtWZ29NVzJHaklfZjAtVEhUWEFpRkxLNm1DTEh3REdya1Z5YnFNRWpKVnJ4RDM3QndZYms1OF96eEM5dHBCR1E2NVdnU3pNdm1hQmQzRElMYXZrelRpT2R0ZnRRNUd5TGZ1Z2VRZkFBUGQyMEFUQWNTYnI0d9IBrAFBVV95cUxNNnRibDUzUU9WbFF2YWVfUkNxT2xVMUp4bWVLcjZvSG9Zc1Qzb0JaeERfell5cVhaMnFBOTFfSS1PNDF0cGJQWHpSTDhqb0ZqWTY0V1doSXMxa0gzU1BEZG14SkxfWUd2Y0dYa3dDT2xEVDV3bzdZV1VSMEpqazRCdU9LWWpWTkd2cUFlXzBUXzlNbmpWOERNLThNQldzRFZHaTkyVHBFRjhVcFNN?oc=5",
+   "source": "Dhaka Tribune",
+   "area": "",
+   "lang": "en",
+   "cat": "world",
+   "published": "2026-12-28T07:24:50+00:00",
+   "image": ""
+  },
+  {
+   "id": "2911ccae4f",
+   "title": "পেট্রাপোল সীমান্ত থেকে বাংলাদেশে প্রবেশ না করেই ফিরলেন শেখ হাসিনা | আন্তর্জাতিক | Daily Bangladesh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PU0FaYXJYYmRWaklwYzhHc0d0Q2JqNi1tczNkaG0xNkYzdU5SRU9paUsxOElQZ1JvX0dHa0tybTMydlRMdzNGNzBxM0lEU0ZQR3hSRFRjbWF3T1NTQl85Ykg5NA?oc=5",
+   "source": "দৈনিক বাংলাদেশ",
+   "area": "",
+   "lang": "bn",
+   "cat": "world",
+   "published": "2026-12-28T07:21:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "4299465359",
+   "title": "Sheikh Hasina heads back to Kolkata after failed return bid",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRGxydUgxc3FHRmtnVlZ6SXRJNFpvVlliTHlGMERZMkdwWHlHeWpJSHZtOEJabnhXTWNkMG40THJWeXZVeDMtY05jSmUzZjE5RUtMZWNDZEUwZTRWeFNrdHduZDRGOGxkVFI0RDBmYnFaRWczYzRsYXpMcWVvREd4MjZCNEdsRnNnVWNpajdFR0YwOUJuQzVZU29yOTZPQdIBowFBVV95cUxOUmNBd2tvOW5iaUpKd25iSW9WSWNacDVQOEtUSFM2bzFVTXRtOFNMUW1ZQnhMY0N6N19fNWNPOHpaTXI1V2thZ0lld2Y2a29GVnlSWXcxUG1xX25KZ3pWQXhlckctRFQ4OGxPRjVIX3B1c1ZvUm15T3Q4bTdsVkZPWWJacUNmUjJ6WnBma3NmWENQTHNpQ0o3bVVaMlJ5V1NIQ2J3?oc=5",
+   "source": "Dhaka Tribune",
+   "area": "",
+   "lang": "en",
+   "cat": "national",
+   "published": "2026-12-28T07:21:00+00:00",
    "image": ""
   },
   {
@@ -4905,6 +4880,30 @@
    "lang": "bn",
    "cat": "national",
    "published": "2026-12-27T18:35:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "c21443bd70",
+   "title": "পাবনায় এনসিপি নেত্রীর বাড়িতে কাফনের কাপড়, চিঠিতে লেখা ‘তোর ক্ষমা নাই’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSGFwem5TMjgyT1Y2cWR2RExZMVlBSWxRZElWeTVJYjNTRFZSSEQ4N2RadVBQd3YtWlZvUXhOc0pLOG96Y0tuQUhSNGp0cWl6Rl9aMEVIaFlyZkdvajd3eTNveXVuTVE?oc=5",
+   "source": "bdnews24.com",
+   "area": "pabna",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-27T15:54:00+00:00",
+   "image": ""
+  },
+  {
+   "id": "3cb61b184d",
+   "title": "পাবনায় বিএনপি নেতাকে গুলি করে হত্যা",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LVUV0NFhQd00tVFBVcVNjMGtOU29tRS1ZQ2Zzd0dFbXlsbXRGZFVoSVV1NW9JcVlEQ2I2eGVnZFJVbnpiMzNkYVBkMENFWEd4RXVIQlYwUzFqdw?oc=5",
+   "source": "Dhakatimes24",
+   "area": "pabna",
+   "lang": "bn",
+   "cat": "national",
+   "published": "2026-12-27T15:17:00+00:00",
    "image": ""
   },
   {
